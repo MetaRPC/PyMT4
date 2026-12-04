@@ -5,10 +5,11 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "MetaRpcMT4"
 version = "0.0.337"
-description = "MetaRPC MT4 gRPC Python client"
+description = "Python gRPC client for the MetaRPC hosted MetaTrader 4 (MT4) API"
 authors = [{ name = "MetaRPC", email = "admin@mrpc.pro" }]
 readme = "README.md"
 requires-python = ">=3.8"
+keywords = ["metarpc", "metatrader", "metatrader4", "mt4", "grpc", "api", "sdk"]
 
 # dependencies (installed automatically with your package)
 dependencies = [
@@ -16,6 +17,12 @@ dependencies = [
     "grpcio-tools>=1.60.0",
     "googleapis-common-protos>=1.56.0"
 ]
+
+[project.urls]
+Documentation = "https://metarpc.github.io/PyMT4/"
+Repository = "https://github.com/MetaRPC/PyMT4"
+Issues = "https://github.com/MetaRPC/PyMT4/issues"
+Homepage = "https://mrpc.pro/start/api?lang=en&utm_source=pypi&utm_medium=referral&utm_campaign=mt4_package"
 
 [tool.setuptools]
 include-package-data = true
