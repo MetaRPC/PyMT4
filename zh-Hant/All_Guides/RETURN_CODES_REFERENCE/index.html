@@ -1,0 +1,2387 @@
+
+<!doctype html>
+<html lang="zh-Hant" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Complete Python SDK for MetaTrader 4 trading automation via gRPC">
+      
+      
+      
+        <link rel="canonical" href="https://metarpc.github.io/PyMT4/zh-Hant/All_Guides/RETURN_CODES_REFERENCE/">
+      
+      
+        <link rel="prev" href="../GRPC_STREAM_MANAGEMENT/">
+      
+      
+        <link rel="next" href="../ENUMS_USAGE_REFERENCE/">
+      
+      
+        
+          <link rel="alternate" href="../../../All_Guides/RETURN_CODES_REFERENCE/" hreflang="en">
+        
+          <link rel="alternate" href="../../../zh-Hans/All_Guides/RETURN_CODES_REFERENCE/" hreflang="zh-Hans">
+        
+          <link rel="alternate" href="./" hreflang="zh-Hant">
+        
+          <link rel="alternate" href="../../../ja/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ja">
+        
+          <link rel="alternate" href="../../../ko/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ko">
+        
+          <link rel="alternate" href="../../../vi/All_Guides/RETURN_CODES_REFERENCE/" hreflang="vi">
+        
+          <link rel="alternate" href="../../../th/All_Guides/RETURN_CODES_REFERENCE/" hreflang="th">
+        
+          <link rel="alternate" href="../../../id/All_Guides/RETURN_CODES_REFERENCE/" hreflang="id">
+        
+          <link rel="alternate" href="../../../hi/All_Guides/RETURN_CODES_REFERENCE/" hreflang="hi">
+        
+          <link rel="alternate" href="../../../ar/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ar">
+        
+          <link rel="alternate" href="../../../ms/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ms">
+        
+          <link rel="alternate" href="../../../tl/All_Guides/RETURN_CODES_REFERENCE/" hreflang="tl">
+        
+          <link rel="alternate" href="../../../tr/All_Guides/RETURN_CODES_REFERENCE/" hreflang="tr">
+        
+          <link rel="alternate" href="../../../fa/All_Guides/RETURN_CODES_REFERENCE/" hreflang="fa">
+        
+          <link rel="alternate" href="../../../ur/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ur">
+        
+          <link rel="alternate" href="../../../bn/All_Guides/RETURN_CODES_REFERENCE/" hreflang="bn">
+        
+          <link rel="alternate" href="../../../ta/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ta">
+        
+          <link rel="alternate" href="../../../my/All_Guides/RETURN_CODES_REFERENCE/" hreflang="my">
+        
+          <link rel="alternate" href="../../../km/All_Guides/RETURN_CODES_REFERENCE/" hreflang="km">
+        
+          <link rel="alternate" href="../../../lo/All_Guides/RETURN_CODES_REFERENCE/" hreflang="lo">
+        
+          <link rel="alternate" href="../../../he/All_Guides/RETURN_CODES_REFERENCE/" hreflang="he">
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>回傳代碼 - PyMT4 SDK Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../styles/custom.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#mt4-python" class="md-skip">
+          跳轉至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="頁首">
+    <a href="../../" title="PyMT4 SDK Documentation" class="md-header__button md-logo" aria-label="PyMT4 SDK Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.14 7.5A2.86 2.86 0 0 1 22 10.36v3.78A2.86 2.86 0 0 1 19.14 17H12c0 .39.32.96.71.96H17v1.68a2.86 2.86 0 0 1-2.86 2.86H9.86A2.86 2.86 0 0 1 7 19.64v-3.75a2.85 2.85 0 0 1 2.86-2.85h5.25a2.85 2.85 0 0 0 2.85-2.86V7.5zm-4.28 11.79c-.4 0-.72.3-.72.89s.32.71.72.71a.71.71 0 0 0 .71-.71c0-.59-.32-.89-.71-.89m-10-1.79A2.86 2.86 0 0 1 2 14.64v-3.78A2.86 2.86 0 0 1 4.86 8H12c0-.39-.32-.96-.71-.96H7V5.36A2.86 2.86 0 0 1 9.86 2.5h4.28A2.86 2.86 0 0 1 17 5.36v3.75a2.85 2.85 0 0 1-2.86 2.85H8.89a2.85 2.85 0 0 0-2.85 2.86v2.68zM9.14 5.71c.4 0 .72-.3.72-.89s-.32-.71-.72-.71c-.39 0-.71.12-.71.71s.32.89.71.89"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PyMT4 SDK Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              回傳代碼
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      
+
+<div class="md-header__option">
+  <div class="md-select md-select--lang">
+    <button class="md-header__button md-lang-button" aria-label="選擇語言">
+      
+      <span class="md-lang-globe md-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg></span>
+      <span class="md-lang-current">TW</span>
+      <span class="md-lang-caret">▾</span>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          
+          <li class="md-select__item">
+            <a href="../../../All_Guides/RETURN_CODES_REFERENCE/" hreflang="en"
+               class="md-select__link lang-link">
+              <span class="lang-badge">EN</span>
+              <span class="lang-name">English</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../zh-Hans/All_Guides/RETURN_CODES_REFERENCE/" hreflang="zh-Hans"
+               class="md-select__link lang-link">
+              <span class="lang-badge">CN</span>
+              <span class="lang-name">简体中文</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="./" hreflang="zh-Hant"
+               class="md-select__link lang-link lang-link--active">
+              <span class="lang-badge">TW</span>
+              <span class="lang-name">繁體中文</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ja/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ja"
+               class="md-select__link lang-link">
+              <span class="lang-badge">JP</span>
+              <span class="lang-name">日本語</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ko/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ko"
+               class="md-select__link lang-link">
+              <span class="lang-badge">KR</span>
+              <span class="lang-name">한국어</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../vi/All_Guides/RETURN_CODES_REFERENCE/" hreflang="vi"
+               class="md-select__link lang-link">
+              <span class="lang-badge">VN</span>
+              <span class="lang-name">Tiếng Việt</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../th/All_Guides/RETURN_CODES_REFERENCE/" hreflang="th"
+               class="md-select__link lang-link">
+              <span class="lang-badge">TH</span>
+              <span class="lang-name">ไทย</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../id/All_Guides/RETURN_CODES_REFERENCE/" hreflang="id"
+               class="md-select__link lang-link">
+              <span class="lang-badge">ID</span>
+              <span class="lang-name">Bahasa Indonesia</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../hi/All_Guides/RETURN_CODES_REFERENCE/" hreflang="hi"
+               class="md-select__link lang-link">
+              <span class="lang-badge">IN</span>
+              <span class="lang-name">हिन्दी</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ar/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ar"
+               class="md-select__link lang-link">
+              <span class="lang-badge">AR</span>
+              <span class="lang-name">العربية</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ms/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ms"
+               class="md-select__link lang-link">
+              <span class="lang-badge">MY</span>
+              <span class="lang-name">Bahasa Melayu</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../tl/All_Guides/RETURN_CODES_REFERENCE/" hreflang="tl"
+               class="md-select__link lang-link">
+              <span class="lang-badge">PH</span>
+              <span class="lang-name">Filipino</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../tr/All_Guides/RETURN_CODES_REFERENCE/" hreflang="tr"
+               class="md-select__link lang-link">
+              <span class="lang-badge">TR</span>
+              <span class="lang-name">Türkçe</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../fa/All_Guides/RETURN_CODES_REFERENCE/" hreflang="fa"
+               class="md-select__link lang-link">
+              <span class="lang-badge">IR</span>
+              <span class="lang-name">فارسی</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ur/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ur"
+               class="md-select__link lang-link">
+              <span class="lang-badge">PK</span>
+              <span class="lang-name">اردو</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../bn/All_Guides/RETURN_CODES_REFERENCE/" hreflang="bn"
+               class="md-select__link lang-link">
+              <span class="lang-badge">BD</span>
+              <span class="lang-name">বাংলা</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ta/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ta"
+               class="md-select__link lang-link">
+              <span class="lang-badge">TA</span>
+              <span class="lang-name">தமிழ்</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../my/All_Guides/RETURN_CODES_REFERENCE/" hreflang="my"
+               class="md-select__link lang-link">
+              <span class="lang-badge">MM</span>
+              <span class="lang-name">မြန်မာ</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../km/All_Guides/RETURN_CODES_REFERENCE/" hreflang="km"
+               class="md-select__link lang-link">
+              <span class="lang-badge">KH</span>
+              <span class="lang-name">ខ្មែរ</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../lo/All_Guides/RETURN_CODES_REFERENCE/" hreflang="lo"
+               class="md-select__link lang-link">
+              <span class="lang-badge">LA</span>
+              <span class="lang-name">ລາວ</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../he/All_Guides/RETURN_CODES_REFERENCE/" hreflang="he"
+               class="md-select__link lang-link">
+              <span class="lang-badge">IL</span>
+              <span class="lang-name">עברית</span>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜尋" placeholder="搜尋" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="搜尋">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空" aria-label="清空" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜尋引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/MetaRPC/PyMT4" title="前往倉庫" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    MetaRPC/PyMT4
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="導航" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../" title="PyMT4 SDK Documentation" class="md-nav__button md-logo" aria-label="PyMT4 SDK Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.14 7.5A2.86 2.86 0 0 1 22 10.36v3.78A2.86 2.86 0 0 1 19.14 17H12c0 .39.32.96.71.96H17v1.68a2.86 2.86 0 0 1-2.86 2.86H9.86A2.86 2.86 0 0 1 7 19.64v-3.75a2.85 2.85 0 0 1 2.86-2.85h5.25a2.85 2.85 0 0 0 2.85-2.86V7.5zm-4.28 11.79c-.4 0-.72.3-.72.89s.32.71.72.71a.71.71 0 0 0 .71-.71c0-.59-.32-.89-.71-.89m-10-1.79A2.86 2.86 0 0 1 2 14.64v-3.78A2.86 2.86 0 0 1 4.86 8H12c0-.39-.32-.96-.71-.96H7V5.36A2.86 2.86 0 0 1 9.86 2.5h4.28A2.86 2.86 0 0 1 17 5.36v3.75a2.85 2.85 0 0 1-2.86 2.85H8.89a2.85 2.85 0 0 0-2.85 2.86v2.68zM9.14 5.71c.4 0 .72-.3.72-.89s-.32-.71-.72-.71c-.39 0-.71.12-.71.71s.32.89.71.89"/></svg>
+
+    </a>
+    PyMT4 SDK Documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/MetaRPC/PyMT4" title="前往倉庫" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    MetaRPC/PyMT4
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首頁
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    指南
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    指南
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GETTING_STARTED/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    入門
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Your_First_Project/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    您的第一個專案
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PROJECT_MAP/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    專案地圖
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GLOSSARY/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    詞彙表
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MT4_For_Beginners/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MT4 新手入門
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GRPC_STREAM_MANAGEMENT/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    gRPC 串流
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    回傳代碼
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    回傳代碼
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目錄">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目錄
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#mt4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🛡️ MT4 如何回報錯誤
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🛡️ MT4 如何回報錯誤">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        快速範例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        這些代碼從哪裡來？
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        錯誤如何在 API 中呈現
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="錯誤如何在 API 中呈現">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mt4account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        低階 — MT4Account
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4service-mt4sugar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        高階 — MT4Service / MT4Sugar
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mql4-mqlerrorcode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MQL4 錯誤碼（MqlErrorCode）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MQL4 錯誤碼（MqlErrorCode）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        交易伺服器與常見錯誤碼
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        檢查錯誤
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="檢查錯誤">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mt4account_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        低階（MT4Account）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4sugar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        高階（MT4Sugar）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        重試暫時性錯誤
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        最佳實務
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="最佳實務">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ 建議
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ❌ 避免
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        快速參考表
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        另請參閱
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ENUMS_USAGE_REFERENCE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ENUM 參考
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PROTOBUF_INSPECTOR_GUIDE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protobuf 檢視器
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../USERCODE_SANDBOX_GUIDE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UserCode 沙箱
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../SYNC_VS_ASYNC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    同步與非同步
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API 參考
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    API 參考
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MT4Account/MT4Account.Master.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MT4Account API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MT4Service/MT4Service.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MT4Service API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MT4Sugar/MT4Sugar.Master.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MT4Sugar API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    策略
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    策略
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Strategies.Master.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    總覽
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/MarketOneShot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Market One-Shot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/BracketTrailing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bracket + Trailing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/GridDCA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grid DCA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/OcoStraddle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OCO Straddle
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/PendingBracket/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pending Bracket
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Presets/Presets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目錄">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目錄
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#mt4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🛡️ MT4 如何回報錯誤
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🛡️ MT4 如何回報錯誤">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        快速範例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        這些代碼從哪裡來？
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        錯誤如何在 API 中呈現
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="錯誤如何在 API 中呈現">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mt4account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        低階 — MT4Account
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4service-mt4sugar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        高階 — MT4Service / MT4Sugar
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mql4-mqlerrorcode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MQL4 錯誤碼（MqlErrorCode）
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MQL4 錯誤碼（MqlErrorCode）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        交易伺服器與常見錯誤碼
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        檢查錯誤
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="檢查錯誤">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mt4account_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        低階（MT4Account）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4sugar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        高階（MT4Sugar）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        重試暫時性錯誤
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        最佳實務
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="最佳實務">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ 建議
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ❌ 避免
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        快速參考表
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        另請參閱
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="mt4-python">MT4 錯誤／傳回碼參考（Python）<a class="headerlink" href="#mt4-python" title="Permanent link">¶</a></h1>
+<h2 id="mt4">🛡️ MT4 如何回報錯誤<a class="headerlink" href="#mt4" title="Permanent link">¶</a></h2>
+<p>與 MT5 不同（MT5 會在每次交易結果中傳回數字型 <code>returned_code</code> / <code>TRADE_RETCODE_*</code>），<strong>MT4 會以 Python 例外回報失敗</strong>。交易呼叫的結果只有兩種：</p>
+<ul>
+<li><strong>成功</strong> — 並傳回資料（例如 <code>order_send</code> 傳回 ticket），或</li>
+<li><strong>失敗</strong> — 並擲出帶有結構化錯誤資訊的例外。</li>
+</ul>
+<blockquote>
+<p>PyMT4 中<strong>沒有</strong> <code>returned_code</code> 欄位，也<strong>沒有</strong> <code>TRADE_RETCODE_*</code> 常數。
+傳統 MQL4 錯誤碼定義在 <code>MqlErrorCode</code> enum 中（見下文）。</p>
+</blockquote>
+<h3 id="_1">快速範例<a class="headerlink" href="#_1" title="Permanent link">¶</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4.mt4_account</span><span class="w"> </span><span class="kn">import</span> <span class="n">ApiExceptionMT4</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"✓ 訂單已開立：#</span><span class="si">{</span><span class="n">ticket</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="k">except</span> <span class="n">ApiExceptionMT4</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="c1"># e.error 是結構化的 protobuf Error</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"✗ 交易失敗：</span><span class="si">{</span><span class="n">e</span><span class="o">.</span><span class="n">error</span><span class="o">.</span><span class="n">mql_error_description</span><span class="si">}</span><span class="s2"> "</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>          <span class="sa">f</span><span class="s2">"（代碼 </span><span class="si">{</span><span class="n">e</span><span class="o">.</span><span class="n">error</span><span class="o">.</span><span class="n">mql_error_int_code</span><span class="si">}</span><span class="s2">）"</span><span class="p">)</span>
+</code></pre></div>
+<p><strong>要點：</strong>沒有例外表示交易已成交；若有例外，則可從中得知失敗<em>原因</em>。</p>
+<hr />
+<h2 id="_2">這些代碼從哪裡來？<a class="headerlink" href="#_2" title="Permanent link">¶</a></h2>
+<p>這些錯誤碼是標準的 <strong>MQL4 錯誤碼</strong>，定義在 protobuf enum
+<code>MqlErrorCode</code> 中，位於 <code>package/MetaRpcMT4/mrpc_mt4_error_pb2.py</code>。它們由
+交易伺服器傳回，並對應 MQL4 EA 內 <code>GetLastError()</code> 所傳回的代碼。</p>
+<hr />
+<h2 id="api">錯誤如何在 API 中呈現<a class="headerlink" href="#api" title="Permanent link">¶</a></h2>
+<h3 id="mt4account">低階 — <code>MT4Account</code><a class="headerlink" href="#mt4account" title="Permanent link">¶</a></h3>
+<p><code>MT4Account</code> 會擲出兩種例外類型（定義於 <code>MetaRpcMT4.mt4_account</code>）：</p>
+<table>
+<thead>
+<tr>
+<th>例外</th>
+<th>觸發時機</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ConnectExceptionMT4</code></td>
+<td>在呼叫 <code>connect_by_server_name</code> / <code>connect_by_host_port</code> 之前就呼叫了方法</td>
+</tr>
+<tr>
+<td><code>ApiExceptionMT4</code></td>
+<td>伺服器針對該請求傳回錯誤</td>
+</tr>
+</tbody>
+</table>
+<p><code>ApiExceptionMT4.error</code> 是 protobuf <code>Error</code> 訊息，包含以下欄位：</p>
+<table>
+<thead>
+<tr>
+<th>欄位</th>
+<th>型別</th>
+<th>含義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>type</code></td>
+<td><code>ErrorType</code></td>
+<td>高階類別：<code>MRPC</code>、<code>MRPC_VALIDATION</code>、<code>MRPC_TIMEOUT</code>、<code>TERMINAL_API_TIMEOUT</code>、…</td>
+</tr>
+<tr>
+<td><code>error_code</code></td>
+<td><code>string</code></td>
+<td>閘道錯誤碼（例如 <code>GETTING_CONNECTION_EX_DATA_FROM_INCOMING_REQUEST_ERROR</code>）</td>
+</tr>
+<tr>
+<td><code>error_message</code></td>
+<td><code>string</code></td>
+<td>便於閱讀的閘道訊息</td>
+</tr>
+<tr>
+<td><code>mql_error_code</code></td>
+<td><code>MqlErrorCode</code></td>
+<td>MQL4 錯誤符號名稱（例如 <code>ERR_NOT_ENOUGH_MONEY</code>）</td>
+</tr>
+<tr>
+<td><code>mql_error_int_code</code></td>
+<td><code>int</code></td>
+<td>數字型 MQL4 錯誤碼（例如 <code>134</code>）</td>
+</tr>
+<tr>
+<td><code>mql_error_description</code></td>
+<td><code>string</code></td>
+<td>MQL4 錯誤說明</td>
+</tr>
+<tr>
+<td><code>stack_trace</code></td>
+<td><code>string</code></td>
+<td>伺服器端堆疊追蹤（診斷用）</td>
+</tr>
+<tr>
+<td><code>command_type_name</code></td>
+<td><code>string</code></td>
+<td>產生該錯誤的 RPC</td>
+</tr>
+</tbody>
+</table>
+<h3 id="mt4service-mt4sugar">高階 — <code>MT4Service</code> / <code>MT4Sugar</code><a class="headerlink" href="#mt4service-mt4sugar" title="Permanent link">¶</a></h3>
+<p>Sugar 層會將後端錯誤轉換為
+<code>app/Helper/errors.py</code> 中的領域例外：</p>
+<table>
+<thead>
+<tr>
+<th>例外</th>
+<th>觸發情境</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>OrderRejected</code></td>
+<td><code>order_send</code> / <code>place_order</code> 失敗</td>
+</tr>
+<tr>
+<td><code>ModifyRejected</code></td>
+<td><code>order_modify</code> / <code>order_close_delete</code> / <code>order_close_by</code> 失敗</td>
+</tr>
+<tr>
+<td><code>ConnectivityError</code></td>
+<td>重新連線／工作階段／交握問題</td>
+</tr>
+<tr>
+<td><code>RateLimitExceeded</code></td>
+<td>觸發用戶端速率限制保護</td>
+</tr>
+<tr>
+<td><code>MT4Error</code></td>
+<td>基底類別／其他錯誤</td>
+</tr>
+</tbody>
+</table>
+<p>每個 <code>MT4Error</code> 都可選擇性包含 <code>.code</code> 與 <code>.details</code> 屬性，其訊息會包裝
+原始低階錯誤。</p>
+<hr />
+<h2 id="mql4-mqlerrorcode">MQL4 錯誤碼（<code>MqlErrorCode</code>）<a class="headerlink" href="#mql4-mqlerrorcode" title="Permanent link">¶</a></h2>
+<h3 id="_3">交易伺服器與常見錯誤碼<a class="headerlink" href="#_3" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>代碼</th>
+<th>常數</th>
+<th>含義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>0</strong></td>
+<td><code>ERR_NO_ERROR</code></td>
+<td>無錯誤（成功）</td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td><code>ERR_NO_RESULT</code></td>
+<td>無錯誤，但結果未知</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td><code>ERR_COMMON_ERROR</code></td>
+<td>常見錯誤</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td><code>ERR_INVALID_TRADE_PARAMETERS</code></td>
+<td>交易參數無效</td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td><code>ERR_SERVER_BUSY</code></td>
+<td>交易伺服器忙碌中</td>
+</tr>
+<tr>
+<td><strong>5</strong></td>
+<td><code>ERR_OLD_VERSION</code></td>
+<td>終端機版本過舊</td>
+</tr>
+<tr>
+<td><strong>6</strong></td>
+<td><code>ERR_NO_CONNECTION</code></td>
+<td>未連線至交易伺服器</td>
+</tr>
+<tr>
+<td><strong>7</strong></td>
+<td><code>ERR_NOT_ENOUGH_RIGHTS</code></td>
+<td>權限不足</td>
+</tr>
+<tr>
+<td><strong>8</strong></td>
+<td><code>ERR_TOO_FREQUENT_REQUESTS</code></td>
+<td>請求過於頻繁</td>
+</tr>
+<tr>
+<td><strong>9</strong></td>
+<td><code>ERR_MALFUNCTIONAL_TRADE</code></td>
+<td>交易操作異常</td>
+</tr>
+<tr>
+<td><strong>64</strong></td>
+<td><code>ERR_ACCOUNT_DISABLED</code></td>
+<td>帳戶已停用</td>
+</tr>
+<tr>
+<td><strong>65</strong></td>
+<td><code>ERR_INVALID_ACCOUNT</code></td>
+<td>帳戶無效</td>
+</tr>
+<tr>
+<td><strong>128</strong></td>
+<td><code>ERR_TRADE_TIMEOUT</code></td>
+<td>交易逾時</td>
+</tr>
+<tr>
+<td><strong>129</strong></td>
+<td><code>ERR_INVALID_PRICE</code></td>
+<td>價格無效</td>
+</tr>
+<tr>
+<td><strong>130</strong></td>
+<td><code>ERR_INVALID_STOPS</code></td>
+<td>停損或停利價位無效（距離目前價格過近）</td>
+</tr>
+<tr>
+<td><strong>131</strong></td>
+<td><code>ERR_INVALID_TRADE_VOLUME</code></td>
+<td>交易量無效</td>
+</tr>
+<tr>
+<td><strong>132</strong></td>
+<td><code>ERR_MARKET_CLOSED</code></td>
+<td>市場已關閉</td>
+</tr>
+<tr>
+<td><strong>133</strong></td>
+<td><code>ERR_TRADE_DISABLED</code></td>
+<td>交易已停用</td>
+</tr>
+<tr>
+<td><strong>134</strong></td>
+<td><code>ERR_NOT_ENOUGH_MONEY</code></td>
+<td>資金不足</td>
+</tr>
+<tr>
+<td><strong>135</strong></td>
+<td><code>ERR_PRICE_CHANGED</code></td>
+<td>價格已變動</td>
+</tr>
+<tr>
+<td><strong>136</strong></td>
+<td><code>ERR_OFF_QUOTES</code></td>
+<td>無報價（沒有可用價格）</td>
+</tr>
+<tr>
+<td><strong>137</strong></td>
+<td><code>ERR_BROKER_BUSY</code></td>
+<td>經紀商忙碌中</td>
+</tr>
+<tr>
+<td><strong>138</strong></td>
+<td><code>ERR_REQUOTE</code></td>
+<td>重新報價</td>
+</tr>
+<tr>
+<td><strong>139</strong></td>
+<td><code>ERR_ORDER_LOCKED</code></td>
+<td>訂單已鎖定</td>
+</tr>
+<tr>
+<td><strong>140</strong></td>
+<td><code>ERR_LONG_POSITIONS_ONLY_ALLOWED</code></td>
+<td>僅允許多頭部位</td>
+</tr>
+<tr>
+<td><strong>141</strong></td>
+<td><code>ERR_TOO_MANY_REQUESTS</code></td>
+<td>請求過多</td>
+</tr>
+<tr>
+<td><strong>145</strong></td>
+<td><code>ERR_TRADE_MODIFY_DENIED</code></td>
+<td>修改遭拒（訂單價位距離市價過近）</td>
+</tr>
+<tr>
+<td><strong>146</strong></td>
+<td><code>ERR_TRADE_CONTEXT_BUSY</code></td>
+<td>交易內容忙碌中</td>
+</tr>
+<tr>
+<td><strong>147</strong></td>
+<td><code>ERR_TRADE_EXPIRATION_DENIED</code></td>
+<td>經紀商拒絕設定到期時間</td>
+</tr>
+<tr>
+<td><strong>148</strong></td>
+<td><code>ERR_TRADE_TOO_MANY_ORDERS</code></td>
+<td>未平倉訂單或掛單數量過多</td>
+</tr>
+<tr>
+<td><strong>149</strong></td>
+<td><code>ERR_TRADE_HEDGE_PROHIBITED</code></td>
+<td>禁止對沖</td>
+</tr>
+<tr>
+<td><strong>150</strong></td>
+<td><code>ERR_TRADE_PROHIBITED_BY_FIFO</code></td>
+<td>違反 FIFO 規則</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>代碼 <strong>4000+</strong>（<code>ERR_NO_MQLERROR</code>、<code>ERR_ZERO_DIVIDE</code>、…）屬於 MQL4 <em>執行階段</em>錯誤，
+在 API 交易中很少出現。完整 enum 共有 112 個項目——請檢查
+<code>mrpc_mt4_error_pb2</code> 中的 <code>MqlErrorCode</code> 以取得完整清單。</p>
+</blockquote>
+<hr />
+<h2 id="_4">檢查錯誤<a class="headerlink" href="#_4" title="Permanent link">¶</a></h2>
+<h3 id="mt4account_1">低階（<code>MT4Account</code>）<a class="headerlink" href="#mt4account_1" title="Permanent link">¶</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4.mt4_account</span><span class="w"> </span><span class="kn">import</span> <span class="n">ApiExceptionMT4</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4</span><span class="w"> </span><span class="kn">import</span> <span class="n">mrpc_mt4_error_pb2</span> <span class="k">as</span> <span class="n">err_pb2</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="n">result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">order_send</span><span class="p">(</span><span class="n">request</span><span class="p">)</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"✓ 訂單 #</span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">ticket</span><span class="si">}</span><span class="s2">，成交價 </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">price</span><span class="si">:</span><span class="s2">.5f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="k">except</span> <span class="n">ApiExceptionMT4</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="n">code</span> <span class="o">=</span> <span class="n">e</span><span class="o">.</span><span class="n">error</span><span class="o">.</span><span class="n">mql_error_int_code</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="k">if</span> <span class="n">code</span> <span class="o">==</span> <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_NOT_ENOUGH_MONEY</span><span class="p">:</span>   <span class="c1"># 134</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>        <span class="nb">print</span><span class="p">(</span><span class="s2">"資金不足——請減少交易量或增加保證金"</span><span class="p">)</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>    <span class="k">elif</span> <span class="n">code</span> <span class="o">==</span> <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_MARKET_CLOSED</span><span class="p">:</span>    <span class="c1"># 132</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>        <span class="nb">print</span><span class="p">(</span><span class="s2">"市場已關閉——請在交易時段內重試"</span><span class="p">)</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>    <span class="k">else</span><span class="p">:</span>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"交易失敗：</span><span class="si">{</span><span class="n">e</span><span class="o">.</span><span class="n">error</span><span class="o">.</span><span class="n">mql_error_description</span><span class="si">}</span><span class="s2">（代碼 </span><span class="si">{</span><span class="n">code</span><span class="si">}</span><span class="s2">）"</span><span class="p">)</span>
+</code></pre></div>
+<h3 id="mt4sugar">高階（<code>MT4Sugar</code>）<a class="headerlink" href="#mt4sugar" title="Permanent link">¶</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">app.Helper.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">OrderRejected</span><span class="p">,</span> <span class="n">MT4Error</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"GBPUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"✓ 訂單 #</span><span class="si">{</span><span class="n">ticket</span><span class="si">}</span><span class="s2"> 已開立"</span><span class="p">)</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="k">except</span> <span class="n">OrderRejected</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"訂單被拒絕：</span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>      <span class="c1"># 訊息中包含伺服器傳回的 error</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"詳細資訊：</span><span class="si">{</span><span class="n">e</span><span class="o">.</span><span class="n">details</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>     <span class="c1"># payload（商品、手數等）</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="k">except</span> <span class="n">MT4Error</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"SDK 錯誤：</span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<hr />
+<h2 id="_5">重試暫時性錯誤<a class="headerlink" href="#_5" title="Permanent link">¶</a></h2>
+<p>部分代碼屬於<strong>暫時性</strong>錯誤，可安全重試（建議搭配短暫退避）：</p>
+<p><code>ERR_SERVER_BUSY</code> (4), <code>ERR_NO_CONNECTION</code> (6), <code>ERR_TOO_FREQUENT_REQUESTS</code> (8),
+<code>ERR_TRADE_TIMEOUT</code> (128), <code>ERR_PRICE_CHANGED</code> (135), <code>ERR_OFF_QUOTES</code> (136),
+<code>ERR_BROKER_BUSY</code> (137), <code>ERR_REQUOTE</code> (138), <code>ERR_TRADE_CONTEXT_BUSY</code> (146),
+<code>ERR_TOO_MANY_REQUESTS</code> (141).</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4.mt4_account</span><span class="w"> </span><span class="kn">import</span> <span class="n">ApiExceptionMT4</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4</span><span class="w"> </span><span class="kn">import</span> <span class="n">mrpc_mt4_error_pb2</span> <span class="k">as</span> <span class="n">err_pb2</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="n">RETRYABLE</span> <span class="o">=</span> <span class="p">{</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_SERVER_BUSY</span><span class="p">,</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_NO_CONNECTION</span><span class="p">,</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_TOO_FREQUENT_REQUESTS</span><span class="p">,</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_TRADE_TIMEOUT</span><span class="p">,</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_PRICE_CHANGED</span><span class="p">,</span>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_OFF_QUOTES</span><span class="p">,</span>
+<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_BROKER_BUSY</span><span class="p">,</span>
+<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_REQUOTE</span><span class="p">,</span>
+<a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_TRADE_CONTEXT_BUSY</span><span class="p">,</span>
+<a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a><span class="p">}</span>
+<a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a>
+<a id="__codelineno-3-17" name="__codelineno-3-17" href="#__codelineno-3-17"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">buy_with_retry</span><span class="p">(</span><span class="n">sugar</span><span class="p">,</span> <span class="n">symbol</span><span class="p">,</span> <span class="n">lots</span><span class="p">,</span> <span class="n">max_retries</span><span class="o">=</span><span class="mi">3</span><span class="p">):</span>
+<a id="__codelineno-3-18" name="__codelineno-3-18" href="#__codelineno-3-18"></a>    <span class="k">for</span> <span class="n">attempt</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">max_retries</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+<a id="__codelineno-3-19" name="__codelineno-3-19" href="#__codelineno-3-19"></a>        <span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-3-20" name="__codelineno-3-20" href="#__codelineno-3-20"></a>            <span class="k">return</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="n">symbol</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="n">lots</span><span class="p">)</span>
+<a id="__codelineno-3-21" name="__codelineno-3-21" href="#__codelineno-3-21"></a>        <span class="k">except</span> <span class="n">ApiExceptionMT4</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-3-22" name="__codelineno-3-22" href="#__codelineno-3-22"></a>            <span class="k">if</span> <span class="n">e</span><span class="o">.</span><span class="n">error</span><span class="o">.</span><span class="n">mql_error_int_code</span> <span class="ow">in</span> <span class="n">RETRYABLE</span> <span class="ow">and</span> <span class="n">attempt</span> <span class="o">&lt;</span> <span class="n">max_retries</span><span class="p">:</span>
+<a id="__codelineno-3-23" name="__codelineno-3-23" href="#__codelineno-3-23"></a>                <span class="k">await</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="n">attempt</span><span class="p">)</span>   <span class="c1"># 1s, 2s, …</span>
+<a id="__codelineno-3-24" name="__codelineno-3-24" href="#__codelineno-3-24"></a>                <span class="k">continue</span>
+<a id="__codelineno-3-25" name="__codelineno-3-25" href="#__codelineno-3-25"></a>            <span class="k">raise</span>
+<a id="__codelineno-3-26" name="__codelineno-3-26" href="#__codelineno-3-26"></a>    <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"failed after </span><span class="si">{</span><span class="n">max_retries</span><span class="si">}</span><span class="s2"> attempts"</span><span class="p">)</span>
+</code></pre></div>
+<p><strong>永久性</strong>錯誤（請勿重試）：<code>ERR_NOT_ENOUGH_MONEY</code> (134),
+<code>ERR_INVALID_STOPS</code> (130), <code>ERR_INVALID_TRADE_VOLUME</code> (131),
+<code>ERR_MARKET_CLOSED</code> (132), <code>ERR_TRADE_DISABLED</code> (133). 請修正請求或相關條件。</p>
+<hr />
+<h2 id="_6">最佳實務<a class="headerlink" href="#_6" title="Permanent link">¶</a></h2>
+<h3 id="_7">✅ 建議<a class="headerlink" href="#_7" title="Permanent link">¶</a></h3>
+<ol>
+<li><strong>以 <code>try/except</code> 包裝交易呼叫</strong> — MT4 以此方式回報失敗。</li>
+<li><strong>檢查 <code>e.error.mql_error_int_code</code></strong>，依確切原因分支處理。</li>
+<li><strong>使用 <code>MqlErrorCode</code> enum</strong>，避免直接寫魔術數字（使用 <code>ERR_NOT_ENOUGH_MONEY</code>，而非 <code>134</code>）。</li>
+<li><strong>僅重試暫時性代碼</strong>，並搭配短暫退避。</li>
+</ol>
+<h3 id="_8">❌ 避免<a class="headerlink" href="#_8" title="Permanent link">¶</a></h3>
+<ol>
+<li><strong>請勿輪詢 <code>returned_code</code></strong> — MT4 沒有此欄位；傳回 ticket 即表示成功。</li>
+<li><strong>請勿重試永久性錯誤</strong>（資金不足、停損停利價位無效、市場關閉）。</li>
+<li><strong>請勿在未留下紀錄的情況下吞掉例外</strong> — 記錄 <code>e.error.mql_error_description</code>。</li>
+</ol>
+<hr />
+<h2 id="_9">快速參考表<a class="headerlink" href="#_9" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>類別</th>
+<th>代碼</th>
+<th>處理方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>成功</strong></td>
+<td>0（<code>ERR_NO_ERROR</code>）+ 傳回的 ticket</td>
+<td>繼續執行</td>
+</tr>
+<tr>
+<td><strong>暫時性</strong></td>
+<td>4, 6, 8, 128, 135, 136, 137, 138, 141, 146</td>
+<td>延遲後重試</td>
+</tr>
+<tr>
+<td><strong>請求無效</strong></td>
+<td>3, 129, 130, 131</td>
+<td>修正參數</td>
+</tr>
+<tr>
+<td><strong>限制</strong></td>
+<td>132, 133, 140, 149, 150</td>
+<td>檢查交易條件</td>
+</tr>
+<tr>
+<td><strong>額度</strong></td>
+<td>134, 148</td>
+<td>減少交易量／平倉訂單</td>
+</tr>
+<tr>
+<td><strong>帳戶／權限</strong></td>
+<td>7, 64, 65</td>
+<td>檢查帳戶與權限</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_10">另請參閱<a class="headerlink" href="#_10" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="../ENUMS_USAGE_REFERENCE/">ENUM 使用參考</a> - 所有 protobuf enum</li>
+<li><a href="../../MT4Account/MT4Account.Master.Overview/">MT4Account API 參考</a> - 低階 API</li>
+<li><a href="../USERCODE_SANDBOX_GUIDE/">使用者程式碼沙箱指南</a> - 實務中的錯誤處理模式</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到頂部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="頁脚" >
+        
+          
+          <a href="../GRPC_STREAM_MANAGEMENT/" class="md-footer__link md-footer__link--prev" aria-label="上一頁: gRPC 串流">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一頁
+              </span>
+              <div class="md-ellipsis">
+                gRPC 串流
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../ENUMS_USAGE_REFERENCE/" class="md-footer__link md-footer__link--next" aria-label="下一頁: ENUM 參考">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一頁
+              </span>
+              <div class="md-ellipsis">
+                ENUM 參考
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2024–2025 MetaRPC. MT4 is a trademark of MetaQuotes Software Corp. This documentation is community-maintained and not affiliated with MetaQuotes.
+
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://github.com/MetaRPC/PyMT4" target="_blank" rel="noopener" title="PyMT4 on GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tracking", "navigation.expand", "navigation.top", "navigation.footer", "content.code.copy", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u62f7\u8c9d", "clipboard.copy": "\u62f7\u8c9d", "search.result.more.one": "\u6b64\u9801\u5c1a\u6709 1 \u500b\u7b26\u5408\u7684\u9805\u76ee", "search.result.more.other": "\u6b64\u9801\u5c1a\u6709 # \u500b\u7b26\u5408\u7684\u9805\u76ee", "search.result.none": "\u6c92\u6709\u627e\u5230\u7b26\u5408\u689d\u4ef6\u7684\u7d50\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u689d\u4ef6\u7684\u7d50\u679c", "search.result.other": "\u627e\u5230 # \u500b\u7b26\u5408\u689d\u4ef6\u7684\u7d50\u679c", "search.result.placeholder": "\u9375\u5165\u4ee5\u958b\u59cb\u6aa2\u7d22", "search.result.term.missing": "\u7f3a\u5931", "select.version": "\u9078\u64c7\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../javascripts/ux.js"></script>
+      
+    
+  </body>
+</html>
