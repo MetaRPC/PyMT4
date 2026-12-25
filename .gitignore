@@ -206,3 +206,7 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 1.md
+
+# Private translation checklist
+/TRANSLATION_PROGRESS.md
+/.tmp-site/
