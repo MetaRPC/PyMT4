@@ -1,0 +1,3424 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Complete Python SDK for MetaTrader 4 trading automation via gRPC">
+      
+      
+      
+        <link rel="canonical" href="https://metarpc.github.io/PyMT4/ta/All_Guides/GLOSSARY/">
+      
+      
+        <link rel="prev" href="../PROJECT_MAP/">
+      
+      
+        <link rel="next" href="../MT4_For_Beginners/">
+      
+      
+        
+          <link rel="alternate" href="../../../All_Guides/GLOSSARY/" hreflang="en">
+        
+          <link rel="alternate" href="../../../zh-Hans/All_Guides/GLOSSARY/" hreflang="zh-Hans">
+        
+          <link rel="alternate" href="../../../zh-Hant/All_Guides/GLOSSARY/" hreflang="zh-Hant">
+        
+          <link rel="alternate" href="../../../ja/All_Guides/GLOSSARY/" hreflang="ja">
+        
+          <link rel="alternate" href="../../../ko/All_Guides/GLOSSARY/" hreflang="ko">
+        
+          <link rel="alternate" href="../../../vi/All_Guides/GLOSSARY/" hreflang="vi">
+        
+          <link rel="alternate" href="../../../th/All_Guides/GLOSSARY/" hreflang="th">
+        
+          <link rel="alternate" href="../../../id/All_Guides/GLOSSARY/" hreflang="id">
+        
+          <link rel="alternate" href="../../../hi/All_Guides/GLOSSARY/" hreflang="hi">
+        
+          <link rel="alternate" href="../../../ar/All_Guides/GLOSSARY/" hreflang="ar">
+        
+          <link rel="alternate" href="../../../ms/All_Guides/GLOSSARY/" hreflang="ms">
+        
+          <link rel="alternate" href="../../../tl/All_Guides/GLOSSARY/" hreflang="tl">
+        
+          <link rel="alternate" href="../../../tr/All_Guides/GLOSSARY/" hreflang="tr">
+        
+          <link rel="alternate" href="../../../fa/All_Guides/GLOSSARY/" hreflang="fa">
+        
+          <link rel="alternate" href="../../../ur/All_Guides/GLOSSARY/" hreflang="ur">
+        
+          <link rel="alternate" href="../../../bn/All_Guides/GLOSSARY/" hreflang="bn">
+        
+          <link rel="alternate" href="./" hreflang="ta">
+        
+          <link rel="alternate" href="../../../my/All_Guides/GLOSSARY/" hreflang="my">
+        
+          <link rel="alternate" href="../../../km/All_Guides/GLOSSARY/" hreflang="km">
+        
+          <link rel="alternate" href="../../../lo/All_Guides/GLOSSARY/" hreflang="lo">
+        
+          <link rel="alternate" href="../../../he/All_Guides/GLOSSARY/" hreflang="he">
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>சொற்களஞ்சியம் - PyMT4 SDK Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../styles/custom.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#pymt4" class="md-skip">
+          உள்ளடக்கத்திற்கு செல்க
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="தலைப்பு">
+    <a href="../../" title="PyMT4 SDK Documentation" class="md-header__button md-logo" aria-label="PyMT4 SDK Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.14 7.5A2.86 2.86 0 0 1 22 10.36v3.78A2.86 2.86 0 0 1 19.14 17H12c0 .39.32.96.71.96H17v1.68a2.86 2.86 0 0 1-2.86 2.86H9.86A2.86 2.86 0 0 1 7 19.64v-3.75a2.85 2.85 0 0 1 2.86-2.85h5.25a2.85 2.85 0 0 0 2.85-2.86V7.5zm-4.28 11.79c-.4 0-.72.3-.72.89s.32.71.72.71a.71.71 0 0 0 .71-.71c0-.59-.32-.89-.71-.89m-10-1.79A2.86 2.86 0 0 1 2 14.64v-3.78A2.86 2.86 0 0 1 4.86 8H12c0-.39-.32-.96-.71-.96H7V5.36A2.86 2.86 0 0 1 9.86 2.5h4.28A2.86 2.86 0 0 1 17 5.36v3.75a2.85 2.85 0 0 1-2.86 2.85H8.89a2.85 2.85 0 0 0-2.85 2.86v2.68zM9.14 5.71c.4 0 .72-.3.72-.89s-.32-.71-.72-.71c-.39 0-.71.12-.71.71s.32.89.71.89"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PyMT4 SDK Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              சொற்களஞ்சியம்
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      
+
+<div class="md-header__option">
+  <div class="md-select md-select--lang">
+    <button class="md-header__button md-lang-button" aria-label="மொழியைத் தேர்ந்தெடுக்கவும்">
+      
+      <span class="md-lang-globe md-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg></span>
+      <span class="md-lang-current">TA</span>
+      <span class="md-lang-caret">▾</span>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          
+          <li class="md-select__item">
+            <a href="../../../All_Guides/GLOSSARY/" hreflang="en"
+               class="md-select__link lang-link">
+              <span class="lang-badge">EN</span>
+              <span class="lang-name">English</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../zh-Hans/All_Guides/GLOSSARY/" hreflang="zh-Hans"
+               class="md-select__link lang-link">
+              <span class="lang-badge">CN</span>
+              <span class="lang-name">简体中文</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../zh-Hant/All_Guides/GLOSSARY/" hreflang="zh-Hant"
+               class="md-select__link lang-link">
+              <span class="lang-badge">TW</span>
+              <span class="lang-name">繁體中文</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ja/All_Guides/GLOSSARY/" hreflang="ja"
+               class="md-select__link lang-link">
+              <span class="lang-badge">JP</span>
+              <span class="lang-name">日本語</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ko/All_Guides/GLOSSARY/" hreflang="ko"
+               class="md-select__link lang-link">
+              <span class="lang-badge">KR</span>
+              <span class="lang-name">한국어</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../vi/All_Guides/GLOSSARY/" hreflang="vi"
+               class="md-select__link lang-link">
+              <span class="lang-badge">VN</span>
+              <span class="lang-name">Tiếng Việt</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../th/All_Guides/GLOSSARY/" hreflang="th"
+               class="md-select__link lang-link">
+              <span class="lang-badge">TH</span>
+              <span class="lang-name">ไทย</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../id/All_Guides/GLOSSARY/" hreflang="id"
+               class="md-select__link lang-link">
+              <span class="lang-badge">ID</span>
+              <span class="lang-name">Bahasa Indonesia</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../hi/All_Guides/GLOSSARY/" hreflang="hi"
+               class="md-select__link lang-link">
+              <span class="lang-badge">IN</span>
+              <span class="lang-name">हिन्दी</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ar/All_Guides/GLOSSARY/" hreflang="ar"
+               class="md-select__link lang-link">
+              <span class="lang-badge">AR</span>
+              <span class="lang-name">العربية</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ms/All_Guides/GLOSSARY/" hreflang="ms"
+               class="md-select__link lang-link">
+              <span class="lang-badge">MY</span>
+              <span class="lang-name">Bahasa Melayu</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../tl/All_Guides/GLOSSARY/" hreflang="tl"
+               class="md-select__link lang-link">
+              <span class="lang-badge">PH</span>
+              <span class="lang-name">Filipino</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../tr/All_Guides/GLOSSARY/" hreflang="tr"
+               class="md-select__link lang-link">
+              <span class="lang-badge">TR</span>
+              <span class="lang-name">Türkçe</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../fa/All_Guides/GLOSSARY/" hreflang="fa"
+               class="md-select__link lang-link">
+              <span class="lang-badge">IR</span>
+              <span class="lang-name">فارسی</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ur/All_Guides/GLOSSARY/" hreflang="ur"
+               class="md-select__link lang-link">
+              <span class="lang-badge">PK</span>
+              <span class="lang-name">اردو</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../bn/All_Guides/GLOSSARY/" hreflang="bn"
+               class="md-select__link lang-link">
+              <span class="lang-badge">BD</span>
+              <span class="lang-name">বাংলা</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="./" hreflang="ta"
+               class="md-select__link lang-link lang-link--active">
+              <span class="lang-badge">TA</span>
+              <span class="lang-name">தமிழ்</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../my/All_Guides/GLOSSARY/" hreflang="my"
+               class="md-select__link lang-link">
+              <span class="lang-badge">MM</span>
+              <span class="lang-name">မြန်မာ</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../km/All_Guides/GLOSSARY/" hreflang="km"
+               class="md-select__link lang-link">
+              <span class="lang-badge">KH</span>
+              <span class="lang-name">ខ្មែរ</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../lo/All_Guides/GLOSSARY/" hreflang="lo"
+               class="md-select__link lang-link">
+              <span class="lang-badge">LA</span>
+              <span class="lang-name">ລາວ</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../he/All_Guides/GLOSSARY/" hreflang="he"
+               class="md-select__link lang-link">
+              <span class="lang-badge">IL</span>
+              <span class="lang-name">עברית</span>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="தேடு" placeholder="தேடு" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="தேடு">
+        
+        <button type="reset" class="md-search__icon md-icon" title="அழிக்கவும்" aria-label="அழிக்கவும்" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            தேடலைத் துவக்குகிறது
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/MetaRPC/PyMT4" title="களஞ்சியத்திற்குச் செல்லவும்" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    MetaRPC/PyMT4
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="வழிசெலுத்தல்" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../" title="PyMT4 SDK Documentation" class="md-nav__button md-logo" aria-label="PyMT4 SDK Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.14 7.5A2.86 2.86 0 0 1 22 10.36v3.78A2.86 2.86 0 0 1 19.14 17H12c0 .39.32.96.71.96H17v1.68a2.86 2.86 0 0 1-2.86 2.86H9.86A2.86 2.86 0 0 1 7 19.64v-3.75a2.85 2.85 0 0 1 2.86-2.85h5.25a2.85 2.85 0 0 0 2.85-2.86V7.5zm-4.28 11.79c-.4 0-.72.3-.72.89s.32.71.72.71a.71.71 0 0 0 .71-.71c0-.59-.32-.89-.71-.89m-10-1.79A2.86 2.86 0 0 1 2 14.64v-3.78A2.86 2.86 0 0 1 4.86 8H12c0-.39-.32-.96-.71-.96H7V5.36A2.86 2.86 0 0 1 9.86 2.5h4.28A2.86 2.86 0 0 1 17 5.36v3.75a2.85 2.85 0 0 1-2.86 2.85H8.89a2.85 2.85 0 0 0-2.85 2.86v2.68zM9.14 5.71c.4 0 .72-.3.72-.89s-.32-.71-.72-.71c-.39 0-.71.12-.71.71s.32.89.71.89"/></svg>
+
+    </a>
+    PyMT4 SDK Documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/MetaRPC/PyMT4" title="களஞ்சியத்திற்குச் செல்லவும்" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    MetaRPC/PyMT4
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    முகப்பு
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    வழிகாட்டிகள்
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    வழிகாட்டிகள்
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GETTING_STARTED/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    தொடங்குதல்
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Your_First_Project/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    உங்கள் முதல் திட்டம்
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PROJECT_MAP/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    திட்ட வரைபடம்
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    சொற்களஞ்சியம்
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    சொற்களஞ்சியம்
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="உள்ளடக்க அட்டவணை">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      உள்ளடக்க அட்டவணை
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🏗️ கட்டமைப்புச் சொற்கள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🏗️ கட்டமைப்புச் சொற்கள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        மூன்று அடுக்கு கட்டமைப்பு
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MT4Account
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4service" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MT4Service
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4sugar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MT4Sugar
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#python-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🧩 Python-க்கே உரிய கருத்துகள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🧩 Python-க்கே உரிய கருத்துகள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#asyncawait" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Async/Await முறை
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dataclass-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataclass-கள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#async-generator-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Async Generator-கள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        கணக்கு நிலையைப் படித்தல்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#context-manager-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Context Manager-கள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📦 தொழில்நுட்பக் கருத்துகள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📦 தொழில்நுட்பக் கருத்துகள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        இயல்பாக்கம்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#risk-lot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Risk அடிப்படையிலான Lot கணக்கீடு
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#point-pip-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Point-களும் Pip-களும்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pip-order" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pip அடிப்படையிலான Order நுழைவு
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trailing-stop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trailing Stop
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#breakeven" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Breakeven
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hedging" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hedging
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pending-order" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pending Order
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#grpc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔌 gRPC மற்றும் நெறிமுறைச் சொற்கள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔌 gRPC மற்றும் நெறிமுறைச் சொற்கள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#grpc_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        gRPC
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#protobuf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Protobuf
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#return-code-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Return Code-களும் பிழைகளும்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#streaming" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📡 Streaming முறை
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🏛️ வர்த்தகச் சொற்கள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🏛️ வர்த்தகச் சொற்கள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        அடிப்படை வர்த்தகச் சொற்கள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#risk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Risk தொகை
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#grid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Grid வர்த்தகம்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scalping" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scalping
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#oco-straddle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        செய்தி வர்த்தகம் (OCO Straddle)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#volume" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Volume வரம்புகள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔑 உள்ளமைவுச் சொற்கள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔑 உள்ளமைவுச் சொற்கள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        அமைப்புக் கோப்பு
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        கூறுகளுக்கு இடையிலான சொற்கள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="கூறுகளுக்கு இடையிலான சொற்கள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        தொகுதி செயல்பாடுகள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 வரலாற்று வினவல்கள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        கல்வித் திட்டம்
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#python-_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Python-க்கே உரிய முறைகள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Python-க்கே உரிய முறைகள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#exception" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exception கையாளுதல்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#type-hint-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Type Hint-கள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#enum-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🧱 Enum-கள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        மேலும் பார்க்க
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MT4_For_Beginners/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    தொடக்கர்களுக்கான MT4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GRPC_STREAM_MANAGEMENT/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    gRPC ஸ்ட்ரீமிங்
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../RETURN_CODES_REFERENCE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    திரும்பும் குறியீடுகள்
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ENUMS_USAGE_REFERENCE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ENUM குறிப்பு
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PROTOBUF_INSPECTOR_GUIDE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protobuf ஆய்வு
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../USERCODE_SANDBOX_GUIDE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UserCode சாண்ட்பாக்ஸ்
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../SYNC_VS_ASYNC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ஒத்திசைவு மற்றும் ஒத்திசைவற்றது
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API குறிப்பு
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    API குறிப்பு
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MT4Account/MT4Account.Master.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MT4Account API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MT4Service/MT4Service.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MT4Service API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MT4Sugar/MT4Sugar.Master.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MT4Sugar API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    உத்திகள்
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    உத்திகள்
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Strategies.Master.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    மேலோட்டம்
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/MarketOneShot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Market One-Shot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/BracketTrailing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bracket + Trailing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/GridDCA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grid DCA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/OcoStraddle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OCO Straddle
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/PendingBracket/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pending Bracket
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Presets/Presets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="உள்ளடக்க அட்டவணை">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      உள்ளடக்க அட்டவணை
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🏗️ கட்டமைப்புச் சொற்கள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🏗️ கட்டமைப்புச் சொற்கள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        மூன்று அடுக்கு கட்டமைப்பு
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MT4Account
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4service" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MT4Service
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4sugar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MT4Sugar
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#python-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🧩 Python-க்கே உரிய கருத்துகள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🧩 Python-க்கே உரிய கருத்துகள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#asyncawait" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Async/Await முறை
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dataclass-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataclass-கள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#async-generator-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Async Generator-கள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        கணக்கு நிலையைப் படித்தல்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#context-manager-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Context Manager-கள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📦 தொழில்நுட்பக் கருத்துகள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📦 தொழில்நுட்பக் கருத்துகள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        இயல்பாக்கம்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#risk-lot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Risk அடிப்படையிலான Lot கணக்கீடு
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#point-pip-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Point-களும் Pip-களும்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pip-order" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pip அடிப்படையிலான Order நுழைவு
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trailing-stop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trailing Stop
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#breakeven" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Breakeven
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hedging" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hedging
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pending-order" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pending Order
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#grpc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔌 gRPC மற்றும் நெறிமுறைச் சொற்கள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔌 gRPC மற்றும் நெறிமுறைச் சொற்கள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#grpc_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        gRPC
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#protobuf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Protobuf
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#return-code-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Return Code-களும் பிழைகளும்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#streaming" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📡 Streaming முறை
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🏛️ வர்த்தகச் சொற்கள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🏛️ வர்த்தகச் சொற்கள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        அடிப்படை வர்த்தகச் சொற்கள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#risk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Risk தொகை
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#grid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Grid வர்த்தகம்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scalping" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scalping
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#oco-straddle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        செய்தி வர்த்தகம் (OCO Straddle)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#volume" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Volume வரம்புகள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔑 உள்ளமைவுச் சொற்கள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔑 உள்ளமைவுச் சொற்கள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        அமைப்புக் கோப்பு
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        கூறுகளுக்கு இடையிலான சொற்கள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="கூறுகளுக்கு இடையிலான சொற்கள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        தொகுதி செயல்பாடுகள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 வரலாற்று வினவல்கள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        கல்வித் திட்டம்
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#python-_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Python-க்கே உரிய முறைகள்
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Python-க்கே உரிய முறைகள்">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#exception" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exception கையாளுதல்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#type-hint-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Type Hint-கள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#enum-" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🧱 Enum-கள்
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        மேலும் பார்க்க
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="pymt4">PyMT4 சொற்களஞ்சியம்<a class="headerlink" href="#pymt4" title="Permanent link">¶</a></h1>
+<blockquote>
+<p>திட்டத்திற்கே உரிய சொற்களும் கருத்துகளும். இந்தச் சொற்களஞ்சியம் PyMT4 கட்டமைப்பு, கூறுகள், மற்றும் codebase முழுவதும் பயன்படுத்தப்படும் வர்த்தக தானியக்கச் சொற்களை உள்ளடக்கியது.</p>
+</blockquote>
+<hr />
+<h2 id="_1">🏗️ கட்டமைப்புச் சொற்கள்<a class="headerlink" href="#_1" title="Permanent link">¶</a></h2>
+<h3 id="_2">மூன்று அடுக்கு கட்டமைப்பு<a class="headerlink" href="#_2" title="Permanent link">¶</a></h3>
+<p>PyMT4-இன் முதன்மை வடிவமைப்பு முறை; மூன்று சுருக்க நிலைகள்:</p>
+<ul>
+<li><strong>அடுக்கு 1 (MT4Account):</strong> MT4 terminal-உடன் கீழ்நிலை gRPC தொடர்பு</li>
+<li><strong>அடுக்கு 2 (MT4Service):</strong> MT4Account மீதான typed facade; வசதியான trade helper-கள் உடன்</li>
+<li><strong>அடுக்கு 3 (MT4Sugar):</strong> தயார் முறைகளுடன் உயர்நிலை ஒரே வரி API</li>
+</ul>
+<hr />
+<h3 id="mt4account">MT4Account<a class="headerlink" href="#mt4account" title="Permanent link">¶</a></h3>
+<p><strong>🔹 அடுக்கு 1 - கீழ்நிலை API</strong></p>
+<p>gRPC நெறிமுறை வழியாக MT4 terminal-ஐ நேரடியாக அணுகும் அடிப்படை அடுக்கு.</p>
+<p><strong>முக்கிய பண்புகள்:</strong></p>
+<ul>
+<li>MT4 terminal-க்கு raw gRPC அழைப்புகள்</li>
+<li>தானியங்கி மறுஇணைப்புடன் உள்ளமைந்த இணைப்பு மீள்திறன் (<code>execute_with_reconnect</code>)</li>
+<li>protobuf Request/Response பொருள்களுடன் செயல்படும்</li>
+<li>முழுக் கட்டுப்பாடு, அதிகபட்ச சிக்கல்</li>
+<li><strong>18 முதன்மை API method-கள்</strong> (கணக்கு, order-கள், வரலாறு, symbol/quote-கள், வர்த்தகம், streaming) மற்றும் இணைப்பு &amp; stream helper-கள்</li>
+<li>protobuf Data பொருள்களைத் திருப்பி அளிக்கும்</li>
+<li>terminal session GUID (<code>terminalInstanceGuid</code>) வழியாக session மேலாண்மை</li>
+</ul>
+<p><strong>எப்போது பயன்படுத்த வேண்டும்:</strong> நுணுக்கமான கட்டுப்பாடு, தனிப்பயன் ஒருங்கிணைப்புகள், தனிப்பயன் wrapper-கள் உருவாக்க வேண்டிய மேம்பட்ட பயனர்கள்.</p>
+<p><strong>இடம்:</strong> <code>package/MetaRpcMT4/mt4_account.py</code> (~1200 வரிகள்)</p>
+<p><strong>ஆவணம்:</strong> <a href="../../MT4Account/MT4Account.Master.Overview/">MT4Account API குறிப்பு</a></p>
+<hr />
+<h3 id="mt4service">MT4Service<a class="headerlink" href="#mt4service" title="Permanent link">¶</a></h3>
+<p><strong>🔸 அடுக்கு 2 - Typed Facade</strong></p>
+<p>proto boilerplate இல்லாமல் எளிய method signature-களை வழங்கும் நடு அடுக்கு.</p>
+<p><strong>முக்கிய பண்புகள்:</strong></p>
+<ul>
+<li><strong>MT4Account-இன் அனைத்து 18 செயல்பாடுகளையும்</strong> ஒன்றுக்கு ஒன்று சுற்றும் (அதே பெயர்கள்: <code>account_summary</code>, <code>opened_orders</code>, <code>orders_history</code>, <code>order_send</code>, <code>quote</code>, …)</li>
+<li>வசதியான <strong>trade helper-கள்</strong> சேர்க்கும்: <code>buy_market</code> / <code>sell_market</code> / <code>buy_limit</code> / <code>sell_limit</code> / <code>buy_stop</code> / <code>sell_stop</code>, <code>close</code>, <code>close_by</code>, <code>close_partial</code>, <code>modify_sl_tp</code></li>
+<li>பகிரப்பட்ட order default-களுக்கு <code>order_send_with_defaults</code> / <code>set_trade_defaults</code></li>
+<li><code>service.sugar</code> property வழியாக உயர்நிலை அடுக்கை வெளிப்படுத்தும்</li>
+<li>முதன்மை நோக்கம்: MT4Sugar கட்டப்படும் கட்டமைப்பு middleware அடுக்கு</li>
+</ul>
+<p><strong>எப்போது பயன்படுத்த வேண்டும்:</strong> Sugar-ஐ விட அதிகக் கட்டுப்பாடும் MT4Account-ஐ விடக் குறைந்த boilerplate-உம் தேவைப்படும் தனிப்பயன் strategy-களை உருவாக்கும்போது.</p>
+<p><strong>இடம்:</strong> <code>app/MT4Service.py</code> (~985 வரிகள்)</p>
+<p><strong>ஆவணம்:</strong> <a href="../../MT4Service/MT4Service.Overview/">MT4Service மேலோட்டம்</a></p>
+<hr />
+<h3 id="mt4sugar">MT4Sugar<a class="headerlink" href="#mt4sugar" title="Permanent link">¶</a></h3>
+<p><strong>🔺 அடுக்கு 3 - வசதி API</strong></p>
+<p>பொதுவான வர்த்தகச் செயல்பாடுகளுக்கான உயர்நிலை API.</p>
+<p><strong>முக்கிய பண்புகள்:</strong></p>
+<ul>
+<li>Async context-manager ஆதரவு (<code>async with MT4Sugar(service) as sugar</code>)</li>
+<li>Pips-முதன்மை helper-கள் (<code>sl_pips</code> / <code>tp_pips</code>, <code>pips_to_price</code>, <code>price_to_pips</code>)</li>
+<li>அறிவார்ந்த default-களுடன் ஒருங்கிணைந்த order நுழைவு (<code>place_order</code>) (<code>set_defaults</code> / <code>with_defaults</code>)</li>
+<li>ஒரே வரி செயல்பாடுகளும் பின்னணி watcher-களும்</li>
+<li>எல்லா இடங்களிலும் type hint-கள்</li>
+<li><strong>~60 உயர்நிலை method-கள்</strong></li>
+<li>பெரும்பாலான பயன்பாடுகளுக்கு <strong>சிறந்த தொடக்கப் புள்ளி</strong></li>
+</ul>
+<p><strong>முக்கிய அம்சங்கள்:</strong></p>
+<ul>
+<li><code>buy_market(symbol, lots=...)</code> - market order திறக்க ஒரே வரி</li>
+<li><code>calc_lot_by_risk(symbol, risk_percent, stop_pips)</code> - risk அடிப்படையில் தானியங்கி lot அளவீடு</li>
+<li><code>buy_market(symbol, lots=..., sl_pips=..., tp_pips=...)</code> - pips-இல் SL/TP-உடன் திறத்தல்</li>
+<li><code>set_trailing_stop(ticket, distance_pips=...)</code> - server-side பாணி trailing</li>
+<li><code>close_all(symbol=...)</code> - மொத்த மூடல் / அவசர வெளியேற்றம்</li>
+</ul>
+<p><strong>எப்போது பயன்படுத்த வேண்டும்:</strong> விரைவு உருவாக்கம், முன்மாதிரி, எளிய strategy-கள், விரைவு script-கள்.</p>
+<p><strong>இடம்:</strong> <code>app/MT4Sugar.py</code> (~2230 வரிகள்)</p>
+<p><strong>ஆவணம்:</strong> <a href="../../MT4Sugar/MT4Sugar.Master.Overview/">MT4Sugar குறிப்பு</a></p>
+<hr />
+<h2 id="python-">🧩 Python-க்கே உரிய கருத்துகள்<a class="headerlink" href="#python-" title="Permanent link">¶</a></h2>
+<h3 id="asyncawait">Async/Await முறை<a class="headerlink" href="#asyncawait" title="Permanent link">¶</a></h3>
+<p>Python-இன் உள்ளமைந்த ஒத்திசைவற்ற நிரலாக்க மாதிரி.</p>
+<p><strong>PyMT4-இல் உள்ள அனைத்து method-களும் async:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4.mt4_account</span><span class="w"> </span><span class="kn">import</span> <span class="n">MT4Account</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">():</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="c1"># பொருளை உருவாக்கி இணைக்கவும்</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n">account</span> <span class="o">=</span> <span class="n">MT4Account</span><span class="p">(</span><span class="n">user</span><span class="o">=</span><span class="n">user</span><span class="p">,</span> <span class="n">password</span><span class="o">=</span><span class="n">password</span><span class="p">,</span> <span class="n">grpc_server</span><span class="o">=</span><span class="s2">"mt4.mrpc.pro:443"</span><span class="p">)</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">connect_by_server_name</span><span class="p">(</span><span class="n">server_name</span><span class="p">,</span> <span class="n">base_chart_symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">timeout_seconds</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>    <span class="c1"># அனைத்து async செயல்பாடுகளுக்கும் 'await' பயன்படுத்த வேண்டும்</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>    <span class="n">summary</span> <span class="o">=</span> <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">account_summary</span><span class="p">()</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Balance: </span><span class="si">{</span><span class="n">summary</span><span class="o">.</span><span class="n">account_balance</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="n">orders</span> <span class="o">=</span> <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">opened_orders</span><span class="p">()</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>    <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">channel</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="c1"># async செயல்பாட்டை இயக்கவும்</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">main</span><span class="p">())</span>
+</code></pre></div></p>
+<p><strong>ஏன் async?</strong></p>
+<ul>
+<li>gRPC அழைப்புகளுக்குத் தடையற்ற I/O</li>
+<li>பல செயல்பாடுகளுக்கு சிறந்த செயல்திறன்</li>
+<li>streaming தரவை திறமையாகக் கையாள முடியும்</li>
+<li>network செயல்பாடுகளுக்கான நிலையான Python முறை</li>
+</ul>
+<p><strong>ஆவணம்:</strong> <a href="https://docs.python.org/3/library/asyncio.html">Python asyncio</a></p>
+<hr />
+<h3 id="dataclass-">Dataclass-கள்<a class="headerlink" href="#dataclass-" title="Permanent link">¶</a></h3>
+<p>Python-இன் கட்டமைக்கப்பட்ட தரவுக் கொள்கலன்கள்.</p>
+<p><strong>Strategy அடுக்கு <code>@dataclass</code> preset-களைப் பயன்படுத்துகிறது</strong> — தெளிவான, typed உள்ளமைவுக்கு:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nd">@dataclass</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="k">class</span><span class="w"> </span><span class="nc">StrategyPreset</span><span class="p">:</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="n">symbol</span><span class="p">:</span> <span class="nb">str</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="n">use_market</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    <span class="n">entry_price</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="n">lots</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="n">magic</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>    <span class="n">deviation_pips</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">2.0</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>    <span class="n">comment</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="nd">@dataclass</span>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="k">class</span><span class="w"> </span><span class="nc">RiskPreset</span><span class="p">:</span>
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>    <span class="n">risk_percent</span><span class="p">:</span> <span class="nb">float</span>
+<a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>    <span class="n">sl_pips</span><span class="p">:</span> <span class="nb">float</span>
+<a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>    <span class="n">tp_pips</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>    <span class="n">trailing_pips</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>    <span class="n">be_trigger_pips</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>    <span class="n">be_plus_pips</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre></div></p>
+<blockquote>
+<p>கணக்குத் தரவு (<code>account_summary</code>) <strong>protobuf பொருளாக</strong> வரும்; dataclass அல்ல.
+அதன் typed field-களை நேரடியாக அணுகவும்:</p>
+</blockquote>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">summary</span> <span class="o">=</span> <span class="k">await</span> <span class="n">service</span><span class="o">.</span><span class="n">account_summary</span><span class="p">()</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nb">print</span><span class="p">(</span><span class="n">summary</span><span class="o">.</span><span class="n">account_balance</span><span class="p">)</span>       <span class="c1"># float</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="nb">print</span><span class="p">(</span><span class="n">summary</span><span class="o">.</span><span class="n">account_equity</span><span class="p">)</span>        <span class="c1"># float</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="nb">print</span><span class="p">(</span><span class="n">summary</span><span class="o">.</span><span class="n">account_margin_free</span><span class="p">)</span>   <span class="c1"># float</span>
+</code></pre></div>
+<p><strong>dataclass-களின் நன்மைகள்:</strong></p>
+<ul>
+<li>IDE autocomplete-க்கு type hint-கள்</li>
+<li>தெளிவான attribute அணுகல் (dict key-கள் இல்லை)</li>
+<li>தானியங்கி <code>__repr__</code> மற்றும் <code>__eq__</code></li>
+</ul>
+<hr />
+<h3 id="async-generator-">Async Generator-கள்<a class="headerlink" href="#async-generator-" title="Permanent link">¶</a></h3>
+<p>தரவை ஒத்திசைவற்ற முறையில் stream செய்ய Python-இன் வழி.</p>
+<p><strong>கீழ்நிலை streaming method-கள் async generator-களைத் திருப்பி அளிக்கும்:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c1"># Streaming ஒரு async generator-ஐத் திருப்பி அளிக்கும்</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="k">async</span> <span class="k">for</span> <span class="n">tick_data</span> <span class="ow">in</span> <span class="n">account</span><span class="o">.</span><span class="n">on_symbol_tick</span><span class="p">([</span><span class="s2">"EURUSD"</span><span class="p">]):</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>    <span class="n">tick</span> <span class="o">=</span> <span class="n">tick_data</span><span class="o">.</span><span class="n">symbol_tick</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Bid: </span><span class="si">{</span><span class="n">tick</span><span class="o">.</span><span class="n">bid</span><span class="si">}</span><span class="s2">, Ask: </span><span class="si">{</span><span class="n">tick</span><span class="o">.</span><span class="n">ask</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>    <span class="c1"># எப்போது வேண்டுமானாலும் நிறுத்தலாம்</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>    <span class="k">if</span> <span class="n">some_condition</span><span class="p">:</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>        <span class="k">break</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="c1"># loop வெளியேறும்போது தானியங்கி சுத்தம்</span>
+</code></pre></div></p>
+<p><strong>முக்கிய விதிகள்:</strong></p>
+<ul>
+<li>தரவைப் பெற <code>async for</code> பயன்படுத்தவும்</li>
+<li>break செய்தால் generator தானாக நிற்கும்</li>
+<li>கைமுறை சுத்தம் தேவையில்லை</li>
+</ul>
+<p><strong>timeout-உடன் எடுத்துக்காட்டு:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>    <span class="k">async</span> <span class="k">for</span> <span class="n">tick_data</span> <span class="ow">in</span> <span class="n">account</span><span class="o">.</span><span class="n">on_symbol_tick</span><span class="p">([</span><span class="s2">"EURUSD"</span><span class="p">]):</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>        <span class="n">tick</span> <span class="o">=</span> <span class="n">tick_data</span><span class="o">.</span><span class="n">symbol_tick</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>        <span class="k">await</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">wait_for</span><span class="p">(</span><span class="n">process_tick</span><span class="p">(</span><span class="n">tick</span><span class="p">),</span> <span class="n">timeout</span><span class="o">=</span><span class="mf">5.0</span><span class="p">)</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="k">except</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">TimeoutError</span><span class="p">:</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">"செயலாக்க timeout"</span><span class="p">)</span>
+</code></pre></div></p>
+<hr />
+<h3 id="_3">கணக்கு நிலையைப் படித்தல்<a class="headerlink" href="#_3" title="Permanent link">¶</a></h3>
+<p>MT4Sugar balance/equity-ஐ property-களாக <strong>வெளிப்படுத்துவதில்லை</strong>. கணக்கு நிலை
+<code>account_summary()</code>-இலிருந்து வரும் (Service அல்லது Account வழியாக); இது protobuf பொருளைத் திருப்பி அளிக்கும்:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">summary</span> <span class="o">=</span> <span class="k">await</span> <span class="n">service</span><span class="o">.</span><span class="n">account_summary</span><span class="p">()</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="n">balance</span>      <span class="o">=</span> <span class="n">summary</span><span class="o">.</span><span class="n">account_balance</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="n">equity</span>       <span class="o">=</span> <span class="n">summary</span><span class="o">.</span><span class="n">account_equity</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="n">margin</span>        <span class="o">=</span> <span class="n">summary</span><span class="o">.</span><span class="n">account_margin</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="n">free_margin</span>   <span class="o">=</span> <span class="n">summary</span><span class="o">.</span><span class="n">account_margin_free</span>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="n">margin_level</span>  <span class="o">=</span> <span class="n">summary</span><span class="o">.</span><span class="n">account_margin_level</span>
+</code></pre></div>
+<p>நேரடி விலைகளுக்கு, Sugar quote helper-களைப் பயன்படுத்தவும்:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="n">q</span>   <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>   <span class="c1"># {"bid": ..., "ask": ..., "time": ...}</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="n">mid</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">mid_price</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>    <span class="c1"># (bid + ask) / 2</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="n">spr</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">spread_pips</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>  <span class="c1"># pips-இல் spread</span>
+</code></pre></div>
+<hr />
+<h3 id="context-manager-">Context Manager-கள்<a class="headerlink" href="#context-manager-" title="Permanent link">¶</a></h3>
+<p>வளங்களைத் தானாகச் சுத்தம் செய்ய Python-இன் முறை.</p>
+<p><strong>MT4Sugar <code>async with</code>-ஐ ஆதரிக்கிறது:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="n">account</span> <span class="o">=</span> <span class="n">MT4Account</span><span class="p">(</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>    <span class="n">user</span><span class="o">=</span><span class="mi">12345678</span><span class="p">,</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>    <span class="n">password</span><span class="o">=</span><span class="s2">"password"</span><span class="p">,</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>    <span class="n">grpc_server</span><span class="o">=</span><span class="s2">"mt4.mrpc.pro:443"</span><span class="p">,</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="p">)</span>
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>
+<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">connect_by_server_name</span><span class="p">(</span>
+<a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>    <span class="n">server_name</span><span class="o">=</span><span class="s2">"EGlobal-Demo"</span><span class="p">,</span>
+<a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a>    <span class="n">base_chart_symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">,</span>
+<a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a><span class="p">)</span>
+<a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a>
+<a id="__codelineno-7-12" name="__codelineno-7-12" href="#__codelineno-7-12"></a><span class="n">service</span> <span class="o">=</span> <span class="n">MT4Service</span><span class="p">(</span><span class="n">account</span><span class="p">)</span>
+<a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a>
+<a id="__codelineno-7-14" name="__codelineno-7-14" href="#__codelineno-7-14"></a><span class="c1"># context manager-உடன் sugar-ஐப் பயன்படுத்தவும்</span>
+<a id="__codelineno-7-15" name="__codelineno-7-15" href="#__codelineno-7-15"></a><span class="k">async</span> <span class="k">with</span> <span class="n">MT4Sugar</span><span class="p">(</span><span class="n">service</span><span class="p">)</span> <span class="k">as</span> <span class="n">sugar</span><span class="p">:</span>
+<a id="__codelineno-7-16" name="__codelineno-7-16" href="#__codelineno-7-16"></a>    <span class="n">q</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+<a id="__codelineno-7-17" name="__codelineno-7-17" href="#__codelineno-7-17"></a>    <span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-7-18" name="__codelineno-7-18" href="#__codelineno-7-18"></a>
+<a id="__codelineno-7-19" name="__codelineno-7-19" href="#__codelineno-7-19"></a><span class="c1"># கைமுறை channel சுத்தம் இன்னும் பரிந்துரைக்கப்படுகிறது</span>
+<a id="__codelineno-7-20" name="__codelineno-7-20" href="#__codelineno-7-20"></a><span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">channel</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
+</code></pre></div></p>
+<p><strong>ஏன் context manager-கள்?</strong></p>
+<ul>
+<li>தெளிவான code அமைப்பு</li>
+<li>நிலையான Python முறை</li>
+<li>வரம்புக்குட்பட்ட வளப் பயன்பாடு</li>
+</ul>
+<p><strong>முக்கியம்: கைமுறை channel சுத்தம்</strong></p>
+<p><code>account.channel</code> என்பது MT4 terminal-க்கான gRPC இணைப்பு. <code>await account.channel.close()</code>-ஐ அழைத்து:</p>
+<ul>
+<li>நிலையான gRPC இணைப்பை மூடவும்</li>
+<li>network வளங்களை விடுவிக்கவும்</li>
+<li>இணைப்பு கசிவுகளைத் தடுக்கவும்</li>
+</ul>
+<p><strong>சரியான சுத்தத்துடன் பரிந்துரைக்கப்பட்ட முறை:</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="n">account</span> <span class="o">=</span> <span class="n">MT4Account</span><span class="p">(</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>    <span class="n">user</span><span class="o">=</span><span class="mi">12345678</span><span class="p">,</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>    <span class="n">password</span><span class="o">=</span><span class="s2">"password"</span><span class="p">,</span>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>    <span class="n">grpc_server</span><span class="o">=</span><span class="s2">"mt4.mrpc.pro:443"</span><span class="p">,</span>
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="p">)</span>
+<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a>
+<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a>    <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">connect_by_server_name</span><span class="p">(</span>
+<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a>        <span class="n">server_name</span><span class="o">=</span><span class="s2">"EGlobal-Demo"</span><span class="p">,</span>
+<a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a>        <span class="n">base_chart_symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">,</span>
+<a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a>    <span class="p">)</span>
+<a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a>
+<a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a>    <span class="n">service</span> <span class="o">=</span> <span class="n">MT4Service</span><span class="p">(</span><span class="n">account</span><span class="p">)</span>
+<a id="__codelineno-8-14" name="__codelineno-8-14" href="#__codelineno-8-14"></a>    <span class="n">sugar</span> <span class="o">=</span> <span class="n">service</span><span class="o">.</span><span class="n">sugar</span>
+<a id="__codelineno-8-15" name="__codelineno-8-15" href="#__codelineno-8-15"></a>
+<a id="__codelineno-8-16" name="__codelineno-8-16" href="#__codelineno-8-16"></a>    <span class="c1"># இங்கே வேலை செய்யவும்</span>
+<a id="__codelineno-8-17" name="__codelineno-8-17" href="#__codelineno-8-17"></a>    <span class="n">q</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+<a id="__codelineno-8-18" name="__codelineno-8-18" href="#__codelineno-8-18"></a>    <span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-8-19" name="__codelineno-8-19" href="#__codelineno-8-19"></a>
+<a id="__codelineno-8-20" name="__codelineno-8-20" href="#__codelineno-8-20"></a><span class="k">finally</span><span class="p">:</span>
+<a id="__codelineno-8-21" name="__codelineno-8-21" href="#__codelineno-8-21"></a>    <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">channel</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>  <span class="c1"># எப்போதும் சுத்தம் செய்யவும்</span>
+</code></pre></div>
+<hr />
+<h2 id="_4">📦 தொழில்நுட்பக் கருத்துகள்<a class="headerlink" href="#_4" title="Permanent link">¶</a></h2>
+<h3 id="_5">இயல்பாக்கம்<a class="headerlink" href="#_5" title="Permanent link">¶</a></h3>
+<p>வர்த்தக அளவுருக்களை broker தேவைகளுக்கு ஏற்பச் சரிசெய்தல்.</p>
+<p><strong>எவை இயல்பாக்கப்படும்:</strong></p>
+<ul>
+<li><strong>அளவுகள் (lots):</strong> broker-இன் volume step-க்கு வட்டமிடப்படும் (எ.கா. 0.01)</li>
+<li><strong>விலைகள்:</strong> symbol-இன் digits/tick size-க்கு வட்டமிடப்படும் (எ.கா. EURUSD-க்கு 5 தசம இடங்கள்)</li>
+</ul>
+<p><strong>PyMT4-இல்:</strong> நீங்கள் ஊகிக்க வேண்டியதில்லை என்பதற்காக MT4Sugar வெளிப்படையான helper-களை வழங்குகிறது:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="c1"># lot அளவை broker-இன் volume step-க்கு வட்டமிடவும்</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="n">lots</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">normalize_lot</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="mf">0.0234</span><span class="p">)</span>   <span class="c1"># -&gt; 0.02</span>
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>
+<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="c1"># விலையை symbol-இன் digits-க்கு வட்டமிடவும்</span>
+<a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="n">price</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">normalize_price</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="mf">1.09876543</span><span class="p">)</span>  <span class="c1"># -&gt; 1.09877</span>
+<a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a>
+<a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a><span class="c1"># symbol-க்கான Point / pip அளவு</span>
+<a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a><span class="n">point</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">point</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>       <span class="c1"># எ.கா. 0.00001 (5-இலக்க broker)</span>
+<a id="__codelineno-9-9" name="__codelineno-9-9" href="#__codelineno-9-9"></a><span class="n">pip</span>   <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">pip_size</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>    <span class="c1"># எ.கா. 0.0001</span>
+</code></pre></div>
+<blockquote>
+<p><code>buy_market</code> / <code>buy_limit</code> / … lot-களையும் விலைகளையும் உள்ளேயே இயல்பாக்கும்; எனவே
+உங்கள் சொந்தக் கணக்கீடுகளுக்கு மட்டுமே கைமுறை இயல்பாக்கம் தேவை.</p>
+</blockquote>
+<hr />
+<h3 id="risk-lot">Risk அடிப்படையிலான Lot கணக்கீடு<a class="headerlink" href="#risk-lot" title="Permanent link">¶</a></h3>
+<p>நிலையான lot அளவுக்குப் பதிலாக கணக்கு risk அடிப்படையில் position அளவைக் கணக்கிடுதல்.</p>
+<p><strong>Method-கள் (MT4Sugar):</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="c1"># கொடுக்கப்பட்ட % risk மற்றும் pips-இல் SL தூரத்திற்கான lot அளவு</span>
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="n">lots</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">calc_lot_by_risk</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">risk_percent</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">stop_pips</span><span class="o">=</span><span class="mi">50</span><span class="p">)</span>
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>
+<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="c1"># risk அடிப்படையிலான lot-ஐப் பயன்படுத்தித் திறக்கவும்</span>
+<a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="n">lots</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">50</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">100</span><span class="p">)</span>
+<a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>
+<a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="c1"># கொடுக்கப்பட்ட lot + SL தூரத்திற்கான பண risk</span>
+<a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="n">cash_risk</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">calc_cash_risk</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.10</span><span class="p">,</span> <span class="n">stop_pips</span><span class="o">=</span><span class="mi">50</span><span class="p">)</span>
+</code></pre></div>
+<p><strong>பயன்பாடு:</strong> அனைத்து வர்த்தகங்களிலும் சீரான risk மேலாண்மை.</p>
+<hr />
+<h3 id="point-pip-">Point-களும் Pip-களும்<a class="headerlink" href="#point-pip-" title="Permanent link">¶</a></h3>
+<p><strong>Point:</strong> ஒரு symbol-க்கான மிகச்சிறிய விலை நகர்வு (1 tick).</p>
+<p><strong>Pip:</strong> பாரம்பரிய forex அலகு (பெரும்பாலான ஜோடிகளுக்கு 0.0001).</p>
+<p><strong>தொடர்பு:</strong></p>
+<ul>
+<li><strong>5-இலக்க broker-கள்:</strong> 1 pip = 10 point-கள் (EURUSD: 1.10000 → 1.10010 = 1 pip)</li>
+<li><strong>3-இலக்க broker-கள்:</strong> 1 pip = 10 point-கள் (USDJPY: 110.000 → 110.010 = 1 pip)</li>
+</ul>
+<p><strong>PyMT4-இல்:</strong> MT4Sugar <strong>pips-முதன்மை</strong> — கைக் கணக்கீட்டுக்குப் பதிலாக helper-களால் மாற்றவும்:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="c1"># pip அளவு / point அளவு</span>
+<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="n">pip</span>   <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">pip_size</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>              <span class="c1"># 0.0001</span>
+<a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="n">point</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">point</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>                 <span class="c1"># 0.00001</span>
+<a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a>
+<a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="c1"># pips &lt;-&gt; முழுமையான விலை வேறுபாட்டை மாற்றவும்</span>
+<a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a><span class="n">delta</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">pips_to_price</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="mi">20</span><span class="p">)</span>     <span class="c1"># 20 pips -&gt; 0.0020</span>
+<a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="n">pips</span>  <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">price_to_pips</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="mf">0.0020</span><span class="p">)</span> <span class="c1"># 0.0020  -&gt; 20 pips</span>
+</code></pre></div>
+<hr />
+<h3 id="pip-order">Pip அடிப்படையிலான Order நுழைவு<a class="headerlink" href="#pip-order" title="Permanent link">¶</a></h3>
+<p>SL/TP-ஐ pips-இல் குறிப்பிட்டு order-களைத் திறத்தல் (forex வர்த்தகர்களுக்குப் பழக்கமானது).</p>
+<p><strong>Method-கள் (MT4Sugar):</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="c1"># pips-இல் SL/TP-உடன் market order-கள்</span>
+<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+<a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">sell_market</span><span class="p">(</span><span class="s2">"GBPUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+<a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a>
+<a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="c1"># Pending order-கள்: முழுமையான விலை + pips-இல் SL/TP</span>
+<a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="n">ask</span> <span class="o">=</span> <span class="p">(</span><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">))[</span><span class="s2">"ask"</span><span class="p">]</span>
+<a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_limit</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="n">ask</span> <span class="o">-</span> <span class="mf">0.0020</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+<a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a>
+<a id="__codelineno-12-9" name="__codelineno-12-9" href="#__codelineno-12-9"></a><span class="n">bid</span> <span class="o">=</span> <span class="p">(</span><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">))[</span><span class="s2">"bid"</span><span class="p">]</span>
+<a id="__codelineno-12-10" name="__codelineno-12-10" href="#__codelineno-12-10"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">sell_limit</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="n">bid</span> <span class="o">+</span> <span class="mf">0.0020</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+</code></pre></div>
+<blockquote>
+<p>pip வகைகளுக்குப் பதிலாக முழுமையான <code>sl_price=</code> / <code>tp_price=</code>-ஐயும் அனுப்பலாம்.</p>
+</blockquote>
+<hr />
+<h3 id="trailing-stop">Trailing Stop<a class="headerlink" href="#trailing-stop" title="Permanent link">¶</a></h3>
+<p>லாபத் திசையில் விலையைப் பின்தொடரும் இயங்குநிலை Stop Loss.</p>
+<p><strong>PyMT4-இல்:</strong> MT4Sugar உங்களுக்காக பின்னணி trailing worker-ஐ இயக்கும்:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="c1"># trailing தொடங்கவும்: SL-ஐ விலைக்குப் பின்னால் ~20 pips வைத்து, 5-pip படிகளில் புதுப்பிக்கவும்</span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">set_trailing_stop</span><span class="p">(</span><span class="n">ticket</span><span class="p">,</span> <span class="n">distance_pips</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">step_pips</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>
+<a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="c1"># அந்த ticket-இன் trailing-ஐ நிறுத்தவும்</span>
+<a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">unset_trailing_stop</span><span class="p">(</span><span class="n">ticket</span><span class="p">)</span>
+</code></pre></div>
+<p><strong>பயன்பாடு:</strong> போக்குச் சந்தைகளில் லாபத்தைப் பூட்டுதல்.</p>
+<hr />
+<h3 id="breakeven">Breakeven<a class="headerlink" href="#breakeven" title="Permanent link">¶</a></h3>
+<p>risk-ஐ நீக்க Stop Loss-ஐ நுழைவு விலைக்கு (அல்லது அதற்கு அப்பால்) நகர்த்துதல்.</p>
+<p><strong>Method-கள் (MT4Sugar):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="c1"># நுழைவு விலையிலிருந்து breakeven விலையைக் கணக்கிடவும் (sync helper — await தேவையில்லை)</span>
+<a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="n">bp</span> <span class="o">=</span> <span class="n">sugar</span><span class="o">.</span><span class="n">breakeven_price</span><span class="p">(</span><span class="n">entry_price</span><span class="o">=</span><span class="mf">1.10000</span><span class="p">,</span> <span class="n">commission</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">swap</span><span class="o">=</span><span class="mf">0.0</span><span class="p">)</span>
+<a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>
+<a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a><span class="c1"># order போதுமான அளவு லாபத்தில் இருக்கும்போது SL-ஐ தானாக breakeven-க்கு நகர்த்தவும்</span>
+<a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">auto_breakeven</span><span class="p">(</span><span class="n">ticket</span><span class="p">,</span> <span class="n">trigger_pips</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">plus_pips</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a>
+<a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a><span class="c1"># அல்லது SL-ஐ கைமுறையாக முழுமையான விலைக்கு நகர்த்தவும்</span>
+<a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">modify_sl_tp_by_price</span><span class="p">(</span><span class="n">ticket</span><span class="p">,</span> <span class="n">sl_price</span><span class="o">=</span><span class="n">bp</span><span class="p">)</span>
+</code></pre></div></p>
+<hr />
+<h3 id="hedging">Hedging<a class="headerlink" href="#hedging" title="Permanent link">¶</a></h3>
+<p>தற்போதைய லாப/நஷ்ட நிலையைப் பூட்ட எதிர் order திறத்தல்.</p>
+<p><strong>செயலாக்கம்:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="c1"># முதன்மை order</span>
+<a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="n">buy_ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.10</span><span class="p">)</span>
+<a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a>
+<a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="c1"># ... விலை உங்களுக்கு எதிராக நகர்கிறது ...</span>
+<a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a>
+<a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a><span class="c1"># Hedge</span>
+<a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a><span class="n">sell_ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">sell_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.10</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>எச்சரிக்கை:</strong> அனைத்து broker-களும்/ஒழுங்குமுறைகளும் hedging-ஐ அனுமதிப்பதில்லை. அமெரிக்க broker-கள் பொதுவாக இதை ஆதரிப்பதில்லை.</p>
+<hr />
+<h3 id="pending-order">Pending Order<a class="headerlink" href="#pending-order" title="Permanent link">¶</a></h3>
+<p>விலை குறிப்பிட்ட நிலையை அடையும்போது தானாகச் செயல்படும் order.</p>
+<p><strong>வகைகள்:</strong></p>
+<ul>
+<li><strong>BUY LIMIT:</strong> தற்போதைய விலைக்குக் கீழே வாங்குதல் (பின்னடைவு, பின் உயர்வு எதிர்பார்ப்பு)</li>
+<li><strong>SELL LIMIT:</strong> தற்போதைய விலைக்கு மேலே விற்றல் (ஏற்றம், பின் இறக்கம் எதிர்பார்ப்பு)</li>
+<li><strong>BUY STOP:</strong> தற்போதைய விலைக்கு மேலே வாங்குதல் (மேல்நோக்கிய breakout)</li>
+<li><strong>SELL STOP:</strong> தற்போதைய விலைக்குக் கீழே விற்றல் (கீழ்நோக்கிய breakout)</li>
+</ul>
+<p><strong>Method-கள் (MT4Sugar):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="c1"># SL/TP இல்லாமல் Buy limit</span>
+<a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_limit</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="mf">1.09950</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>
+<a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a><span class="c1"># pips-இல் SL/TP-உடன் Buy limit</span>
+<a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_limit</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="mf">1.09950</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+<a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a>
+<a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a><span class="c1"># முழுமையான SL/TP-உடன் Sell stop</span>
+<a id="__codelineno-16-8" name="__codelineno-16-8" href="#__codelineno-16-8"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">sell_stop</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="mf">1.09950</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span>
+<a id="__codelineno-16-9" name="__codelineno-16-9" href="#__codelineno-16-9"></a>                               <span class="n">sl_price</span><span class="o">=</span><span class="mf">1.10000</span><span class="p">,</span> <span class="n">tp_price</span><span class="o">=</span><span class="mf">1.09900</span><span class="p">)</span>
+<a id="__codelineno-16-10" name="__codelineno-16-10" href="#__codelineno-16-10"></a>
+<a id="__codelineno-16-11" name="__codelineno-16-11" href="#__codelineno-16-11"></a><span class="c1"># pending order-களை ரத்து செய்யவும் (விருப்பமாக symbol/magic மூலம் வடிகட்டலாம்)</span>
+<a id="__codelineno-16-12" name="__codelineno-16-12" href="#__codelineno-16-12"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">cancel_pendings</span><span class="p">(</span><span class="n">symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+</code></pre></div></p>
+<hr />
+<h2 id="grpc">🔌 gRPC மற்றும் நெறிமுறைச் சொற்கள்<a class="headerlink" href="#grpc" title="Permanent link">¶</a></h2>
+<h3 id="grpc_1">gRPC<a class="headerlink" href="#grpc_1" title="Permanent link">¶</a></h3>
+<p>HTTP/2-ஐப் பயன்படுத்தும் உயர் செயல்திறன் RPC (Remote Procedure Call) framework.</p>
+<p><strong>PyMT4-இல்:</strong></p>
+<ul>
+<li>MT4Account அடுக்கு MetaRPC gateway-க்கு gRPC request-களை அனுப்பும்</li>
+<li>அனைத்து செயல்பாடுகளுக்கும் Request/Response முறை</li>
+<li>தடையற்ற அழைப்புகளுக்கு Async/await</li>
+</ul>
+<p><strong>இணைப்பு அமைப்பு:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="n">account</span> <span class="o">=</span> <span class="n">MT4Account</span><span class="p">(</span>
+<a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a>    <span class="n">user</span><span class="o">=</span><span class="mi">12345678</span><span class="p">,</span>
+<a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a>    <span class="n">password</span><span class="o">=</span><span class="s2">"password"</span><span class="p">,</span>
+<a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a>    <span class="n">grpc_server</span><span class="o">=</span><span class="s2">"mt4.mrpc.pro:443"</span><span class="p">,</span>
+<a id="__codelineno-17-5" name="__codelineno-17-5" href="#__codelineno-17-5"></a><span class="p">)</span>
+<a id="__codelineno-17-6" name="__codelineno-17-6" href="#__codelineno-17-6"></a>
+<a id="__codelineno-17-7" name="__codelineno-17-7" href="#__codelineno-17-7"></a><span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">connect_by_server_name</span><span class="p">(</span>
+<a id="__codelineno-17-8" name="__codelineno-17-8" href="#__codelineno-17-8"></a>    <span class="n">server_name</span><span class="o">=</span><span class="s2">"EGlobal-Demo"</span><span class="p">,</span>
+<a id="__codelineno-17-9" name="__codelineno-17-9" href="#__codelineno-17-9"></a>    <span class="n">base_chart_symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">,</span>
+<a id="__codelineno-17-10" name="__codelineno-17-10" href="#__codelineno-17-10"></a><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>ஆவணம்:</strong> <a href="https://grpc.io/docs/languages/python/">gRPC Python</a></p>
+<hr />
+<h3 id="protobuf">Protobuf<a class="headerlink" href="#protobuf" title="Permanent link">¶</a></h3>
+<p>Protocol Buffers - Google-இன் மொழி-நடுநிலை தரவு serialization வடிவம்.</p>
+<p><strong>PyMT4-இல்:</strong></p>
+<ul>
+<li>அனைத்து MT4Account method-களும் protobuf Request/Response செய்திகளைப் பயன்படுத்தும்</li>
+<li><code>MetaRpcMT4.mt4_term_api_*_pb2</code> module-களாக உருவாக்கப்படும்</li>
+<li>திறமையான binary serialization, type-safe செய்தி அமைப்புகள்</li>
+</ul>
+<p><strong>எடுத்துக்காட்டு:</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4</span><span class="w"> </span><span class="kn">import</span> <span class="n">mt4_term_api_trading_helper_pb2</span> <span class="k">as</span> <span class="n">trading_helper_pb2</span>
+<a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>
+<a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a><span class="c1"># ENUM மதிப்புகள் உருவாக்கப்பட்ட pb2 module-களில் உள்ளன</span>
+<a id="__codelineno-18-4" name="__codelineno-18-4" href="#__codelineno-18-4"></a><span class="n">op</span> <span class="o">=</span> <span class="n">trading_helper_pb2</span><span class="o">.</span><span class="n">OrderSendOperationType</span><span class="o">.</span><span class="n">OC_OP_BUY</span>
+</code></pre></div>
+<blockquote>
+<p>MT4Account protobuf Data பொருள்களைத் திருப்பி அளிக்கும். MT4Service மற்றும் MT4Sugar நீங்கள் பொதுவாகத் தேவைப்படும் பகுதிகளை
+எளிய Python type-களாக (float, int, dict, int ticket) பிரித்து எடுக்கும்.</p>
+</blockquote>
+<hr />
+<h3 id="return-code-">Return Code-களும் பிழைகளும்<a class="headerlink" href="#return-code-" title="Permanent link">¶</a></h3>
+<p>PyMT4-இல் வர்த்தகத் தோல்விகள் எவ்வாறு வெளிப்படும்.</p>
+<ul>
+<li>சேவையகம் பிழை திருப்பி அனுப்பும்போது <strong>MT4Account</strong> <code>ApiExceptionMT4</code>-ஐ எழுப்பும்; இணைப்பதற்கு
+  முன் method அழைத்தால் <code>ConnectExceptionMT4</code>-ஐ எழுப்பும்.</li>
+<li><strong>MT4Sugar</strong> கட்டமைக்கப்பட்ட விவரங்களுடன் <code>MT4Error</code> துணைவகுப்புகளை (<code>OrderRejected</code>, <code>ModifyRejected</code>,
+  <code>ConnectivityError</code>, <code>RateLimitExceeded</code>) எழுப்பும்.</li>
+<li>Order helper-கள் வெற்றி பெற்றால் <strong>ticket எண்ணை</strong> (<code>int</code>) திருப்பி அளிக்கும்.</li>
+</ul>
+<p><strong>எடுத்துக்காட்டு:</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4.mt4_account</span><span class="w"> </span><span class="kn">import</span> <span class="n">ApiExceptionMT4</span>
+<a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">app.Helper.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">OrderRejected</span>
+<a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a>
+<a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a>    <span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"வர்த்தகம் வெற்றி! Ticket: </span><span class="si">{</span><span class="n">ticket</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-19-7" name="__codelineno-19-7" href="#__codelineno-19-7"></a><span class="k">except</span> <span class="n">OrderRejected</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-19-8" name="__codelineno-19-8" href="#__codelineno-19-8"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Order நிராகரிக்கப்பட்டது: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-19-9" name="__codelineno-19-9" href="#__codelineno-19-9"></a><span class="k">except</span> <span class="n">ApiExceptionMT4</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-19-10" name="__codelineno-19-10" href="#__codelineno-19-10"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"சேவையகப் பிழை: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p><strong>ஆவணம்:</strong> <a href="../RETURN_CODES_REFERENCE/">Return Code-கள் குறிப்பு</a></p>
+<hr />
+<h3 id="streaming">📡 Streaming முறை<a class="headerlink" href="#streaming" title="Permanent link">¶</a></h3>
+<p>நேரடித் தரவு stream-கள்.</p>
+<p><strong>கீழ்நிலை (MT4Account-இல் async generator-கள்):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="c1"># tick தரவை stream செய்யவும்</span>
+<a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a><span class="k">async</span> <span class="k">for</span> <span class="n">tick_data</span> <span class="ow">in</span> <span class="n">account</span><span class="o">.</span><span class="n">on_symbol_tick</span><span class="p">([</span><span class="s2">"EURUSD"</span><span class="p">]):</span>
+<a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a>    <span class="n">tick</span> <span class="o">=</span> <span class="n">tick_data</span><span class="o">.</span><span class="n">symbol_tick</span>
+<a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Bid: </span><span class="si">{</span><span class="n">tick</span><span class="o">.</span><span class="n">bid</span><span class="si">}</span><span class="s2">, Ask: </span><span class="si">{</span><span class="n">tick</span><span class="o">.</span><span class="n">ask</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a>    <span class="k">if</span> <span class="n">should_stop</span><span class="p">:</span>
+<a id="__codelineno-20-6" name="__codelineno-20-6" href="#__codelineno-20-6"></a>        <span class="k">break</span>  <span class="c1"># தானியங்கி சுத்தம்</span>
+<a id="__codelineno-20-7" name="__codelineno-20-7" href="#__codelineno-20-7"></a>
+<a id="__codelineno-20-8" name="__codelineno-20-8" href="#__codelineno-20-8"></a><span class="c1"># வர்த்தக நிகழ்வுகளை stream செய்யவும்</span>
+<a id="__codelineno-20-9" name="__codelineno-20-9" href="#__codelineno-20-9"></a><span class="k">async</span> <span class="k">for</span> <span class="n">ev</span> <span class="ow">in</span> <span class="n">account</span><span class="o">.</span><span class="n">on_trade</span><span class="p">():</span>
+<a id="__codelineno-20-10" name="__codelineno-20-10" href="#__codelineno-20-10"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"வகை: </span><span class="si">{</span><span class="n">ev</span><span class="o">.</span><span class="n">type</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-20-11" name="__codelineno-20-11" href="#__codelineno-20-11"></a>
+<a id="__codelineno-20-12" name="__codelineno-20-12" href="#__codelineno-20-12"></a><span class="c1"># திறந்த order P&amp;L புதுப்பிப்புகளை stream செய்யவும்</span>
+<a id="__codelineno-20-13" name="__codelineno-20-13" href="#__codelineno-20-13"></a><span class="k">async</span> <span class="k">for</span> <span class="n">ev</span> <span class="ow">in</span> <span class="n">account</span><span class="o">.</span><span class="n">on_opened_orders_profit</span><span class="p">():</span>
+<a id="__codelineno-20-14" name="__codelineno-20-14" href="#__codelineno-20-14"></a>    <span class="k">for</span> <span class="n">o</span> <span class="ow">in</span> <span class="n">ev</span><span class="o">.</span><span class="n">opened_orders_with_profit_updated</span><span class="p">:</span>
+<a id="__codelineno-20-15" name="__codelineno-20-15" href="#__codelineno-20-15"></a>        <span class="nb">print</span><span class="p">(</span><span class="n">o</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>உயர்நிலை (MT4Sugar-இல் callback watcher-கள்):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="c1"># callback-ஐப் பதிவு செய்யவும்; watch id-ஐத் திருப்பி அளிக்கும்</span>
+<a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a><span class="k">def</span><span class="w"> </span><span class="nf">on_tick</span><span class="p">(</span><span class="n">t</span><span class="p">):</span>
+<a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">t</span><span class="p">)</span>
+<a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a>
+<a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a><span class="n">watch_id</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">watch_ticks</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">on_tick</span><span class="p">)</span>
+<a id="__codelineno-21-6" name="__codelineno-21-6" href="#__codelineno-21-6"></a><span class="c1"># ... பின்னர் ...</span>
+<a id="__codelineno-21-7" name="__codelineno-21-7" href="#__codelineno-21-7"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">unwatch</span><span class="p">(</span><span class="n">watch_id</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>timeout-உடன் (Python 3.11+):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>
+<a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a><span class="k">async</span> <span class="k">with</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">timeout</span><span class="p">(</span><span class="mi">60</span><span class="p">):</span>  <span class="c1"># அதிகபட்சம் 60 வினாடிகள்</span>
+<a id="__codelineno-22-4" name="__codelineno-22-4" href="#__codelineno-22-4"></a>    <span class="k">async</span> <span class="k">for</span> <span class="n">tick_data</span> <span class="ow">in</span> <span class="n">account</span><span class="o">.</span><span class="n">on_symbol_tick</span><span class="p">([</span><span class="s2">"EURUSD"</span><span class="p">]):</span>
+<a id="__codelineno-22-5" name="__codelineno-22-5" href="#__codelineno-22-5"></a>        <span class="n">process</span><span class="p">(</span><span class="n">tick_data</span><span class="o">.</span><span class="n">symbol_tick</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>ஆவணம்:</strong> <a href="../GRPC_STREAM_MANAGEMENT/">gRPC Stream மேலாண்மை</a></p>
+<hr />
+<h2 id="_6">🏛️ வர்த்தகச் சொற்கள்<a class="headerlink" href="#_6" title="Permanent link">¶</a></h2>
+<h3 id="_7">அடிப்படை வர்த்தகச் சொற்கள்<a class="headerlink" href="#_7" title="Permanent link">¶</a></h3>
+<p>MT4-உடன் பணியாற்றுவதற்கு முன் ஒவ்வொரு வர்த்தகரும் புரிந்துகொள்ள வேண்டிய முதன்மை வர்த்தகக் கருத்துகள்.</p>
+<table>
+<thead>
+<tr>
+<th>சொல்</th>
+<th>விளக்கம்</th>
+<th>எடுத்துக்காட்டு / விவரங்கள்</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Bid</strong></td>
+<td>broker உங்களிடமிருந்து <strong>வாங்கும்</strong> விலை (நீங்கள் Bid-இல் <strong>விற்கிறீர்கள்</strong>)</td>
+<td>EURUSD Bid: 1.10000</td>
+</tr>
+<tr>
+<td><strong>Ask</strong></td>
+<td>broker உங்களுக்கு <strong>விற்கும்</strong> விலை (நீங்கள் Ask-இல் <strong>வாங்குகிறீர்கள்</strong>)</td>
+<td>EURUSD Ask: 1.10002</td>
+</tr>
+<tr>
+<td><strong>Spread</strong></td>
+<td>Ask மற்றும் Bid இடையிலான வேறுபாடு (broker-இன் கட்டணம்)</td>
+<td>Ask 1.10002 − Bid 1.10000 = 2 pips spread</td>
+</tr>
+<tr>
+<td><strong>Long / Buy</strong></td>
+<td>BUY order திறத்தல் (விலை உயரும்போது லாபம்)</td>
+<td>1.10000-இல் EURUSD வாங்கி, 1.10050-இல் மூடினால் = +50 pips</td>
+</tr>
+<tr>
+<td><strong>Short / Sell</strong></td>
+<td>SELL order திறத்தல் (விலை இறங்கும்போது லாபம்)</td>
+<td>1.10000-இல் EURUSD விற்று, 1.09950-இல் மூடினால் = +50 pips</td>
+</tr>
+<tr>
+<td><strong>Order</strong></td>
+<td>கணக்கில் ஒரு வர்த்தகம் — market அல்லது pending (MT4-இல் ஒரே order பட்டியல்)</td>
+<td>BUY 0.1 lot EURUSD at 1.10000</td>
+</tr>
+<tr>
+<td><strong>Market Order</strong></td>
+<td>தற்போதைய விலையில் உடனடியாகச் செயல்படும் order</td>
+<td>தற்போதைய Ask விலையில் EURUSD வாங்குதல்</td>
+</tr>
+<tr>
+<td><strong>Pending Order</strong></td>
+<td>விலை ஒரு நிலையை அடையும்போது தானாகத் தூண்டப்படும் order</td>
+<td>BUY LIMIT at 1.09950</td>
+</tr>
+<tr>
+<td><strong>Lot / Volume</strong></td>
+<td>position அளவு (1 lot = அடிப்படை நாணயத்தின் 100,000 அலகுகள்)</td>
+<td>0.01 lot = 1,000 அலகுகள் (micro lot)</td>
+</tr>
+<tr>
+<td><strong>Stop Loss (SL)</strong></td>
+<td>தானியங்கி நஷ்டக் கட்டுப்பாட்டு வெளியேற்றத்திற்கான விலை நிலை</td>
+<td>1.09950-இல் SL நஷ்டத்தை 50 pips-க்கு வரம்பிடும்</td>
+</tr>
+<tr>
+<td><strong>Take Profit (TP)</strong></td>
+<td>தானியங்கி லாப எடுப்பு வெளியேற்றத்திற்கான விலை நிலை</td>
+<td>1.10050-இல் TP 50 pips லாபத்தைப் பூட்டும்</td>
+</tr>
+<tr>
+<td><strong>Pip</strong></td>
+<td>விலை நகர்வின் நிலையான அலகு (பெரும்பாலான forex-க்கு 0.0001)</td>
+<td>EURUSD: 1.10000 → 1.10010 = 1 pip</td>
+</tr>
+<tr>
+<td><strong>Point</strong></td>
+<td>மிகச்சிறிய விலை நகர்வு (1 tick)</td>
+<td>5-இலக்க broker-க்கு: 1 pip = 10 point-கள்</td>
+</tr>
+<tr>
+<td><strong>Leverage</strong></td>
+<td>broker-இடமிருந்து கடன் வாங்கிய மூலதனம் (எ.கா. 1:100)</td>
+<td>1:100-உடன், $1,000 margin-ஆல் $100,000-ஐக் கட்டுப்படுத்தலாம்</td>
+</tr>
+<tr>
+<td><strong>Margin</strong></td>
+<td>திறந்த order-களுக்கான பிணையமாகப் பூட்டப்பட்ட நிதி</td>
+<td>1 lot EURUSD at 1:100 ≈ $1,000 margin</td>
+</tr>
+<tr>
+<td><strong>Free Margin</strong></td>
+<td>புதிய order-களைத் திறக்கக் கிடைக்கும் நிதி</td>
+<td>Equity − Margin</td>
+</tr>
+<tr>
+<td><strong>Balance</strong></td>
+<td>திறந்த order-களைக் கருதாத கணக்கு நிதி</td>
+<td>தொடக்க வைப்பு + மூடப்பட்ட வர்த்தகங்களின் P/L</td>
+</tr>
+<tr>
+<td><strong>Equity</strong></td>
+<td>தற்போதைய கணக்கு மதிப்பு (Balance ± மிதக்கும் P/L)</td>
+<td>Balance $10,000 + மிதக்கும் $500 = Equity $10,500</td>
+</tr>
+<tr>
+<td><strong>Floating P/L</strong></td>
+<td>திறந்த order-களின் உணரப்படாத லாபம்/நஷ்டம்</td>
+<td>Order தற்போது +$50 (இன்னும் மூடப்படவில்லை)</td>
+</tr>
+<tr>
+<td><strong>Margin Level</strong></td>
+<td>Equity-க்கும் Margin-க்கும் உள்ள விகிதம் (%)</td>
+<td>Equity $10,500 / Margin $1,000 = 1050%</td>
+</tr>
+<tr>
+<td><strong>Margin Call</strong></td>
+<td>Margin Level ஒரு வரம்புக்குக் கீழே இறங்கும்போது எச்சரிக்கை</td>
+<td>Broker 100% Margin Level-இல் எச்சரிக்கும்</td>
+</tr>
+<tr>
+<td><strong>Stop Out</strong></td>
+<td>Margin Level மிகக் குறைவாக இருக்கும்போது கட்டாய மூடல்</td>
+<td>Broker ~50% Margin Level-இல் order-களை மூடும்</td>
+</tr>
+<tr>
+<td><strong>Drawdown</strong></td>
+<td>உச்ச balance/equity-இலிருந்து வீழ்ச்சி</td>
+<td>உச்சம் $11,000 → $10,000 = $1,000 drawdown</td>
+</tr>
+<tr>
+<td><strong>Slippage</strong></td>
+<td>எதிர்பார்த்த விலைக்கும் செயல்படுத்தப்பட்ட விலைக்கும் உள்ள வேறுபாடு</td>
+<td>கோரப்பட்டது 1.10000, நிரப்பப்பட்டது 1.10003 = 3 pts slippage</td>
+</tr>
+</tbody>
+</table>
+<p><strong>API பயன்பாட்டிற்கு முக்கியமானது:</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="c1"># விலைகள்</span>
+<a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a><span class="n">q</span>   <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>   <span class="c1"># {"bid": ..., "ask": ..., "time": ...}</span>
+<a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a><span class="n">mid</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">mid_price</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+<a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a>
+<a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a><span class="c1"># கணக்கு நிலை</span>
+<a id="__codelineno-23-6" name="__codelineno-23-6" href="#__codelineno-23-6"></a><span class="n">summary</span> <span class="o">=</span> <span class="k">await</span> <span class="n">service</span><span class="o">.</span><span class="n">account_summary</span><span class="p">()</span>
+<a id="__codelineno-23-7" name="__codelineno-23-7" href="#__codelineno-23-7"></a><span class="n">balance</span> <span class="o">=</span> <span class="n">summary</span><span class="o">.</span><span class="n">account_balance</span>
+<a id="__codelineno-23-8" name="__codelineno-23-8" href="#__codelineno-23-8"></a><span class="n">equity</span>  <span class="o">=</span> <span class="n">summary</span><span class="o">.</span><span class="n">account_equity</span>
+<a id="__codelineno-23-9" name="__codelineno-23-9" href="#__codelineno-23-9"></a>
+<a id="__codelineno-23-10" name="__codelineno-23-10" href="#__codelineno-23-10"></a><span class="c1"># திறந்த order-கள்</span>
+<a id="__codelineno-23-11" name="__codelineno-23-11" href="#__codelineno-23-11"></a><span class="n">buy_ticket</span>  <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-23-12" name="__codelineno-23-12" href="#__codelineno-23-12"></a><span class="n">sell_ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">sell_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-23-13" name="__codelineno-23-13" href="#__codelineno-23-13"></a>
+<a id="__codelineno-23-14" name="__codelineno-23-14" href="#__codelineno-23-14"></a><span class="c1"># order-ஐ மூடவும்</span>
+<a id="__codelineno-23-15" name="__codelineno-23-15" href="#__codelineno-23-15"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="n">buy_ticket</span><span class="p">)</span>
+<a id="__codelineno-23-16" name="__codelineno-23-16" href="#__codelineno-23-16"></a>
+<a id="__codelineno-23-17" name="__codelineno-23-17" href="#__codelineno-23-17"></a><span class="c1"># SL/TP-ஐ மாற்றவும் (முழுமையான விலைகள்)</span>
+<a id="__codelineno-23-18" name="__codelineno-23-18" href="#__codelineno-23-18"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">modify_sl_tp_by_price</span><span class="p">(</span><span class="n">buy_ticket</span><span class="p">,</span> <span class="n">sl_price</span><span class="o">=</span><span class="mf">1.09950</span><span class="p">,</span> <span class="n">tp_price</span><span class="o">=</span><span class="mf">1.10050</span><span class="p">)</span>
+</code></pre></div>
+<hr />
+<h3 id="risk">Risk தொகை<a class="headerlink" href="#risk" title="Permanent link">¶</a></h3>
+<p>Stop Loss தாக்கினால் நீங்கள் இழக்கத் தயாராக இருக்கும் கணக்குத் தொகை.</p>
+<p><strong>பயன்படுத்தப்படும் இடம்:</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="c1"># 50-pip SL-உடன் 2% risk-க்கான lot அளவு</span>
+<a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a><span class="n">lots</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">calc_lot_by_risk</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">risk_percent</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">stop_pips</span><span class="o">=</span><span class="mi">50</span><span class="p">)</span>
+<a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a>
+<a id="__codelineno-24-4" name="__codelineno-24-4" href="#__codelineno-24-4"></a><span class="c1"># risk அடிப்படையிலான lot-உடன் திறக்கவும்</span>
+<a id="__codelineno-24-5" name="__codelineno-24-5" href="#__codelineno-24-5"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="n">lots</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">50</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">100</span><span class="p">)</span>
+</code></pre></div>
+<hr />
+<h3 id="grid">Grid வர்த்தகம்<a class="headerlink" href="#grid" title="Permanent link">¶</a></h3>
+<p>தற்போதைய விலையைச் சுற்றி சம இடைவெளிகளில் பல pending order-களை வைக்கும் strategy.</p>
+<p><strong>எவ்வாறு செயல்படுகிறது:</strong></p>
+<ol>
+<li>தற்போதைய விலைக்குக் கீழே Buy Limit order-களை வைக்கவும் (எ.கா. ஒவ்வொரு 20 pips-க்கும்)</li>
+<li>தற்போதைய விலைக்கு மேலே Sell Limit order-களை வைக்கவும் (எ.கா. ஒவ்வொரு 20 pips-க்கும்)</li>
+<li>விலை அலைபாயும்போது, order-கள் தூண்டப்பட்டு TP-இல் மூடப்படும்</li>
+<li>வரம்புக்குட்பட்ட சந்தைகளில் சிறப்பாகச் செயல்படும்</li>
+</ol>
+<p><strong>செயலாக்கம்:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="n">grid_step_pips</span> <span class="o">=</span> <span class="mi">20</span>
+<a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a><span class="n">levels</span> <span class="o">=</span> <span class="mi">5</span>
+<a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a>
+<a id="__codelineno-25-4" name="__codelineno-25-4" href="#__codelineno-25-4"></a><span class="n">q</span>   <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+<a id="__codelineno-25-5" name="__codelineno-25-5" href="#__codelineno-25-5"></a><span class="n">ask</span><span class="p">,</span> <span class="n">bid</span> <span class="o">=</span> <span class="n">q</span><span class="p">[</span><span class="s2">"ask"</span><span class="p">],</span> <span class="n">q</span><span class="p">[</span><span class="s2">"bid"</span><span class="p">]</span>
+<a id="__codelineno-25-6" name="__codelineno-25-6" href="#__codelineno-25-6"></a>
+<a id="__codelineno-25-7" name="__codelineno-25-7" href="#__codelineno-25-7"></a><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">levels</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+<a id="__codelineno-25-8" name="__codelineno-25-8" href="#__codelineno-25-8"></a>    <span class="n">offset</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">pips_to_price</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">i</span> <span class="o">*</span> <span class="n">grid_step_pips</span><span class="p">)</span>
+<a id="__codelineno-25-9" name="__codelineno-25-9" href="#__codelineno-25-9"></a>
+<a id="__codelineno-25-10" name="__codelineno-25-10" href="#__codelineno-25-10"></a>    <span class="c1"># Ask-க்குக் கீழே Buy Limit</span>
+<a id="__codelineno-25-11" name="__codelineno-25-11" href="#__codelineno-25-11"></a>    <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_limit</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="n">ask</span> <span class="o">-</span> <span class="n">offset</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+<a id="__codelineno-25-12" name="__codelineno-25-12" href="#__codelineno-25-12"></a>
+<a id="__codelineno-25-13" name="__codelineno-25-13" href="#__codelineno-25-13"></a>    <span class="c1"># Bid-க்கு மேலே Sell Limit</span>
+<a id="__codelineno-25-14" name="__codelineno-25-14" href="#__codelineno-25-14"></a>    <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">sell_limit</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="n">bid</span> <span class="o">+</span> <span class="n">offset</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+</code></pre></div></p>
+<blockquote>
+<p>திட்டம் தயார் <code>grid_dca</code> orchestrator-ஐ வழங்குகிறது — Strategies ஆவணங்களைப் பார்க்கவும்.</p>
+</blockquote>
+<p><strong>எச்சரிக்கை:</strong> அதிக ஏற்ற இறக்கம் பல order-களைத் தூண்டி, வெளிப்பாட்டை அதிகரிக்கலாம்.</p>
+<hr />
+<h3 id="scalping">Scalping<a class="headerlink" href="#scalping" title="Permanent link">¶</a></h3>
+<p>சிறிய லாபங்களுடன் (5–25 pips) இறுக்கமான stop-களுடன் (10–20 pips) விரைவு strategy.</p>
+<p><strong>செயலாக்கம்:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="c1"># 10-pip SL, 15-pip TP-உடன் scalp</span>
+<a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">15</span><span class="p">)</span>
+</code></pre></div></p>
+<hr />
+<h3 id="oco-straddle">செய்தி வர்த்தகம் (OCO Straddle)<a class="headerlink" href="#oco-straddle" title="Permanent link">¶</a></h3>
+<p>முக்கிய செய்தி நிகழ்வுக்கு முன் விலையின் இரு பக்கங்களிலும் stop order-களை வைத்தல்.</p>
+<p><strong>செயலாக்கம்:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="n">q</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+<a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a><span class="n">offset</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">pips_to_price</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="mi">30</span><span class="p">)</span>   <span class="c1"># 30 pips</span>
+<a id="__codelineno-27-3" name="__codelineno-27-3" href="#__codelineno-27-3"></a>
+<a id="__codelineno-27-4" name="__codelineno-27-4" href="#__codelineno-27-4"></a><span class="n">buy_ticket</span>  <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_stop</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="n">q</span><span class="p">[</span><span class="s2">"ask"</span><span class="p">]</span> <span class="o">+</span> <span class="n">offset</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-27-5" name="__codelineno-27-5" href="#__codelineno-27-5"></a><span class="n">sell_ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">sell_stop</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="n">q</span><span class="p">[</span><span class="s2">"bid"</span><span class="p">]</span> <span class="o">-</span> <span class="n">offset</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-27-6" name="__codelineno-27-6" href="#__codelineno-27-6"></a>
+<a id="__codelineno-27-7" name="__codelineno-27-7" href="#__codelineno-27-7"></a><span class="c1"># ... ஒரு பக்கம் தூண்டப்பட்ட பிறகு, மீதமுள்ள pending order-ஐ நீக்கவும் ...</span>
+<a id="__codelineno-27-8" name="__codelineno-27-8" href="#__codelineno-27-8"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">cancel_pendings</span><span class="p">(</span><span class="n">symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+</code></pre></div></p>
+<blockquote>
+<p>திட்டம் தயார் <code>oco_straddle</code> orchestrator-ஐ வழங்குகிறது — Strategies ஆவணங்களைப் பார்க்கவும்.</p>
+</blockquote>
+<p><strong>எச்சரிக்கை:</strong> செய்திகளின் போது slippage இரு order-களையும் தூண்டலாம்.</p>
+<hr />
+<h3 id="volume">Volume வரம்புகள்<a class="headerlink" href="#volume" title="Permanent link">¶</a></h3>
+<p>order அளவில் broker கட்டுப்பாடுகள் (min / max / step).</p>
+<p><strong>PyMT4-இல்:</strong> <code>normalize_lot</code> எந்த மதிப்பையும் broker-இன் அனுமதிக்கப்பட்ட வரம்பு மற்றும் step-க்குள் பொருத்தும்:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="n">lots</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">normalize_lot</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="mf">0.0234</span><span class="p">)</span>   <span class="c1"># -&gt; 0.02 (step 0.01)</span>
+</code></pre></div>
+<p>மூல min/max/step வெளிப்படையாகத் தேவைப்பட்டால், அவை MT4Account நிலையில்
+<code>symbol_params_many</code>-இலிருந்து வரும்.</p>
+<hr />
+<h2 id="_8">🔑 உள்ளமைவுச் சொற்கள்<a class="headerlink" href="#_8" title="Permanent link">¶</a></h2>
+<h3 id="_9">அமைப்புக் கோப்பு<a class="headerlink" href="#_9" title="Permanent link">¶</a></h3>
+<p>எடுத்துக்காட்டுகள் இணைப்பு அமைப்புகளை <code>examples/0_common/settings.json</code>-இலிருந்து படிக்கும்:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a><span class="p">{</span>
+<a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a><span class="w">  </span><span class="nt">"user"</span><span class="p">:</span><span class="w"> </span><span class="mi">12345678</span><span class="p">,</span>
+<a id="__codelineno-29-3" name="__codelineno-29-3" href="#__codelineno-29-3"></a><span class="w">  </span><span class="nt">"password"</span><span class="p">:</span><span class="w"> </span><span class="s2">"YOUR_MT4_PASSWORD"</span><span class="p">,</span>
+<a id="__codelineno-29-4" name="__codelineno-29-4" href="#__codelineno-29-4"></a><span class="w">  </span><span class="nt">"grpc_server"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mt4.mrpc.pro:443"</span><span class="p">,</span>
+<a id="__codelineno-29-5" name="__codelineno-29-5" href="#__codelineno-29-5"></a><span class="w">  </span><span class="nt">"mt_cluster"</span><span class="p">:</span><span class="w"> </span><span class="s2">"EGlobal-Demo"</span><span class="p">,</span>
+<a id="__codelineno-29-6" name="__codelineno-29-6" href="#__codelineno-29-6"></a><span class="w">  </span><span class="nt">"test_symbol"</span><span class="p">:</span><span class="w"> </span><span class="s2">"EURUSD"</span><span class="p">,</span>
+<a id="__codelineno-29-7" name="__codelineno-29-7" href="#__codelineno-29-7"></a><span class="w">  </span><span class="nt">"test_volume"</span><span class="p">:</span><span class="w"> </span><span class="mf">0.01</span><span class="p">,</span>
+<a id="__codelineno-29-8" name="__codelineno-29-8" href="#__codelineno-29-8"></a><span class="w">  </span><span class="nt">"api_key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"TRIAL"</span>
+<a id="__codelineno-29-9" name="__codelineno-29-9" href="#__codelineno-29-9"></a><span class="p">}</span>
+</code></pre></div>
+<p><code>examples/0_common/demo_helpers.py</code> இந்தக் கோப்பை ஏற்றும்; அமைக்கப்பட்டால் கோப்பை மேலெழுதும் இரண்டு environment
+variable-களையும் மதிக்கும்:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a><span class="nv">MRPC_API_KEY</span><span class="o">=</span>mrpc_live_...<span class="w">        </span><span class="c1"># overrides api_key</span>
+<a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a><span class="nv">MRPC_GRPC_SERVER</span><span class="o">=</span>mt4.mrpc.pro:443<span class="w"> </span><span class="c1"># overrides grpc_server</span>
+</code></pre></div>
+<p><strong>Python-இல் ஏற்றவும்:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">demo_helpers</span><span class="w"> </span><span class="kn">import</span> <span class="n">load_settings</span><span class="p">,</span> <span class="n">create_and_connect_mt4</span>
+<a id="__codelineno-31-2" name="__codelineno-31-2" href="#__codelineno-31-2"></a>
+<a id="__codelineno-31-3" name="__codelineno-31-3" href="#__codelineno-31-3"></a><span class="n">config</span>  <span class="o">=</span> <span class="n">load_settings</span><span class="p">()</span>
+<a id="__codelineno-31-4" name="__codelineno-31-4" href="#__codelineno-31-4"></a><span class="n">account</span> <span class="o">=</span> <span class="k">await</span> <span class="n">create_and_connect_mt4</span><span class="p">(</span><span class="n">config</span><span class="p">)</span>
+</code></pre></div></p>
+<blockquote>
+<p><strong>உண்மையான சான்றுகளை ஒருபோதும் commit செய்ய வேண்டாம்.</strong> commit செய்யப்பட்ட <code>settings.json</code>
+placeholder-களுடன் வரும்; <code>.terminal_id</code> git-ignored.</p>
+</blockquote>
+<hr />
+<h2 id="_10">கூறுகளுக்கு இடையிலான சொற்கள்<a class="headerlink" href="#_10" title="Permanent link">¶</a></h2>
+<h3 id="_11">தொகுதி செயல்பாடுகள்<a class="headerlink" href="#_11" title="Permanent link">¶</a></h3>
+<p>ஒரே நேரத்தில் பல order-களில் ஒரு செயலைச் செயல்படுத்துதல்.</p>
+<p><strong>Method-கள் (MT4Sugar):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a><span class="c1"># அனைத்து திறந்த order-களையும் மூடவும் (விருப்பமாக வடிகட்டலாம்)</span>
+<a id="__codelineno-32-2" name="__codelineno-32-2" href="#__codelineno-32-2"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">close_all</span><span class="p">()</span>                    <span class="c1"># அனைத்தும்</span>
+<a id="__codelineno-32-3" name="__codelineno-32-3" href="#__codelineno-32-3"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">close_all</span><span class="p">(</span><span class="n">symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">)</span>     <span class="c1"># symbol வாரியாக</span>
+<a id="__codelineno-32-4" name="__codelineno-32-4" href="#__codelineno-32-4"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">close_all</span><span class="p">(</span><span class="n">only_profit</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>    <span class="c1"># லாபகரமானவை மட்டும்</span>
+<a id="__codelineno-32-5" name="__codelineno-32-5" href="#__codelineno-32-5"></a>
+<a id="__codelineno-32-6" name="__codelineno-32-6" href="#__codelineno-32-6"></a><span class="c1"># pending order-களை ரத்து செய்யவும்</span>
+<a id="__codelineno-32-7" name="__codelineno-32-7" href="#__codelineno-32-7"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">cancel_pendings</span><span class="p">(</span><span class="n">symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>பயன்பாடு:</strong> அவசர வெளியேற்றங்கள், session முடிவு சுத்தம், strategy மீட்டமைப்பு.</p>
+<hr />
+<h3 id="_12">📝 வரலாற்று வினவல்கள்<a class="headerlink" href="#_12" title="Permanent link">¶</a></h3>
+<p>பகுப்பாய்வுக்காக கடந்த order-களைப் பெறுதல்.</p>
+<p><strong>கீழ்நிலை (MT4Account):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span><span class="p">,</span> <span class="n">timedelta</span><span class="p">,</span> <span class="n">timezone</span>
+<a id="__codelineno-33-2" name="__codelineno-33-2" href="#__codelineno-33-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4</span><span class="w"> </span><span class="kn">import</span> <span class="n">mt4_term_api_account_helper_pb2</span> <span class="k">as</span> <span class="n">account_helper_pb2</span>
+<a id="__codelineno-33-3" name="__codelineno-33-3" href="#__codelineno-33-3"></a>
+<a id="__codelineno-33-4" name="__codelineno-33-4" href="#__codelineno-33-4"></a><span class="n">to_time</span> <span class="o">=</span> <span class="n">datetime</span><span class="o">.</span><span class="n">now</span><span class="p">(</span><span class="n">timezone</span><span class="o">.</span><span class="n">utc</span><span class="p">)</span>
+<a id="__codelineno-33-5" name="__codelineno-33-5" href="#__codelineno-33-5"></a><span class="n">from_time</span> <span class="o">=</span> <span class="n">to_time</span> <span class="o">-</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">days</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+<a id="__codelineno-33-6" name="__codelineno-33-6" href="#__codelineno-33-6"></a>
+<a id="__codelineno-33-7" name="__codelineno-33-7" href="#__codelineno-33-7"></a><span class="n">history</span> <span class="o">=</span> <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">orders_history</span><span class="p">(</span>
+<a id="__codelineno-33-8" name="__codelineno-33-8" href="#__codelineno-33-8"></a>    <span class="n">sort_mode</span><span class="o">=</span><span class="n">account_helper_pb2</span><span class="o">.</span><span class="n">EnumOrderHistorySortType</span><span class="o">.</span><span class="n">HISTORY_SORT_BY_CLOSE_TIME_DESC</span><span class="p">,</span>
+<a id="__codelineno-33-9" name="__codelineno-33-9" href="#__codelineno-33-9"></a>    <span class="n">from_time</span><span class="o">=</span><span class="n">from_time</span><span class="p">,</span>
+<a id="__codelineno-33-10" name="__codelineno-33-10" href="#__codelineno-33-10"></a>    <span class="n">to_time</span><span class="o">=</span><span class="n">to_time</span><span class="p">,</span>
+<a id="__codelineno-33-11" name="__codelineno-33-11" href="#__codelineno-33-11"></a>    <span class="n">page_number</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+<a id="__codelineno-33-12" name="__codelineno-33-12" href="#__codelineno-33-12"></a>    <span class="n">items_per_page</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span>
+<a id="__codelineno-33-13" name="__codelineno-33-13" href="#__codelineno-33-13"></a><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>உயர்நிலை (MT4Sugar):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a><span class="n">closed</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">find_orders</span><span class="p">(</span><span class="n">state</span><span class="o">=</span><span class="s2">"closed"</span><span class="p">,</span> <span class="n">symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>பயன்பாடு:</strong> செயல்திறன் பகுப்பாய்வு, வர்த்தகப் பதிவுகள், strategy சரிபார்ப்பு.</p>
+<hr />
+<h3 id="_13">கல்வித் திட்டம்<a class="headerlink" href="#_13" title="Permanent link">¶</a></h3>
+<p>PyMT4 எடுத்துக்காட்டுகளும் helper-களும் கல்விப் பொருட்களும் API விளக்கங்களும் ஆகும்; production வர்த்தக அமைப்புகள் அல்ல.</p>
+<p><strong>தாக்கங்கள்:</strong></p>
+<ul>
+<li>code மற்றும் முறைகளைப் படியுங்கள் ✅</li>
+<li>உங்கள் தேவைகளுக்கு மாற்றுங்கள் ✅</li>
+<li>demo கணக்குகளில் சோதியுங்கள் ✅</li>
+<li>உங்கள் strategy-களுக்கான வார்ப்புருக்களாகப் பயன்படுத்துங்கள் ✅</li>
+<li>உண்மையான பணத்துடன் உள்ளபடியே பயன்படுத்த வேண்டாம் ❌</li>
+<li>production-தர risk மேலாண்மையை எதிர்பார்க்க வேண்டாம் ❌</li>
+</ul>
+<p><strong>நினைவில் கொள்ளுங்கள்:</strong> இவை கல்வி எடுத்துக்காட்டுகள்; போரில் சோதிக்கப்பட்ட production அமைப்புகள் அல்ல.</p>
+<hr />
+<h2 id="python-_1">Python-க்கே உரிய முறைகள்<a class="headerlink" href="#python-_1" title="Permanent link">¶</a></h2>
+<h3 id="exception">Exception கையாளுதல்<a class="headerlink" href="#exception" title="Permanent link">¶</a></h3>
+<p>API பிழைகளுக்கான Python-இன் பிழைக் கையாளுதல் பொறிமுறை.</p>
+<p><strong>இணைப்பு / API exception-கள்:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4.mt4_account</span><span class="w"> </span><span class="kn">import</span> <span class="n">ConnectExceptionMT4</span><span class="p">,</span> <span class="n">ApiExceptionMT4</span>
+<a id="__codelineno-35-2" name="__codelineno-35-2" href="#__codelineno-35-2"></a>
+<a id="__codelineno-35-3" name="__codelineno-35-3" href="#__codelineno-35-3"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-35-4" name="__codelineno-35-4" href="#__codelineno-35-4"></a>    <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">connect_by_server_name</span><span class="p">(</span>
+<a id="__codelineno-35-5" name="__codelineno-35-5" href="#__codelineno-35-5"></a>        <span class="n">server_name</span><span class="o">=</span><span class="s2">"EGlobal-Demo"</span><span class="p">,</span>
+<a id="__codelineno-35-6" name="__codelineno-35-6" href="#__codelineno-35-6"></a>        <span class="n">base_chart_symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">,</span>
+<a id="__codelineno-35-7" name="__codelineno-35-7" href="#__codelineno-35-7"></a>    <span class="p">)</span>
+<a id="__codelineno-35-8" name="__codelineno-35-8" href="#__codelineno-35-8"></a><span class="k">except</span> <span class="n">ConnectExceptionMT4</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-35-9" name="__codelineno-35-9" href="#__codelineno-35-9"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"இணைப்பு தோல்வி: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-35-10" name="__codelineno-35-10" href="#__codelineno-35-10"></a><span class="k">except</span> <span class="n">ApiExceptionMT4</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-35-11" name="__codelineno-35-11" href="#__codelineno-35-11"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"API பிழை: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>வர்த்தகச் செயல்பாட்டுப் பிழைகள் (Sugar அடுக்கு):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">app.Helper.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">MT4Error</span><span class="p">,</span> <span class="n">OrderRejected</span>
+<a id="__codelineno-36-2" name="__codelineno-36-2" href="#__codelineno-36-2"></a>
+<a id="__codelineno-36-3" name="__codelineno-36-3" href="#__codelineno-36-3"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-36-4" name="__codelineno-36-4" href="#__codelineno-36-4"></a>    <span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-36-5" name="__codelineno-36-5" href="#__codelineno-36-5"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Order திறக்கப்பட்டது: ticket </span><span class="si">{</span><span class="n">ticket</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-36-6" name="__codelineno-36-6" href="#__codelineno-36-6"></a><span class="k">except</span> <span class="n">OrderRejected</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-36-7" name="__codelineno-36-7" href="#__codelineno-36-7"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Order நிராகரிக்கப்பட்டது: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-36-8" name="__codelineno-36-8" href="#__codelineno-36-8"></a><span class="k">except</span> <span class="n">MT4Error</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-36-9" name="__codelineno-36-9" href="#__codelineno-36-9"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"SDK பிழை: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div></p>
+<hr />
+<h3 id="type-hint-">Type Hint-கள்<a class="headerlink" href="#type-hint-" title="Permanent link">¶</a></h3>
+<p>சிறந்த IDE ஆதரவுக்கான Python-இன் விருப்ப நிலையான typing.</p>
+<p><strong>அனைத்து PyMT4 code-உம் type hint-களைப் பயன்படுத்தும்:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Optional</span>
+<a id="__codelineno-37-2" name="__codelineno-37-2" href="#__codelineno-37-2"></a>
+<a id="__codelineno-37-3" name="__codelineno-37-3" href="#__codelineno-37-3"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">buy_market</span><span class="p">(</span>
+<a id="__codelineno-37-4" name="__codelineno-37-4" href="#__codelineno-37-4"></a>    <span class="bp">self</span><span class="p">,</span>
+<a id="__codelineno-37-5" name="__codelineno-37-5" href="#__codelineno-37-5"></a>    <span class="n">symbol</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-37-6" name="__codelineno-37-6" href="#__codelineno-37-6"></a>    <span class="o">*</span><span class="p">,</span>
+<a id="__codelineno-37-7" name="__codelineno-37-7" href="#__codelineno-37-7"></a>    <span class="n">lots</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-37-8" name="__codelineno-37-8" href="#__codelineno-37-8"></a>    <span class="n">sl_pips</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-37-9" name="__codelineno-37-9" href="#__codelineno-37-9"></a>    <span class="n">tp_pips</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-37-10" name="__codelineno-37-10" href="#__codelineno-37-10"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+<a id="__codelineno-37-11" name="__codelineno-37-11" href="#__codelineno-37-11"></a><span class="w">    </span><span class="sd">"""BUY market order-ஐத் திறக்கும். ticket எண்ணைத் திருப்பி அளிக்கும்."""</span>
+<a id="__codelineno-37-12" name="__codelineno-37-12" href="#__codelineno-37-12"></a>    <span class="o">...</span>
+</code></pre></div></p>
+<p><strong>நன்மைகள்:</strong></p>
+<ul>
+<li>IDE autocomplete</li>
+<li>நிலையான type சரிபார்ப்பு (mypy)</li>
+<li>இயக்கத்திற்கு முன் பிழைகளைப் பிடித்தல்</li>
+</ul>
+<hr />
+<h3 id="enum-">🧱 Enum-கள்<a class="headerlink" href="#enum-" title="Permanent link">¶</a></h3>
+<p>protobuf மதிப்புகளுக்கான பெயரிடப்பட்ட மாறிலிகள்.</p>
+<p><strong>PyMT4 enum-கள் உருவாக்கப்பட்ட <code>mt4_term_api_*_pb2</code> module-களில் உள்ளன:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4</span><span class="w"> </span><span class="kn">import</span> <span class="n">mt4_term_api_trading_helper_pb2</span> <span class="k">as</span> <span class="n">trading_helper_pb2</span>
+<a id="__codelineno-38-2" name="__codelineno-38-2" href="#__codelineno-38-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4</span><span class="w"> </span><span class="kn">import</span> <span class="n">mt4_term_api_account_helper_pb2</span> <span class="k">as</span> <span class="n">account_helper_pb2</span>
+<a id="__codelineno-38-3" name="__codelineno-38-3" href="#__codelineno-38-3"></a>
+<a id="__codelineno-38-4" name="__codelineno-38-4" href="#__codelineno-38-4"></a><span class="c1"># Order செயல்பாடு (order_send பயன்படுத்தும்)</span>
+<a id="__codelineno-38-5" name="__codelineno-38-5" href="#__codelineno-38-5"></a><span class="n">op</span> <span class="o">=</span> <span class="n">trading_helper_pb2</span><span class="o">.</span><span class="n">OrderSendOperationType</span><span class="o">.</span><span class="n">OC_OP_BUY</span>
+<a id="__codelineno-38-6" name="__codelineno-38-6" href="#__codelineno-38-6"></a>
+<a id="__codelineno-38-7" name="__codelineno-38-7" href="#__codelineno-38-7"></a><span class="c1"># வரலாற்று வரிசை முறை</span>
+<a id="__codelineno-38-8" name="__codelineno-38-8" href="#__codelineno-38-8"></a><span class="n">sort</span> <span class="o">=</span> <span class="n">account_helper_pb2</span><span class="o">.</span><span class="n">EnumOrderHistorySortType</span><span class="o">.</span><span class="n">HISTORY_SORT_BY_CLOSE_TIME_DESC</span>
+</code></pre></div></p>
+<blockquote>
+<p>Sugar நிலையில் நீங்கள் enum-களை நேரடியாக அரிதாகவே தொடுவீர்கள் — <code>"buy"</code> / <code>"sell"</code>,
+pip தூரங்கள் மற்றும் விலைகளை அனுப்புவீர்கள்; SDK அவற்றைச் சரியான enum மதிப்புகளுக்கு வரைபடமாக்கும்.</p>
+</blockquote>
+<p><strong>ஆவணம்:</strong> <a href="../ENUMS_USAGE_REFERENCE/">Enum-கள் பயன்பாட்டுக் குறிப்பு</a></p>
+<hr />
+<h2 id="_14">மேலும் பார்க்க<a class="headerlink" href="#_14" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong><a href="../../MT4Account/MT4Account.Master.Overview/">MT4Account API குறிப்பு</a></strong> - கீழ்நிலை API குறிப்பு</li>
+<li><strong><a href="../../MT4Service/MT4Service.Overview/">MT4Service மேலோட்டம்</a></strong> - Typed facade API</li>
+<li><strong><a href="../../MT4Sugar/MT4Sugar.Master.Overview/">MT4Sugar குறிப்பு</a></strong> - உயர்நிலை Sugar API</li>
+<li><strong><a href="../GRPC_STREAM_MANAGEMENT/">gRPC Stream மேலாண்மை</a></strong> - streaming subscription-களுக்கான வழிகாட்டி</li>
+<li><strong><a href="../RETURN_CODES_REFERENCE/">Return Code-கள் குறிப்பு</a></strong> - Return code-கள் குறிப்பு</li>
+<li><strong><a href="../USERCODE_SANDBOX_GUIDE/">பயனர் Code Sandbox வழிகாட்டி</a></strong> - தனிப்பயன் code எழுதுவது எப்படி</li>
+<li><strong><a href="../Your_First_Project/">உங்கள் முதல் திட்டம்</a></strong> - அமைப்பு மற்றும் விரைவு தொடக்க வழிகாட்டி</li>
+<li><strong><a href="../ENUMS_USAGE_REFERENCE/">Enum-கள் பயன்பாட்டுக் குறிப்பு</a></strong> - கிடைக்கும் அனைத்து enum-கள்</li>
+<li><strong><a href="../PROTOBUF_INSPECTOR_GUIDE/">Protobuf Inspector வழிகாட்டி</a></strong> - protobuf type-களை ஆராயுங்கள்</li>
+</ul>
+<hr />
+<p>"பாதுகாப்பாக வர்த்தகம் செய்யுங்கள், code-ஐத் தெளிவாக எழுதுங்கள்; உங்கள் async செயல்பாடுகள் எப்போதும் நயமாக await செய்யட்டும்."</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  மீண்டும் மேலே
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="அடிக்குறிப்பு" >
+        
+          
+          <a href="../PROJECT_MAP/" class="md-footer__link md-footer__link--prev" aria-label="முந்தையது: திட்ட வரைபடம்">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                முந்தையது
+              </span>
+              <div class="md-ellipsis">
+                திட்ட வரைபடம்
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../MT4_For_Beginners/" class="md-footer__link md-footer__link--next" aria-label="அடுத்தது: தொடக்கர்களுக்கான MT4">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                அடுத்தது
+              </span>
+              <div class="md-ellipsis">
+                தொடக்கர்களுக்கான MT4
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2024–2025 MetaRPC. MT4 is a trademark of MetaQuotes Software Corp. This documentation is community-maintained and not affiliated with MetaQuotes.
+
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://github.com/MetaRPC/PyMT4" target="_blank" rel="noopener" title="PyMT4 on GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tracking", "navigation.expand", "navigation.top", "navigation.footer", "content.code.copy", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0b95\u0bbf\u0bb3\u0bbf\u0baa\u0bcd\u0baa\u0bcb\u0bb0\u0bcd\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0ba8\u0b95\u0bb2\u0bc6\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0ba4\u0bc1", "clipboard.copy": "\u0b95\u0bbf\u0bb3\u0bbf\u0baa\u0bcd\u0baa\u0bcb\u0bb0\u0bcd\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0ba8\u0b95\u0bb2\u0bc6\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd", "search.result.more.one": "\u0b87\u0ba8\u0bcd\u0ba4\u0baa\u0bcd \u0baa\u0b95\u0bcd\u0b95\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0bae\u0bc7\u0bb2\u0bc1\u0bae\u0bcd 1", "search.result.more.other": "\u0b87\u0ba8\u0bcd\u0ba4\u0baa\u0bcd \u0baa\u0b95\u0bcd\u0b95\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0bae\u0bc7\u0bb2\u0bc1\u0bae\u0bcd #", "search.result.none": "\u0baa\u0bca\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0b95\u0bcd\u0b95\u0bc2\u0b9f\u0bbf\u0baf \u0b86\u0bb5\u0ba3\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0bb2\u0bcd\u0bb2\u0bc8", "search.result.one": "1 \u0baa\u0bca\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1\u0bae\u0bcd \u0b86\u0bb5\u0ba3\u0bae\u0bcd", "search.result.other": "# \u0baa\u0bca\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1\u0bae\u0bcd \u0b86\u0bb5\u0ba3\u0b99\u0bcd\u0b95\u0bb3\u0bcd", "search.result.placeholder": "\u0ba4\u0bc7\u0b9f\u0bb2\u0bc8\u0ba4\u0bcd \u0ba4\u0bca\u0b9f\u0b99\u0bcd\u0b95 \u0ba4\u0b9f\u0bcd\u0b9f\u0b9a\u0bcd\u0b9a\u0bc1 \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0bb5\u0bc1\u0bae\u0bcd", "search.result.term.missing": "\u0b95\u0bbe\u0ba3\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8", "select.version": "\u0baa\u0ba4\u0bbf\u0baa\u0bcd\u0baa\u0bc8\u0ba4\u0bcd \u0ba4\u0bc7\u0bb0\u0bcd\u0ba8\u0bcd\u0ba4\u0bc6\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../javascripts/ux.js"></script>
+      
+    
+  </body>
+</html>

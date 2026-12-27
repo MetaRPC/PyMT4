@@ -1,0 +1,3424 @@
+
+<!doctype html>
+<html lang="ur" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Complete Python SDK for MetaTrader 4 trading automation via gRPC">
+      
+      
+      
+        <link rel="canonical" href="https://metarpc.github.io/PyMT4/ur/All_Guides/GLOSSARY/">
+      
+      
+        <link rel="prev" href="../PROJECT_MAP/">
+      
+      
+        <link rel="next" href="../MT4_For_Beginners/">
+      
+      
+        
+          <link rel="alternate" href="../../../All_Guides/GLOSSARY/" hreflang="en">
+        
+          <link rel="alternate" href="../../../zh-Hans/All_Guides/GLOSSARY/" hreflang="zh-Hans">
+        
+          <link rel="alternate" href="../../../zh-Hant/All_Guides/GLOSSARY/" hreflang="zh-Hant">
+        
+          <link rel="alternate" href="../../../ja/All_Guides/GLOSSARY/" hreflang="ja">
+        
+          <link rel="alternate" href="../../../ko/All_Guides/GLOSSARY/" hreflang="ko">
+        
+          <link rel="alternate" href="../../../vi/All_Guides/GLOSSARY/" hreflang="vi">
+        
+          <link rel="alternate" href="../../../th/All_Guides/GLOSSARY/" hreflang="th">
+        
+          <link rel="alternate" href="../../../id/All_Guides/GLOSSARY/" hreflang="id">
+        
+          <link rel="alternate" href="../../../hi/All_Guides/GLOSSARY/" hreflang="hi">
+        
+          <link rel="alternate" href="../../../ar/All_Guides/GLOSSARY/" hreflang="ar">
+        
+          <link rel="alternate" href="../../../ms/All_Guides/GLOSSARY/" hreflang="ms">
+        
+          <link rel="alternate" href="../../../tl/All_Guides/GLOSSARY/" hreflang="tl">
+        
+          <link rel="alternate" href="../../../tr/All_Guides/GLOSSARY/" hreflang="tr">
+        
+          <link rel="alternate" href="../../../fa/All_Guides/GLOSSARY/" hreflang="fa">
+        
+          <link rel="alternate" href="./" hreflang="ur">
+        
+          <link rel="alternate" href="../../../bn/All_Guides/GLOSSARY/" hreflang="bn">
+        
+          <link rel="alternate" href="../../../ta/All_Guides/GLOSSARY/" hreflang="ta">
+        
+          <link rel="alternate" href="../../../my/All_Guides/GLOSSARY/" hreflang="my">
+        
+          <link rel="alternate" href="../../../km/All_Guides/GLOSSARY/" hreflang="km">
+        
+          <link rel="alternate" href="../../../lo/All_Guides/GLOSSARY/" hreflang="lo">
+        
+          <link rel="alternate" href="../../../he/All_Guides/GLOSSARY/" hreflang="he">
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>لغت - PyMT4 SDK Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../styles/custom.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="rtl" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#pymt4" class="md-skip">
+          براہِ راست مواد پر جائیں
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="سر تحریر">
+    <a href="../../" title="PyMT4 SDK Documentation" class="md-header__button md-logo" aria-label="PyMT4 SDK Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.14 7.5A2.86 2.86 0 0 1 22 10.36v3.78A2.86 2.86 0 0 1 19.14 17H12c0 .39.32.96.71.96H17v1.68a2.86 2.86 0 0 1-2.86 2.86H9.86A2.86 2.86 0 0 1 7 19.64v-3.75a2.85 2.85 0 0 1 2.86-2.85h5.25a2.85 2.85 0 0 0 2.85-2.86V7.5zm-4.28 11.79c-.4 0-.72.3-.72.89s.32.71.72.71a.71.71 0 0 0 .71-.71c0-.59-.32-.89-.71-.89m-10-1.79A2.86 2.86 0 0 1 2 14.64v-3.78A2.86 2.86 0 0 1 4.86 8H12c0-.39-.32-.96-.71-.96H7V5.36A2.86 2.86 0 0 1 9.86 2.5h4.28A2.86 2.86 0 0 1 17 5.36v3.75a2.85 2.85 0 0 1-2.86 2.85H8.89a2.85 2.85 0 0 0-2.85 2.86v2.68zM9.14 5.71c.4 0 .72-.3.72-.89s-.32-.71-.72-.71c-.39 0-.71.12-.71.71s.32.89.71.89"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PyMT4 SDK Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              لغت
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      
+
+<div class="md-header__option">
+  <div class="md-select md-select--lang">
+    <button class="md-header__button md-lang-button" aria-label="زبان کا انتخاب کریں">
+      
+      <span class="md-lang-globe md-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg></span>
+      <span class="md-lang-current">PK</span>
+      <span class="md-lang-caret">▾</span>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          
+          <li class="md-select__item">
+            <a href="../../../All_Guides/GLOSSARY/" hreflang="en"
+               class="md-select__link lang-link">
+              <span class="lang-badge">EN</span>
+              <span class="lang-name">English</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../zh-Hans/All_Guides/GLOSSARY/" hreflang="zh-Hans"
+               class="md-select__link lang-link">
+              <span class="lang-badge">CN</span>
+              <span class="lang-name">简体中文</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../zh-Hant/All_Guides/GLOSSARY/" hreflang="zh-Hant"
+               class="md-select__link lang-link">
+              <span class="lang-badge">TW</span>
+              <span class="lang-name">繁體中文</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ja/All_Guides/GLOSSARY/" hreflang="ja"
+               class="md-select__link lang-link">
+              <span class="lang-badge">JP</span>
+              <span class="lang-name">日本語</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ko/All_Guides/GLOSSARY/" hreflang="ko"
+               class="md-select__link lang-link">
+              <span class="lang-badge">KR</span>
+              <span class="lang-name">한국어</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../vi/All_Guides/GLOSSARY/" hreflang="vi"
+               class="md-select__link lang-link">
+              <span class="lang-badge">VN</span>
+              <span class="lang-name">Tiếng Việt</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../th/All_Guides/GLOSSARY/" hreflang="th"
+               class="md-select__link lang-link">
+              <span class="lang-badge">TH</span>
+              <span class="lang-name">ไทย</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../id/All_Guides/GLOSSARY/" hreflang="id"
+               class="md-select__link lang-link">
+              <span class="lang-badge">ID</span>
+              <span class="lang-name">Bahasa Indonesia</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../hi/All_Guides/GLOSSARY/" hreflang="hi"
+               class="md-select__link lang-link">
+              <span class="lang-badge">IN</span>
+              <span class="lang-name">हिन्दी</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ar/All_Guides/GLOSSARY/" hreflang="ar"
+               class="md-select__link lang-link">
+              <span class="lang-badge">AR</span>
+              <span class="lang-name">العربية</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ms/All_Guides/GLOSSARY/" hreflang="ms"
+               class="md-select__link lang-link">
+              <span class="lang-badge">MY</span>
+              <span class="lang-name">Bahasa Melayu</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../tl/All_Guides/GLOSSARY/" hreflang="tl"
+               class="md-select__link lang-link">
+              <span class="lang-badge">PH</span>
+              <span class="lang-name">Filipino</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../tr/All_Guides/GLOSSARY/" hreflang="tr"
+               class="md-select__link lang-link">
+              <span class="lang-badge">TR</span>
+              <span class="lang-name">Türkçe</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../fa/All_Guides/GLOSSARY/" hreflang="fa"
+               class="md-select__link lang-link">
+              <span class="lang-badge">IR</span>
+              <span class="lang-name">فارسی</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="./" hreflang="ur"
+               class="md-select__link lang-link lang-link--active">
+              <span class="lang-badge">PK</span>
+              <span class="lang-name">اردو</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../bn/All_Guides/GLOSSARY/" hreflang="bn"
+               class="md-select__link lang-link">
+              <span class="lang-badge">BD</span>
+              <span class="lang-name">বাংলা</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ta/All_Guides/GLOSSARY/" hreflang="ta"
+               class="md-select__link lang-link">
+              <span class="lang-badge">TA</span>
+              <span class="lang-name">தமிழ்</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../my/All_Guides/GLOSSARY/" hreflang="my"
+               class="md-select__link lang-link">
+              <span class="lang-badge">MM</span>
+              <span class="lang-name">မြန်မာ</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../km/All_Guides/GLOSSARY/" hreflang="km"
+               class="md-select__link lang-link">
+              <span class="lang-badge">KH</span>
+              <span class="lang-name">ខ្មែរ</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../lo/All_Guides/GLOSSARY/" hreflang="lo"
+               class="md-select__link lang-link">
+              <span class="lang-badge">LA</span>
+              <span class="lang-name">ລາວ</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../he/All_Guides/GLOSSARY/" hreflang="he"
+               class="md-select__link lang-link">
+              <span class="lang-badge">IL</span>
+              <span class="lang-name">עברית</span>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="تلاش کریں" placeholder="تلاش کریں" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="تلاش">
+        
+        <button type="reset" class="md-search__icon md-icon" title="صاف کریں" aria-label="صاف کریں" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            تلاش کا آغاز ہو رہا ہے
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/MetaRPC/PyMT4" title="ریپازٹری پر جائیں" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    MetaRPC/PyMT4
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="رہنمائی" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../" title="PyMT4 SDK Documentation" class="md-nav__button md-logo" aria-label="PyMT4 SDK Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.14 7.5A2.86 2.86 0 0 1 22 10.36v3.78A2.86 2.86 0 0 1 19.14 17H12c0 .39.32.96.71.96H17v1.68a2.86 2.86 0 0 1-2.86 2.86H9.86A2.86 2.86 0 0 1 7 19.64v-3.75a2.85 2.85 0 0 1 2.86-2.85h5.25a2.85 2.85 0 0 0 2.85-2.86V7.5zm-4.28 11.79c-.4 0-.72.3-.72.89s.32.71.72.71a.71.71 0 0 0 .71-.71c0-.59-.32-.89-.71-.89m-10-1.79A2.86 2.86 0 0 1 2 14.64v-3.78A2.86 2.86 0 0 1 4.86 8H12c0-.39-.32-.96-.71-.96H7V5.36A2.86 2.86 0 0 1 9.86 2.5h4.28A2.86 2.86 0 0 1 17 5.36v3.75a2.85 2.85 0 0 1-2.86 2.85H8.89a2.85 2.85 0 0 0-2.85 2.86v2.68zM9.14 5.71c.4 0 .72-.3.72-.89s-.32-.71-.72-.71c-.39 0-.71.12-.71.71s.32.89.71.89"/></svg>
+
+    </a>
+    PyMT4 SDK Documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/MetaRPC/PyMT4" title="ریپازٹری پر جائیں" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    MetaRPC/PyMT4
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    صفحہ اول
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    رہنمائی
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    رہنمائی
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GETTING_STARTED/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    شروعات
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Your_First_Project/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    آپ کا پہلا پروجیکٹ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PROJECT_MAP/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    پروجیکٹ کا نقشہ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    لغت
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    لغت
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="فہرست">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      فہرست
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🏗️ آرکیٹیکچرل اصطلاحات
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🏗️ آرکیٹیکچرل اصطلاحات">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        تین تہوں والا آرکیٹیکچر
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MT4Account
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4service" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MT4Service
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4sugar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MT4Sugar
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#python" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🧩 Python سے مخصوص تصورات
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🧩 Python سے مخصوص تصورات">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#asyncawait" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Async/Await پیٹرن
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dataclasses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataclasses
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#async-generators" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Async Generators
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        اکاؤنٹ کی حالت پڑھنا
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#context-managers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Context Managers
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📦 تکنیکی تصورات
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📦 تکنیکی تصورات">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        نارملائزیشن
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        رسک پر مبنی لاٹ حساب
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#points-pips" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Points بمقابلہ Pips
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pip" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pip پر مبنی آرڈر انٹری
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trailing-stop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trailing Stop
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        بریک ایون
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ہیجنگ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        پینڈنگ آرڈر
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#grpc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔌 gRPC اور پروٹوکول اصطلاحات
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔌 gRPC اور پروٹوکول اصطلاحات">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#grpc_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        gRPC
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#protobuf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Protobuf
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        واپسی کے کوڈز اور خرابیاں
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📡 اسٹریمنگ پیٹرن
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🏛️ ٹریڈنگ اصطلاحات
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🏛️ ٹریڈنگ اصطلاحات">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        بنیادی ٹریڈنگ اصطلاحات
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        رسک کی رقم
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        گرڈ ٹریڈنگ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        اسکیلپنگ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#oco" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        نیوز ٹریڈنگ (OCO اسٹریڈل)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        والیوم حدود
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔑 کنفیگریشن اصطلاحات
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔑 کنفیگریشن اصطلاحات">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        سیٹنگز فائل
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        کراس کمپوننٹ اصطلاحات
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="کراس کمپوننٹ اصطلاحات">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        بیچ آپریشنز
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 ہسٹری کوئریز
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        تعلیمی پروجیکٹ
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#python_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Python سے مخصوص پیٹرنز
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Python سے مخصوص پیٹرنز">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        استثنا ہینڈلنگ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ٹائپ ہنٹس
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#enums" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🧱 Enums
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        یہ بھی دیکھیں
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MT4_For_Beginners/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ابتدائیوں کے لیے MT4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GRPC_STREAM_MANAGEMENT/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    gRPC سٹریمنگ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../RETURN_CODES_REFERENCE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    واپسی کے کوڈز
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ENUMS_USAGE_REFERENCE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ENUM حوالہ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PROTOBUF_INSPECTOR_GUIDE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protobuf معائنہ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../USERCODE_SANDBOX_GUIDE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UserCode سینڈ باکس
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../SYNC_VS_ASYNC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    سنکرونس اور ایسنکرونس
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API حوالہ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    API حوالہ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MT4Account/MT4Account.Master.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MT4Account API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MT4Service/MT4Service.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MT4Service API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MT4Sugar/MT4Sugar.Master.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MT4Sugar API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    حکمت عملیاں
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    حکمت عملیاں
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Strategies.Master.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    جائزہ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/MarketOneShot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Market One-Shot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/BracketTrailing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bracket + Trailing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/GridDCA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grid DCA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/OcoStraddle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OCO Straddle
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/PendingBracket/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pending Bracket
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Presets/Presets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="فہرست">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      فہرست
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🏗️ آرکیٹیکچرل اصطلاحات
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🏗️ آرکیٹیکچرل اصطلاحات">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        تین تہوں والا آرکیٹیکچر
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MT4Account
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4service" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MT4Service
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mt4sugar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MT4Sugar
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#python" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🧩 Python سے مخصوص تصورات
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🧩 Python سے مخصوص تصورات">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#asyncawait" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Async/Await پیٹرن
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dataclasses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dataclasses
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#async-generators" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Async Generators
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        اکاؤنٹ کی حالت پڑھنا
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#context-managers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Context Managers
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📦 تکنیکی تصورات
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📦 تکنیکی تصورات">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        نارملائزیشن
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        رسک پر مبنی لاٹ حساب
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#points-pips" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Points بمقابلہ Pips
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pip" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pip پر مبنی آرڈر انٹری
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trailing-stop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Trailing Stop
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        بریک ایون
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ہیجنگ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        پینڈنگ آرڈر
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#grpc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔌 gRPC اور پروٹوکول اصطلاحات
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔌 gRPC اور پروٹوکول اصطلاحات">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#grpc_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        gRPC
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#protobuf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Protobuf
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        واپسی کے کوڈز اور خرابیاں
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📡 اسٹریمنگ پیٹرن
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🏛️ ٹریڈنگ اصطلاحات
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🏛️ ٹریڈنگ اصطلاحات">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        بنیادی ٹریڈنگ اصطلاحات
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        رسک کی رقم
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        گرڈ ٹریڈنگ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        اسکیلپنگ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#oco" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        نیوز ٹریڈنگ (OCO اسٹریڈل)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        والیوم حدود
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔑 کنفیگریشن اصطلاحات
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔑 کنفیگریشن اصطلاحات">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        سیٹنگز فائل
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        کراس کمپوننٹ اصطلاحات
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="کراس کمپوننٹ اصطلاحات">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        بیچ آپریشنز
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 ہسٹری کوئریز
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        تعلیمی پروجیکٹ
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#python_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Python سے مخصوص پیٹرنز
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Python سے مخصوص پیٹرنز">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_24" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        استثنا ہینڈلنگ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ٹائپ ہنٹس
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#enums" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🧱 Enums
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_26" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        یہ بھی دیکھیں
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="pymt4">PyMT4 لغت<a class="headerlink" href="#pymt4" title="Permanent link">¶</a></h1>
+<blockquote>
+<p>پروجیکٹ کی مخصوص اصطلاحات اور تصورات۔ یہ لغت PyMT4 آرکیٹیکچر، اجزاء، اور کوڈ بیس میں استعمال ہونے والی ٹریڈنگ آٹومیشن کی اصطلاحات کا احاطہ کرتی ہے۔</p>
+</blockquote>
+<hr />
+<h2 id="_1">🏗️ آرکیٹیکچرل اصطلاحات<a class="headerlink" href="#_1" title="Permanent link">¶</a></h2>
+<h3 id="_2">تین تہوں والا آرکیٹیکچر<a class="headerlink" href="#_2" title="Permanent link">¶</a></h3>
+<p>PyMT4 کا بنیادی ڈیزائن پیٹرن، تین تجریدی سطحوں کے ساتھ:</p>
+<ul>
+<li><strong>تہہ 1 (MT4Account):</strong> MT4 ٹرمینل کے ساتھ لو لیول gRPC مواصلت</li>
+<li><strong>تہہ 2 (MT4Service):</strong> MT4Account پر ٹائپ شدہ facade، سہولت والے ٹریڈ ہیلپرز کے ساتھ</li>
+<li><strong>تہہ 3 (MT4Sugar):</strong> تیار شدہ پیٹرنز کے ساتھ ہائی لیول ایک سطری API</li>
+</ul>
+<hr />
+<h3 id="mt4account">MT4Account<a class="headerlink" href="#mt4account" title="Permanent link">¶</a></h3>
+<p><strong>🔹 تہہ 1 - لو لیول API</strong></p>
+<p>بنیادی تہہ جو gRPC پروٹوکول کے ذریعے MT4 ٹرمینل تک براہِ راست رسائی فراہم کرتی ہے۔</p>
+<p><strong>اہم خصوصیات:</strong></p>
+<ul>
+<li>MT4 ٹرمینل کو خام gRPC کالز</li>
+<li>خودکار دوبارہ کنکشن کے ساتھ بلٹ اِن کنکشن لچک (<code>execute_with_reconnect</code>)</li>
+<li>protobuf Request/Response آبجیکٹس کے ساتھ کام کرتی ہے</li>
+<li>مکمل اختیار، زیادہ سے زیادہ پیچیدگی</li>
+<li><strong>18 بنیادی API طریقے</strong> (اکاؤنٹ، آرڈرز، ہسٹری، سمبلز/کوٹس، ٹریڈنگ، اسٹریمنگ) نیز کنکشن اور اسٹریم ہیلپرز</li>
+<li>protobuf Data آبجیکٹس واپس کرتی ہے</li>
+<li>ٹرمینل سیشن GUID (<code>terminalInstanceGuid</code>) کے ذریعے سیشن مینجمنٹ</li>
+</ul>
+<p><strong>کب استعمال کریں:</strong> اعلیٰ درجے کے صارفین جنہیں باریک بینی سے اختیار، حسبِ ضرورت انضمام، یا حسبِ ضرورت wrappers بنانے کی ضرورت ہو۔</p>
+<p><strong>مقام:</strong> <code>package/MetaRpcMT4/mt4_account.py</code> (~1200 سطریں)</p>
+<p><strong>دستاویزات:</strong> <a href="../../MT4Account/MT4Account.Master.Overview/">MT4Account API حوالہ</a></p>
+<hr />
+<h3 id="mt4service">MT4Service<a class="headerlink" href="#mt4service" title="Permanent link">¶</a></h3>
+<p><strong>🔸 تہہ 2 - ٹائپ شدہ facade</strong></p>
+<p>درمیانی تہہ جو proto boilerplate کے بغیر سادہ طریقہ دستخط فراہم کرتی ہے۔</p>
+<p><strong>اہم خصوصیات:</strong></p>
+<ul>
+<li><strong>MT4Account کے تمام 18 آپریشنز</strong> کو ایک کے مقابلے میں ایک لپیٹتی ہے (وہی نام: <code>account_summary</code>، <code>opened_orders</code>، <code>orders_history</code>، <code>order_send</code>، <code>quote</code>، …)</li>
+<li>سہولت والے <strong>ٹریڈ ہیلپرز</strong> شامل کرتی ہے: <code>buy_market</code> / <code>sell_market</code> / <code>buy_limit</code> / <code>sell_limit</code> / <code>buy_stop</code> / <code>sell_stop</code>, <code>close</code>, <code>close_by</code>, <code>close_partial</code>, <code>modify_sl_tp</code></li>
+<li>مشترکہ آرڈر ڈیفالٹس کے لیے <code>order_send_with_defaults</code> / <code>set_trade_defaults</code></li>
+<li><code>service.sugar</code> پراپرٹی کے ذریعے ہائی لیول تہہ ظاہر کرتی ہے</li>
+<li>بنیادی مقصد: وہ آرکیٹیکچرل مڈل ویئر تہہ جس پر MT4Sugar بنایا گیا ہے</li>
+</ul>
+<p><strong>کب استعمال کریں:</strong> ایسی حسبِ ضرورت حکمتِ عملیاں بنانا جنہیں Sugar سے زیادہ اختیار چاہیے لیکن MT4Account سے کم boilerplate۔</p>
+<p><strong>مقام:</strong> <code>app/MT4Service.py</code> (~985 سطریں)</p>
+<p><strong>دستاویزات:</strong> <a href="../../MT4Service/MT4Service.Overview/">MT4Service جائزہ</a></p>
+<hr />
+<h3 id="mt4sugar">MT4Sugar<a class="headerlink" href="#mt4sugar" title="Permanent link">¶</a></h3>
+<p><strong>🔺 تہہ 3 - سہولت API</strong></p>
+<p>عام ٹریڈنگ آپریشنز کے لیے ہائی لیول API۔</p>
+<p><strong>اہم خصوصیات:</strong></p>
+<ul>
+<li>async context-manager سپورٹ (<code>async with MT4Sugar(service) as sugar</code>)</li>
+<li>pips کو ترجیح دینے والے ہیلپرز (<code>sl_pips</code> / <code>tp_pips</code>، <code>pips_to_price</code>، <code>price_to_pips</code>)</li>
+<li>متحد آرڈر انٹری (<code>place_order</code>) ذہین ڈیفالٹس کے ساتھ (<code>set_defaults</code> / <code>with_defaults</code>)</li>
+<li>ایک سطری آپریشنز اور پس منظر کے واچرز</li>
+<li>ہر جگہ ٹائپ ہنٹس</li>
+<li><strong>~60 ہائی لیول طریقے</strong></li>
+<li>زیادہ تر استعمال کے لیے <strong>بہترین نقطۂ آغاز</strong></li>
+</ul>
+<p><strong>اہم فیچرز:</strong></p>
+<ul>
+<li><code>buy_market(symbol, lots=...)</code> - مارکیٹ آرڈر کھولنے کے لیے ایک سطر</li>
+<li><code>calc_lot_by_risk(symbol, risk_percent, stop_pips)</code> - رسک کے مطابق خودکار لاٹ سائزنگ</li>
+<li><code>buy_market(symbol, lots=..., sl_pips=..., tp_pips=...)</code> - pips میں SL/TP کے ساتھ کھولیں</li>
+<li><code>set_trailing_stop(ticket, distance_pips=...)</code> - سرور سائیڈ طرز کی ٹریلنگ</li>
+<li><code>close_all(symbol=...)</code> - اجتماعی بندش / ہنگامی اخراج</li>
+</ul>
+<p><strong>کب استعمال کریں:</strong> تیز ترقی، پروٹوٹائپنگ، سادہ حکمتِ عملیاں، فوری اسکرپٹس۔</p>
+<p><strong>مقام:</strong> <code>app/MT4Sugar.py</code> (~2230 سطریں)</p>
+<p><strong>دستاویزات:</strong> <a href="../../MT4Sugar/MT4Sugar.Master.Overview/">MT4Sugar حوالہ</a></p>
+<hr />
+<h2 id="python">🧩 Python سے مخصوص تصورات<a class="headerlink" href="#python" title="Permanent link">¶</a></h2>
+<h3 id="asyncawait">Async/Await پیٹرن<a class="headerlink" href="#asyncawait" title="Permanent link">¶</a></h3>
+<p>Python کا بلٹ اِن غیر ہم وقتی پروگرامنگ ماڈل۔</p>
+<p><strong>PyMT4 کے تمام طریقے async ہیں:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4.mt4_account</span><span class="w"> </span><span class="kn">import</span> <span class="n">MT4Account</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">main</span><span class="p">():</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="c1"># بنائیں اور کنیکٹ کریں</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n">account</span> <span class="o">=</span> <span class="n">MT4Account</span><span class="p">(</span><span class="n">user</span><span class="o">=</span><span class="n">user</span><span class="p">,</span> <span class="n">password</span><span class="o">=</span><span class="n">password</span><span class="p">,</span> <span class="n">grpc_server</span><span class="o">=</span><span class="s2">"mt4.mrpc.pro:443"</span><span class="p">)</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">connect_by_server_name</span><span class="p">(</span><span class="n">server_name</span><span class="p">,</span> <span class="n">base_chart_symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">timeout_seconds</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>    <span class="c1"># تمام async آپریشنز کے لیے 'await' استعمال کرنا لازم ہے</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>    <span class="n">summary</span> <span class="o">=</span> <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">account_summary</span><span class="p">()</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"بیلنس: </span><span class="si">{</span><span class="n">summary</span><span class="o">.</span><span class="n">account_balance</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="n">orders</span> <span class="o">=</span> <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">opened_orders</span><span class="p">()</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>    <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">channel</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="c1"># async فنکشن چلائیں</span>
+<a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">main</span><span class="p">())</span>
+</code></pre></div></p>
+<p><strong>async کیوں؟</strong></p>
+<ul>
+<li>gRPC کالز کے لیے نان بلاکنگ I/O</li>
+<li>متعدد آپریشنز کے لیے بہتر کارکردگی</li>
+<li>اسٹریمنگ ڈیٹا کو مؤثر طریقے سے سنبھال سکتا ہے</li>
+<li>نیٹ ورک آپریشنز کے لیے Python کا معیاری پیٹرن</li>
+</ul>
+<p><strong>دستاویزات:</strong> <a href="https://docs.python.org/3/library/asyncio.html">Python asyncio</a></p>
+<hr />
+<h3 id="dataclasses">Dataclasses<a class="headerlink" href="#dataclasses" title="Permanent link">¶</a></h3>
+<p>Python کے ساختی ڈیٹا کنٹینرز۔</p>
+<p><strong>Strategy تہہ صاف، ٹائپ شدہ کنفیگریشن کے لیے <code>@dataclass</code> پری سیٹس استعمال کرتی ہے:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">dataclass</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nd">@dataclass</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="k">class</span><span class="w"> </span><span class="nc">StrategyPreset</span><span class="p">:</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="n">symbol</span><span class="p">:</span> <span class="nb">str</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="n">use_market</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    <span class="n">entry_price</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="n">lots</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="n">magic</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">0</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>    <span class="n">deviation_pips</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">2.0</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>    <span class="n">comment</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="nd">@dataclass</span>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="k">class</span><span class="w"> </span><span class="nc">RiskPreset</span><span class="p">:</span>
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>    <span class="n">risk_percent</span><span class="p">:</span> <span class="nb">float</span>
+<a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>    <span class="n">sl_pips</span><span class="p">:</span> <span class="nb">float</span>
+<a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>    <span class="n">tp_pips</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>    <span class="n">trailing_pips</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>    <span class="n">be_trigger_pips</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+<a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>    <span class="n">be_plus_pips</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span>
+</code></pre></div></p>
+<blockquote>
+<p>اکاؤنٹ ڈیٹا (<code>account_summary</code>) <strong>protobuf آبجیکٹ</strong> کے طور پر واپس آتا ہے، dataclass کے طور پر نہیں۔
+اس کے ٹائپ شدہ فیلڈز تک براہِ راست رسائی حاصل کریں:</p>
+</blockquote>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">summary</span> <span class="o">=</span> <span class="k">await</span> <span class="n">service</span><span class="o">.</span><span class="n">account_summary</span><span class="p">()</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nb">print</span><span class="p">(</span><span class="n">summary</span><span class="o">.</span><span class="n">account_balance</span><span class="p">)</span>       <span class="c1"># float</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="nb">print</span><span class="p">(</span><span class="n">summary</span><span class="o">.</span><span class="n">account_equity</span><span class="p">)</span>        <span class="c1"># float</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="nb">print</span><span class="p">(</span><span class="n">summary</span><span class="o">.</span><span class="n">account_margin_free</span><span class="p">)</span>   <span class="c1"># float</span>
+</code></pre></div>
+<p><strong>dataclasses کے فوائد:</strong></p>
+<ul>
+<li>IDE آٹو کمپلیٹ کے لیے ٹائپ ہنٹس</li>
+<li>صاف ایٹریبیوٹ رسائی (dict کلیدیں نہیں)</li>
+<li>خودکار <code>__repr__</code> اور <code>__eq__</code></li>
+</ul>
+<hr />
+<h3 id="async-generators">Async Generators<a class="headerlink" href="#async-generators" title="Permanent link">¶</a></h3>
+<p>غیر ہم وقتی طور پر ڈیٹا اسٹریم کرنے کا Python طریقہ۔</p>
+<p><strong>لو لیول اسٹریمنگ طریقے async generators واپس کرتے ہیں:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="c1"># اسٹریمنگ ایک async generator واپس کرتی ہے</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="k">async</span> <span class="k">for</span> <span class="n">tick_data</span> <span class="ow">in</span> <span class="n">account</span><span class="o">.</span><span class="n">on_symbol_tick</span><span class="p">([</span><span class="s2">"EURUSD"</span><span class="p">]):</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>    <span class="n">tick</span> <span class="o">=</span> <span class="n">tick_data</span><span class="o">.</span><span class="n">symbol_tick</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Bid: </span><span class="si">{</span><span class="n">tick</span><span class="o">.</span><span class="n">bid</span><span class="si">}</span><span class="s2">, Ask: </span><span class="si">{</span><span class="n">tick</span><span class="o">.</span><span class="n">ask</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>    <span class="c1"># کسی بھی وقت توڑ سکتے ہیں</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>    <span class="k">if</span> <span class="n">some_condition</span><span class="p">:</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>        <span class="k">break</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="c1"># لوپ ختم ہونے پر خودکار صفائی</span>
+</code></pre></div></p>
+<p><strong>اہم قواعد:</strong></p>
+<ul>
+<li>ڈیٹا استعمال کرنے کے لیے <code>async for</code> استعمال کریں</li>
+<li>جب آپ break کریں تو generator خود رک جاتا ہے</li>
+<li>دستی صفائی کی ضرورت نہیں</li>
+</ul>
+<p><strong>ٹائم آؤٹ کے ساتھ مثال:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>    <span class="k">async</span> <span class="k">for</span> <span class="n">tick_data</span> <span class="ow">in</span> <span class="n">account</span><span class="o">.</span><span class="n">on_symbol_tick</span><span class="p">([</span><span class="s2">"EURUSD"</span><span class="p">]):</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>        <span class="n">tick</span> <span class="o">=</span> <span class="n">tick_data</span><span class="o">.</span><span class="n">symbol_tick</span>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>        <span class="k">await</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">wait_for</span><span class="p">(</span><span class="n">process_tick</span><span class="p">(</span><span class="n">tick</span><span class="p">),</span> <span class="n">timeout</span><span class="o">=</span><span class="mf">5.0</span><span class="p">)</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="k">except</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">TimeoutError</span><span class="p">:</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">"پروسیسنگ ٹائم آؤٹ"</span><span class="p">)</span>
+</code></pre></div></p>
+<hr />
+<h3 id="_3">اکاؤنٹ کی حالت پڑھنا<a class="headerlink" href="#_3" title="Permanent link">¶</a></h3>
+<p>MT4Sugar بیلنس/ایکوئٹی کو پراپرٹیز کے طور پر <strong>ظاہر نہیں</strong> کرتا۔ اکاؤنٹ کی حالت
+<code>account_summary()</code> سے آتی ہے (Service یا Account کے ذریعے)، جو ایک protobuf آبجیکٹ واپس کرتا ہے:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="n">summary</span> <span class="o">=</span> <span class="k">await</span> <span class="n">service</span><span class="o">.</span><span class="n">account_summary</span><span class="p">()</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="n">balance</span>      <span class="o">=</span> <span class="n">summary</span><span class="o">.</span><span class="n">account_balance</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="n">equity</span>       <span class="o">=</span> <span class="n">summary</span><span class="o">.</span><span class="n">account_equity</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="n">margin</span>        <span class="o">=</span> <span class="n">summary</span><span class="o">.</span><span class="n">account_margin</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="n">free_margin</span>   <span class="o">=</span> <span class="n">summary</span><span class="o">.</span><span class="n">account_margin_free</span>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="n">margin_level</span>  <span class="o">=</span> <span class="n">summary</span><span class="o">.</span><span class="n">account_margin_level</span>
+</code></pre></div>
+<p>لائیو قیمتوں کے لیے Sugar کے کوٹ ہیلپرز استعمال کریں:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="n">q</span>   <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>   <span class="c1"># {"bid": ..., "ask": ..., "time": ...}</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="n">mid</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">mid_price</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>    <span class="c1"># (bid + ask) / 2</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="n">spr</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">spread_pips</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>  <span class="c1"># pips میں اسپریڈ</span>
+</code></pre></div>
+<hr />
+<h3 id="context-managers">Context Managers<a class="headerlink" href="#context-managers" title="Permanent link">¶</a></h3>
+<p>وسائل کی خودکار صفائی کے لیے Python کا پیٹرن۔</p>
+<p><strong>MT4Sugar <code>async with</code> کو سپورٹ کرتا ہے:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="n">account</span> <span class="o">=</span> <span class="n">MT4Account</span><span class="p">(</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>    <span class="n">user</span><span class="o">=</span><span class="mi">12345678</span><span class="p">,</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>    <span class="n">password</span><span class="o">=</span><span class="s2">"password"</span><span class="p">,</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>    <span class="n">grpc_server</span><span class="o">=</span><span class="s2">"mt4.mrpc.pro:443"</span><span class="p">,</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="p">)</span>
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>
+<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">connect_by_server_name</span><span class="p">(</span>
+<a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>    <span class="n">server_name</span><span class="o">=</span><span class="s2">"EGlobal-Demo"</span><span class="p">,</span>
+<a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a>    <span class="n">base_chart_symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">,</span>
+<a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a><span class="p">)</span>
+<a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a>
+<a id="__codelineno-7-12" name="__codelineno-7-12" href="#__codelineno-7-12"></a><span class="n">service</span> <span class="o">=</span> <span class="n">MT4Service</span><span class="p">(</span><span class="n">account</span><span class="p">)</span>
+<a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a>
+<a id="__codelineno-7-14" name="__codelineno-7-14" href="#__codelineno-7-14"></a><span class="c1"># context manager کے ساتھ sugar استعمال کریں</span>
+<a id="__codelineno-7-15" name="__codelineno-7-15" href="#__codelineno-7-15"></a><span class="k">async</span> <span class="k">with</span> <span class="n">MT4Sugar</span><span class="p">(</span><span class="n">service</span><span class="p">)</span> <span class="k">as</span> <span class="n">sugar</span><span class="p">:</span>
+<a id="__codelineno-7-16" name="__codelineno-7-16" href="#__codelineno-7-16"></a>    <span class="n">q</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+<a id="__codelineno-7-17" name="__codelineno-7-17" href="#__codelineno-7-17"></a>    <span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-7-18" name="__codelineno-7-18" href="#__codelineno-7-18"></a>
+<a id="__codelineno-7-19" name="__codelineno-7-19" href="#__codelineno-7-19"></a><span class="c1"># دستی channel صفائی اب بھی تجویز کی جاتی ہے</span>
+<a id="__codelineno-7-20" name="__codelineno-7-20" href="#__codelineno-7-20"></a><span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">channel</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
+</code></pre></div></p>
+<p><strong>context managers کیوں؟</strong></p>
+<ul>
+<li>صاف کوڈ ساخت</li>
+<li>Python کا معیاری پیٹرن</li>
+<li>دائرہ کار میں وسائل کا استعمال</li>
+</ul>
+<p><strong>اہم: دستی channel صفائی</strong></p>
+<p><code>account.channel</code> MT4 ٹرمینل سے gRPC کنکشن ہے۔ یہ کرنے کے لیے <code>await account.channel.close()</code> کال کریں:</p>
+<ul>
+<li>مستقل gRPC کنکشن بند کرنا</li>
+<li>نیٹ ورک وسائل آزاد کرنا</li>
+<li>کنکشن لیکس روکنا</li>
+</ul>
+<p><strong>درست صفائی کے ساتھ تجویز کردہ پیٹرن:</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="n">account</span> <span class="o">=</span> <span class="n">MT4Account</span><span class="p">(</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>    <span class="n">user</span><span class="o">=</span><span class="mi">12345678</span><span class="p">,</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>    <span class="n">password</span><span class="o">=</span><span class="s2">"password"</span><span class="p">,</span>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>    <span class="n">grpc_server</span><span class="o">=</span><span class="s2">"mt4.mrpc.pro:443"</span><span class="p">,</span>
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="p">)</span>
+<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a>
+<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a>    <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">connect_by_server_name</span><span class="p">(</span>
+<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a>        <span class="n">server_name</span><span class="o">=</span><span class="s2">"EGlobal-Demo"</span><span class="p">,</span>
+<a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a>        <span class="n">base_chart_symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">,</span>
+<a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a>    <span class="p">)</span>
+<a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a>
+<a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a>    <span class="n">service</span> <span class="o">=</span> <span class="n">MT4Service</span><span class="p">(</span><span class="n">account</span><span class="p">)</span>
+<a id="__codelineno-8-14" name="__codelineno-8-14" href="#__codelineno-8-14"></a>    <span class="n">sugar</span> <span class="o">=</span> <span class="n">service</span><span class="o">.</span><span class="n">sugar</span>
+<a id="__codelineno-8-15" name="__codelineno-8-15" href="#__codelineno-8-15"></a>
+<a id="__codelineno-8-16" name="__codelineno-8-16" href="#__codelineno-8-16"></a>    <span class="c1"># یہاں کام کریں</span>
+<a id="__codelineno-8-17" name="__codelineno-8-17" href="#__codelineno-8-17"></a>    <span class="n">q</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+<a id="__codelineno-8-18" name="__codelineno-8-18" href="#__codelineno-8-18"></a>    <span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-8-19" name="__codelineno-8-19" href="#__codelineno-8-19"></a>
+<a id="__codelineno-8-20" name="__codelineno-8-20" href="#__codelineno-8-20"></a><span class="k">finally</span><span class="p">:</span>
+<a id="__codelineno-8-21" name="__codelineno-8-21" href="#__codelineno-8-21"></a>    <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">channel</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>  <span class="c1"># ہمیشہ صفائی کریں</span>
+</code></pre></div>
+<hr />
+<h2 id="_4">📦 تکنیکی تصورات<a class="headerlink" href="#_4" title="Permanent link">¶</a></h2>
+<h3 id="_5">نارملائزیشن<a class="headerlink" href="#_5" title="Permanent link">¶</a></h3>
+<p>بروکر کی ضروریات کے مطابق ٹریڈنگ پیرامیٹرز کی ایڈجسٹمنٹ۔</p>
+<p><strong>کیا نارملائز ہوتا ہے:</strong></p>
+<ul>
+<li><strong>والیومز (لاٹس):</strong> بروکر کے والیوم اسٹیپ پر راؤنڈ (مثلاً 0.01)</li>
+<li><strong>قیمتیں:</strong> سمبل کے digits/tick size پر راؤنڈ (مثلاً EURUSD کے لیے 5 اعشاریے)</li>
+</ul>
+<p><strong>PyMT4 میں:</strong> MT4Sugar واضح ہیلپرز فراہم کرتا ہے تاکہ آپ کو اندازہ نہ لگانا پڑے:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="c1"># لاٹ سائز کو بروکر کے والیوم اسٹیپ پر راؤنڈ کریں</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="n">lots</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">normalize_lot</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="mf">0.0234</span><span class="p">)</span>   <span class="c1"># -&gt; 0.02</span>
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>
+<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a><span class="c1"># قیمت کو سمبل کے digits پر راؤنڈ کریں</span>
+<a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a><span class="n">price</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">normalize_price</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="mf">1.09876543</span><span class="p">)</span>  <span class="c1"># -&gt; 1.09877</span>
+<a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a>
+<a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a><span class="c1"># سمبل کے لیے Point / pip سائز</span>
+<a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a><span class="n">point</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">point</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>       <span class="c1"># مثلاً 0.00001 (5 ہندسوں والا بروکر)</span>
+<a id="__codelineno-9-9" name="__codelineno-9-9" href="#__codelineno-9-9"></a><span class="n">pip</span>   <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">pip_size</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>    <span class="c1"># مثلاً 0.0001</span>
+</code></pre></div>
+<blockquote>
+<p><code>buy_market</code> / <code>buy_limit</code> / … لاٹس اور قیمتیں اندرونی طور پر نارملائز کرتے ہیں، اس لیے دستی
+نارملائزیشن صرف آپ کے اپنے حسابات کے لیے درکار ہے۔</p>
+</blockquote>
+<hr />
+<h3 id="_6">رسک پر مبنی لاٹ حساب<a class="headerlink" href="#_6" title="Permanent link">¶</a></h3>
+<p>مقررہ لاٹ سائز کے بجائے اکاؤنٹ رسک کی بنیاد پر پوزیشن سائز کا حساب۔</p>
+<p><strong>طریقے (MT4Sugar):</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="c1"># دیے گئے % رسک اور pips میں SL فاصلے کے لیے لاٹ سائز</span>
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="n">lots</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">calc_lot_by_risk</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">risk_percent</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">stop_pips</span><span class="o">=</span><span class="mi">50</span><span class="p">)</span>
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>
+<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="c1"># رسک پر مبنی لاٹ استعمال کر کے کھولیں</span>
+<a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="n">lots</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">50</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">100</span><span class="p">)</span>
+<a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>
+<a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="c1"># دیے گئے لاٹ + SL فاصلے کے لیے مالیاتی رسک</span>
+<a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="n">cash_risk</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">calc_cash_risk</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.10</span><span class="p">,</span> <span class="n">stop_pips</span><span class="o">=</span><span class="mi">50</span><span class="p">)</span>
+</code></pre></div>
+<p><strong>استعمال کا موقع:</strong> تمام ٹریڈز میں یکساں رسک مینجمنٹ۔</p>
+<hr />
+<h3 id="points-pips">Points بمقابلہ Pips<a class="headerlink" href="#points-pips" title="Permanent link">¶</a></h3>
+<p><strong>Point:</strong> کسی سمبل کی سب سے چھوٹی قیمت حرکت (1 tick)۔</p>
+<p><strong>Pip:</strong> روایتی فاریکس اکائی (زیادہ تر جوڑوں کے لیے 0.0001)۔</p>
+<p><strong>تعلق:</strong></p>
+<ul>
+<li><strong>5 ہندسوں والے بروکرز:</strong> 1 pip = 10 points (EURUSD: 1.10000 → 1.10010 = 1 pip)</li>
+<li><strong>3 ہندسوں والے بروکرز:</strong> 1 pip = 10 points (USDJPY: 110.000 → 110.010 = 1 pip)</li>
+</ul>
+<p><strong>PyMT4 میں:</strong> MT4Sugar <strong>pips کو ترجیح</strong> دیتا ہے — ہاتھ سے حساب کے بجائے ہیلپرز سے تبدیل کریں:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="c1"># pip سائز / point سائز</span>
+<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="n">pip</span>   <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">pip_size</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>              <span class="c1"># 0.0001</span>
+<a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="n">point</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">point</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>                 <span class="c1"># 0.00001</span>
+<a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a>
+<a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="c1"># pips &lt;-&gt; مطلق قیمت فرق میں تبدیلی</span>
+<a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a><span class="n">delta</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">pips_to_price</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="mi">20</span><span class="p">)</span>     <span class="c1"># 20 pips -&gt; 0.0020</span>
+<a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="n">pips</span>  <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">price_to_pips</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="mf">0.0020</span><span class="p">)</span> <span class="c1"># 0.0020  -&gt; 20 pips</span>
+</code></pre></div>
+<hr />
+<h3 id="pip">Pip پر مبنی آرڈر انٹری<a class="headerlink" href="#pip" title="Permanent link">¶</a></h3>
+<p>SL/TP کو pips میں ظاہر کر کے آرڈرز کھولنا (فاریکس ٹریڈرز کے لیے مانوس)۔</p>
+<p><strong>طریقے (MT4Sugar):</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="c1"># pips میں SL/TP کے ساتھ مارکیٹ آرڈرز</span>
+<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+<a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">sell_market</span><span class="p">(</span><span class="s2">"GBPUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+<a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a>
+<a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="c1"># پینڈنگ آرڈرز: مطلق قیمت + pips میں SL/TP</span>
+<a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a><span class="n">ask</span> <span class="o">=</span> <span class="p">(</span><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">))[</span><span class="s2">"ask"</span><span class="p">]</span>
+<a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_limit</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="n">ask</span> <span class="o">-</span> <span class="mf">0.0020</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+<a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a>
+<a id="__codelineno-12-9" name="__codelineno-12-9" href="#__codelineno-12-9"></a><span class="n">bid</span> <span class="o">=</span> <span class="p">(</span><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">))[</span><span class="s2">"bid"</span><span class="p">]</span>
+<a id="__codelineno-12-10" name="__codelineno-12-10" href="#__codelineno-12-10"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">sell_limit</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="n">bid</span> <span class="o">+</span> <span class="mf">0.0020</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+</code></pre></div>
+<blockquote>
+<p>آپ pip اقسام کے بجائے مطلق <code>sl_price=</code> / <code>tp_price=</code> بھی دے سکتے ہیں۔</p>
+</blockquote>
+<hr />
+<h3 id="trailing-stop">Trailing Stop<a class="headerlink" href="#trailing-stop" title="Permanent link">¶</a></h3>
+<p>متحرک Stop Loss جو منافع کی سمت میں قیمت کا پیچھا کرتا ہے۔</p>
+<p><strong>PyMT4 میں:</strong> MT4Sugar آپ کے لیے پس منظر میں ٹریلنگ ورکر چلاتا ہے:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="c1"># ٹریلنگ شروع کریں: SL کو قیمت سے ~20 pips پیچھے رکھیں، 5-pip قدموں میں اپ ڈیٹ کریں</span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">set_trailing_stop</span><span class="p">(</span><span class="n">ticket</span><span class="p">,</span> <span class="n">distance_pips</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">step_pips</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>
+<a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="c1"># اس ticket کی ٹریلنگ روکیں</span>
+<a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">unset_trailing_stop</span><span class="p">(</span><span class="n">ticket</span><span class="p">)</span>
+</code></pre></div>
+<p><strong>استعمال کا موقع:</strong> رجحان والی مارکیٹوں میں منافع محفوظ کرنا۔</p>
+<hr />
+<h3 id="_7">بریک ایون<a class="headerlink" href="#_7" title="Permanent link">¶</a></h3>
+<p>رسک ختم کرنے کے لیے Stop Loss کو انٹری قیمت پر (یا اس سے آگے) منتقل کرنا۔</p>
+<p><strong>طریقے (MT4Sugar):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="c1"># انٹری قیمت سے بریک ایون قیمت کا حساب (sync ہیلپر — await نہیں)</span>
+<a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="n">bp</span> <span class="o">=</span> <span class="n">sugar</span><span class="o">.</span><span class="n">breakeven_price</span><span class="p">(</span><span class="n">entry_price</span><span class="o">=</span><span class="mf">1.10000</span><span class="p">,</span> <span class="n">commission</span><span class="o">=</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">swap</span><span class="o">=</span><span class="mf">0.0</span><span class="p">)</span>
+<a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>
+<a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a><span class="c1"># جب آرڈر کافی منافع میں ہو تو SL کو خودکار طور پر بریک ایون پر منتقل کریں</span>
+<a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">auto_breakeven</span><span class="p">(</span><span class="n">ticket</span><span class="p">,</span> <span class="n">trigger_pips</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">plus_pips</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a>
+<a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a><span class="c1"># یا دستی طور پر SL کو مطلق قیمت پر منتقل کریں</span>
+<a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">modify_sl_tp_by_price</span><span class="p">(</span><span class="n">ticket</span><span class="p">,</span> <span class="n">sl_price</span><span class="o">=</span><span class="n">bp</span><span class="p">)</span>
+</code></pre></div></p>
+<hr />
+<h3 id="_8">ہیجنگ<a class="headerlink" href="#_8" title="Permanent link">¶</a></h3>
+<p>موجودہ منافع/نقصان کی سطح محفوظ کرنے کے لیے مخالف آرڈر کھولنا۔</p>
+<p><strong>عمل درآمد:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="c1"># مرکزی آرڈر</span>
+<a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="n">buy_ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.10</span><span class="p">)</span>
+<a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a>
+<a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="c1"># ... قیمت آپ کے خلاف حرکت کرتی ہے ...</span>
+<a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a>
+<a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a><span class="c1"># ہیج</span>
+<a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a><span class="n">sell_ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">sell_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.10</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>انتباہ:</strong> تمام بروکرز/ضوابط ہیجنگ کی اجازت نہیں دیتے۔ امریکی بروکرز عموماً اسے سپورٹ نہیں کرتے۔</p>
+<hr />
+<h3 id="_9">پینڈنگ آرڈر<a class="headerlink" href="#_9" title="Permanent link">¶</a></h3>
+<p>وہ آرڈر جو قیمت کے مقررہ سطح تک پہنچنے پر خودکار طور پر عمل میں آتا ہے۔</p>
+<p><strong>اقسام:</strong></p>
+<ul>
+<li><strong>BUY LIMIT:</strong> موجودہ قیمت سے <strong>نیچے</strong> خریدیں (واپسی کی توقع، پھر اوپر)</li>
+<li><strong>SELL LIMIT:</strong> موجودہ قیمت سے <strong>اوپر</strong> بیچیں (ریلی کی توقع، پھر نیچے)</li>
+<li><strong>BUY STOP:</strong> موجودہ قیمت سے <strong>اوپر</strong> خریدیں (اوپر کی طرف بریک آؤٹ)</li>
+<li><strong>SELL STOP:</strong> موجودہ قیمت سے <strong>نیچے</strong> بیچیں (نیچے کی طرف بریک آؤٹ)</li>
+</ul>
+<p><strong>طریقے (MT4Sugar):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="c1"># SL/TP کے بغیر Buy limit</span>
+<a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_limit</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="mf">1.09950</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>
+<a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a><span class="c1"># pips میں SL/TP کے ساتھ Buy limit</span>
+<a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_limit</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="mf">1.09950</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+<a id="__codelineno-16-6" name="__codelineno-16-6" href="#__codelineno-16-6"></a>
+<a id="__codelineno-16-7" name="__codelineno-16-7" href="#__codelineno-16-7"></a><span class="c1"># مطلق SL/TP کے ساتھ Sell stop</span>
+<a id="__codelineno-16-8" name="__codelineno-16-8" href="#__codelineno-16-8"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">sell_stop</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="mf">1.09950</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span>
+<a id="__codelineno-16-9" name="__codelineno-16-9" href="#__codelineno-16-9"></a>                               <span class="n">sl_price</span><span class="o">=</span><span class="mf">1.10000</span><span class="p">,</span> <span class="n">tp_price</span><span class="o">=</span><span class="mf">1.09900</span><span class="p">)</span>
+<a id="__codelineno-16-10" name="__codelineno-16-10" href="#__codelineno-16-10"></a>
+<a id="__codelineno-16-11" name="__codelineno-16-11" href="#__codelineno-16-11"></a><span class="c1"># پینڈنگ آرڈرز منسوخ کریں (اختیاری طور پر symbol/magic سے فلٹر)</span>
+<a id="__codelineno-16-12" name="__codelineno-16-12" href="#__codelineno-16-12"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">cancel_pendings</span><span class="p">(</span><span class="n">symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+</code></pre></div></p>
+<hr />
+<h2 id="grpc">🔌 gRPC اور پروٹوکول اصطلاحات<a class="headerlink" href="#grpc" title="Permanent link">¶</a></h2>
+<h3 id="grpc_1">gRPC<a class="headerlink" href="#grpc_1" title="Permanent link">¶</a></h3>
+<p>HTTP/2 استعمال کرنے والا اعلیٰ کارکردگی RPC (Remote Procedure Call) فریم ورک۔</p>
+<p><strong>PyMT4 میں:</strong></p>
+<ul>
+<li>MT4Account تہہ MetaRPC گیٹ وے کو gRPC درخواستیں بھیجتی ہے</li>
+<li>تمام آپریشنز کے لیے Request/Response پیٹرن</li>
+<li>نان بلاکنگ کالز کے لیے Async/await</li>
+</ul>
+<p><strong>کنکشن سیٹ اپ:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="n">account</span> <span class="o">=</span> <span class="n">MT4Account</span><span class="p">(</span>
+<a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a>    <span class="n">user</span><span class="o">=</span><span class="mi">12345678</span><span class="p">,</span>
+<a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a>    <span class="n">password</span><span class="o">=</span><span class="s2">"password"</span><span class="p">,</span>
+<a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a>    <span class="n">grpc_server</span><span class="o">=</span><span class="s2">"mt4.mrpc.pro:443"</span><span class="p">,</span>
+<a id="__codelineno-17-5" name="__codelineno-17-5" href="#__codelineno-17-5"></a><span class="p">)</span>
+<a id="__codelineno-17-6" name="__codelineno-17-6" href="#__codelineno-17-6"></a>
+<a id="__codelineno-17-7" name="__codelineno-17-7" href="#__codelineno-17-7"></a><span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">connect_by_server_name</span><span class="p">(</span>
+<a id="__codelineno-17-8" name="__codelineno-17-8" href="#__codelineno-17-8"></a>    <span class="n">server_name</span><span class="o">=</span><span class="s2">"EGlobal-Demo"</span><span class="p">,</span>
+<a id="__codelineno-17-9" name="__codelineno-17-9" href="#__codelineno-17-9"></a>    <span class="n">base_chart_symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">,</span>
+<a id="__codelineno-17-10" name="__codelineno-17-10" href="#__codelineno-17-10"></a><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>دستاویزات:</strong> <a href="https://grpc.io/docs/languages/python/">gRPC Python</a></p>
+<hr />
+<h3 id="protobuf">Protobuf<a class="headerlink" href="#protobuf" title="Permanent link">¶</a></h3>
+<p>Protocol Buffers - Google کا زبان سے آزاد ڈیٹا سیریلائزیشن فارمیٹ۔</p>
+<p><strong>PyMT4 میں:</strong></p>
+<ul>
+<li>تمام MT4Account طریقے protobuf Request/Response پیغامات استعمال کرتے ہیں</li>
+<li><code>MetaRpcMT4.mt4_term_api_*_pb2</code> ماڈیولز میں تیار کیے جاتے ہیں</li>
+<li>مؤثر بائنری سیریلائزیشن، ٹائپ محفوظ پیغام ساختیں</li>
+</ul>
+<p><strong>مثال:</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4</span><span class="w"> </span><span class="kn">import</span> <span class="n">mt4_term_api_trading_helper_pb2</span> <span class="k">as</span> <span class="n">trading_helper_pb2</span>
+<a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>
+<a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a><span class="c1"># ENUM اقدار تیار شدہ pb2 ماڈیولز پر رہتی ہیں</span>
+<a id="__codelineno-18-4" name="__codelineno-18-4" href="#__codelineno-18-4"></a><span class="n">op</span> <span class="o">=</span> <span class="n">trading_helper_pb2</span><span class="o">.</span><span class="n">OrderSendOperationType</span><span class="o">.</span><span class="n">OC_OP_BUY</span>
+</code></pre></div>
+<blockquote>
+<p>MT4Account protobuf Data آبجیکٹس واپس کرتا ہے۔ MT4Service اور MT4Sugar وہ حصے کھولتے ہیں
+جن کی آپ کو عموماً ضرورت ہوتی ہے، سادہ Python اقسام میں (float، int، dict، int ticket)۔</p>
+</blockquote>
+<hr />
+<h3 id="_10">واپسی کے کوڈز اور خرابیاں<a class="headerlink" href="#_10" title="Permanent link">¶</a></h3>
+<p>PyMT4 میں ٹریڈ ناکامیاں کیسے سامنے آتی ہیں۔</p>
+<ul>
+<li><strong>MT4Account</strong> جب سرور خرابی واپس کرے تو <code>ApiExceptionMT4</code> اٹھاتا ہے، اور
+  اگر آپ کنیکٹ کرنے سے پہلے کوئی طریقہ کال کریں تو <code>ConnectExceptionMT4</code>۔</li>
+<li><strong>MT4Sugar</strong> ساختی تفصیلات کے ساتھ <code>MT4Error</code> ذیلی کلاسیں اٹھاتا ہے (<code>OrderRejected</code>، <code>ModifyRejected</code>،
+  <code>ConnectivityError</code>، <code>RateLimitExceeded</code>)۔</li>
+<li>آرڈر ہیلپرز کامیابی پر <strong>ticket نمبر</strong> (<code>int</code>) واپس کرتے ہیں۔</li>
+</ul>
+<p><strong>مثال:</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4.mt4_account</span><span class="w"> </span><span class="kn">import</span> <span class="n">ApiExceptionMT4</span>
+<a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">app.Helper.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">OrderRejected</span>
+<a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a>
+<a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a>    <span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"ٹریڈ کامیاب! Ticket: </span><span class="si">{</span><span class="n">ticket</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-19-7" name="__codelineno-19-7" href="#__codelineno-19-7"></a><span class="k">except</span> <span class="n">OrderRejected</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-19-8" name="__codelineno-19-8" href="#__codelineno-19-8"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"آرڈر مسترد: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-19-9" name="__codelineno-19-9" href="#__codelineno-19-9"></a><span class="k">except</span> <span class="n">ApiExceptionMT4</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-19-10" name="__codelineno-19-10" href="#__codelineno-19-10"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"سرور خرابی: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p><strong>دستاویزات:</strong> <a href="../RETURN_CODES_REFERENCE/">واپسی کے کوڈز کا حوالہ</a></p>
+<hr />
+<h3 id="_11">📡 اسٹریمنگ پیٹرن<a class="headerlink" href="#_11" title="Permanent link">¶</a></h3>
+<p>ریئل ٹائم ڈیٹا اسٹریمز۔</p>
+<p><strong>لو لیول (MT4Account پر async generators):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a><span class="c1"># tick ڈیٹا اسٹریم کریں</span>
+<a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a><span class="k">async</span> <span class="k">for</span> <span class="n">tick_data</span> <span class="ow">in</span> <span class="n">account</span><span class="o">.</span><span class="n">on_symbol_tick</span><span class="p">([</span><span class="s2">"EURUSD"</span><span class="p">]):</span>
+<a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a>    <span class="n">tick</span> <span class="o">=</span> <span class="n">tick_data</span><span class="o">.</span><span class="n">symbol_tick</span>
+<a id="__codelineno-20-4" name="__codelineno-20-4" href="#__codelineno-20-4"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Bid: </span><span class="si">{</span><span class="n">tick</span><span class="o">.</span><span class="n">bid</span><span class="si">}</span><span class="s2">, Ask: </span><span class="si">{</span><span class="n">tick</span><span class="o">.</span><span class="n">ask</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-20-5" name="__codelineno-20-5" href="#__codelineno-20-5"></a>    <span class="k">if</span> <span class="n">should_stop</span><span class="p">:</span>
+<a id="__codelineno-20-6" name="__codelineno-20-6" href="#__codelineno-20-6"></a>        <span class="k">break</span>  <span class="c1"># خودکار صفائی</span>
+<a id="__codelineno-20-7" name="__codelineno-20-7" href="#__codelineno-20-7"></a>
+<a id="__codelineno-20-8" name="__codelineno-20-8" href="#__codelineno-20-8"></a><span class="c1"># ٹریڈ ایونٹس اسٹریم کریں</span>
+<a id="__codelineno-20-9" name="__codelineno-20-9" href="#__codelineno-20-9"></a><span class="k">async</span> <span class="k">for</span> <span class="n">ev</span> <span class="ow">in</span> <span class="n">account</span><span class="o">.</span><span class="n">on_trade</span><span class="p">():</span>
+<a id="__codelineno-20-10" name="__codelineno-20-10" href="#__codelineno-20-10"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"قسم: </span><span class="si">{</span><span class="n">ev</span><span class="o">.</span><span class="n">type</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-20-11" name="__codelineno-20-11" href="#__codelineno-20-11"></a>
+<a id="__codelineno-20-12" name="__codelineno-20-12" href="#__codelineno-20-12"></a><span class="c1"># کھلے آرڈر کے P&amp;L اپ ڈیٹس اسٹریم کریں</span>
+<a id="__codelineno-20-13" name="__codelineno-20-13" href="#__codelineno-20-13"></a><span class="k">async</span> <span class="k">for</span> <span class="n">ev</span> <span class="ow">in</span> <span class="n">account</span><span class="o">.</span><span class="n">on_opened_orders_profit</span><span class="p">():</span>
+<a id="__codelineno-20-14" name="__codelineno-20-14" href="#__codelineno-20-14"></a>    <span class="k">for</span> <span class="n">o</span> <span class="ow">in</span> <span class="n">ev</span><span class="o">.</span><span class="n">opened_orders_with_profit_updated</span><span class="p">:</span>
+<a id="__codelineno-20-15" name="__codelineno-20-15" href="#__codelineno-20-15"></a>        <span class="nb">print</span><span class="p">(</span><span class="n">o</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>ہائی لیول (MT4Sugar پر callback واچرز):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="c1"># callback رجسٹر کریں؛ ایک watch id واپس کرتا ہے</span>
+<a id="__codelineno-21-2" name="__codelineno-21-2" href="#__codelineno-21-2"></a><span class="k">def</span><span class="w"> </span><span class="nf">on_tick</span><span class="p">(</span><span class="n">t</span><span class="p">):</span>
+<a id="__codelineno-21-3" name="__codelineno-21-3" href="#__codelineno-21-3"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">t</span><span class="p">)</span>
+<a id="__codelineno-21-4" name="__codelineno-21-4" href="#__codelineno-21-4"></a>
+<a id="__codelineno-21-5" name="__codelineno-21-5" href="#__codelineno-21-5"></a><span class="n">watch_id</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">watch_ticks</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">on_tick</span><span class="p">)</span>
+<a id="__codelineno-21-6" name="__codelineno-21-6" href="#__codelineno-21-6"></a><span class="c1"># ... بعد میں ...</span>
+<a id="__codelineno-21-7" name="__codelineno-21-7" href="#__codelineno-21-7"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">unwatch</span><span class="p">(</span><span class="n">watch_id</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>ٹائم آؤٹ کے ساتھ (Python 3.11+):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<a id="__codelineno-22-2" name="__codelineno-22-2" href="#__codelineno-22-2"></a>
+<a id="__codelineno-22-3" name="__codelineno-22-3" href="#__codelineno-22-3"></a><span class="k">async</span> <span class="k">with</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">timeout</span><span class="p">(</span><span class="mi">60</span><span class="p">):</span>  <span class="c1"># زیادہ سے زیادہ 60 سیکنڈ</span>
+<a id="__codelineno-22-4" name="__codelineno-22-4" href="#__codelineno-22-4"></a>    <span class="k">async</span> <span class="k">for</span> <span class="n">tick_data</span> <span class="ow">in</span> <span class="n">account</span><span class="o">.</span><span class="n">on_symbol_tick</span><span class="p">([</span><span class="s2">"EURUSD"</span><span class="p">]):</span>
+<a id="__codelineno-22-5" name="__codelineno-22-5" href="#__codelineno-22-5"></a>        <span class="n">process</span><span class="p">(</span><span class="n">tick_data</span><span class="o">.</span><span class="n">symbol_tick</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>دستاویزات:</strong> <a href="../GRPC_STREAM_MANAGEMENT/">gRPC اسٹریم مینجمنٹ</a></p>
+<hr />
+<h2 id="_12">🏛️ ٹریڈنگ اصطلاحات<a class="headerlink" href="#_12" title="Permanent link">¶</a></h2>
+<h3 id="_13">بنیادی ٹریڈنگ اصطلاحات<a class="headerlink" href="#_13" title="Permanent link">¶</a></h3>
+<p>وہ بنیادی ٹریڈنگ تصورات جو ہر ٹریڈر کو MT4 کے ساتھ کام کرنے سے پہلے سمجھنے چاہئیں۔</p>
+<table>
+<thead>
+<tr>
+<th>اصطلاح</th>
+<th>تفصیل</th>
+<th>مثال / تفصیلات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Bid</strong></td>
+<td>وہ قیمت جس پر بروکر آپ سے <strong>خریدتا</strong> ہے (آپ Bid پر <strong>بیچتے</strong> ہیں)</td>
+<td>EURUSD Bid: 1.10000</td>
+</tr>
+<tr>
+<td><strong>Ask</strong></td>
+<td>وہ قیمت جس پر بروکر آپ کو <strong>بیچتا</strong> ہے (آپ Ask پر <strong>خریدتے</strong> ہیں)</td>
+<td>EURUSD Ask: 1.10002</td>
+</tr>
+<tr>
+<td><strong>Spread</strong></td>
+<td>Ask اور Bid کا فرق (بروکر کا کمیشن)</td>
+<td>Ask 1.10002 − Bid 1.10000 = 2 pips اسپریڈ</td>
+</tr>
+<tr>
+<td><strong>Long / Buy</strong></td>
+<td>BUY آرڈر کھولنا (قیمت بڑھنے پر منافع)</td>
+<td>1.10000 پر EURUSD خریدیں، 1.10050 پر بند کریں = +50 pips</td>
+</tr>
+<tr>
+<td><strong>Short / Sell</strong></td>
+<td>SELL آرڈر کھولنا (قیمت گرنے پر منافع)</td>
+<td>1.10000 پر EURUSD بیچیں، 1.09950 پر بند کریں = +50 pips</td>
+</tr>
+<tr>
+<td><strong>Order</strong></td>
+<td>اکاؤنٹ پر ایک ٹریڈ — مارکیٹ یا پینڈنگ (MT4 کی ایک ہی آرڈر فہرست ہے)</td>
+<td>1.10000 پر BUY 0.1 lot EURUSD</td>
+</tr>
+<tr>
+<td><strong>Market Order</strong></td>
+<td>وہ آرڈر جو موجودہ قیمت پر فوراً عمل میں آتا ہے</td>
+<td>موجودہ Ask قیمت پر EURUSD خریدیں</td>
+</tr>
+<tr>
+<td><strong>Pending Order</strong></td>
+<td>وہ آرڈر جو قیمت کے کسی سطح تک پہنچنے پر خودکار طور پر ٹرگر ہوتا ہے</td>
+<td>1.09950 پر BUY LIMIT</td>
+</tr>
+<tr>
+<td><strong>Lot / Volume</strong></td>
+<td>پوزیشن سائز (1 lot = بنیادی کرنسی کی 100,000 اکائیاں)</td>
+<td>0.01 lot = 1,000 اکائیاں (مائیکرو لاٹ)</td>
+</tr>
+<tr>
+<td><strong>Stop Loss (SL)</strong></td>
+<td>نقصان محدود کرنے والے خودکار اخراج کی قیمت سطح</td>
+<td>1.09950 پر SL نقصان کو 50 pips تک محدود کرتا ہے</td>
+</tr>
+<tr>
+<td><strong>Take Profit (TP)</strong></td>
+<td>منافع لینے والے خودکار اخراج کی قیمت سطح</td>
+<td>1.10050 پر TP 50 pips منافع محفوظ کرتا ہے</td>
+</tr>
+<tr>
+<td><strong>Pip</strong></td>
+<td>قیمت حرکت کی معیاری اکائی (زیادہ تر فاریکس کے لیے 0.0001)</td>
+<td>EURUSD: 1.10000 → 1.10010 = 1 pip</td>
+</tr>
+<tr>
+<td><strong>Point</strong></td>
+<td>سب سے چھوٹی قیمت حرکت (1 tick)</td>
+<td>5 ہندسوں والے بروکر کے لیے: 1 pip = 10 points</td>
+</tr>
+<tr>
+<td><strong>Leverage</strong></td>
+<td>بروکر سے ادھار لیا گیا سرمایہ (مثلاً 1:100)</td>
+<td>1:100 کے ساتھ، $1,000 مارجن سے $100,000 کنٹرول کریں</td>
+</tr>
+<tr>
+<td><strong>Margin</strong></td>
+<td>کھلے آرڈرز کے لیے ضمانت کے طور پر مقفل فنڈز</td>
+<td>1:100 پر 1 lot EURUSD ≈ $1,000 مارجن</td>
+</tr>
+<tr>
+<td><strong>Free Margin</strong></td>
+<td>نئے آرڈرز کھولنے کے لیے دستیاب فنڈز</td>
+<td>Equity − Margin</td>
+</tr>
+<tr>
+<td><strong>Balance</strong></td>
+<td>کھلے آرڈرز کو مدنظر رکھے بغیر اکاؤنٹ فنڈز</td>
+<td>ابتدائی جمع + بند ٹریڈز کا P/L</td>
+</tr>
+<tr>
+<td><strong>Equity</strong></td>
+<td>اکاؤنٹ کی موجودہ قیمت (Balance ± تیرتا P/L)</td>
+<td>Balance $10,000 + تیرتا $500 = Equity $10,500</td>
+</tr>
+<tr>
+<td><strong>Floating P/L</strong></td>
+<td>کھلے آرڈرز کا غیر حقیقی منافع/نقصان</td>
+<td>آرڈر اس وقت +$50 (ابھی بند نہیں)</td>
+</tr>
+<tr>
+<td><strong>Margin Level</strong></td>
+<td>Equity اور Margin کا تناسب (%)</td>
+<td>Equity $10,500 / Margin $1,000 = 1050%</td>
+</tr>
+<tr>
+<td><strong>Margin Call</strong></td>
+<td>جب Margin Level حد سے نیچے گرے تو انتباہ</td>
+<td>بروکر 100% Margin Level پر خبردار کرتا ہے</td>
+</tr>
+<tr>
+<td><strong>Stop Out</strong></td>
+<td>جب Margin Level خطرناک حد تک کم ہو تو جبری بندش</td>
+<td>بروکر ~50% Margin Level پر آرڈرز بند کرتا ہے</td>
+</tr>
+<tr>
+<td><strong>Drawdown</strong></td>
+<td>چوٹی کے بیلنس/ایکوئٹی سے گراوٹ</td>
+<td>چوٹی $11,000 → $10,000 = $1,000 ڈراڈاؤن</td>
+</tr>
+<tr>
+<td><strong>Slippage</strong></td>
+<td>متوقع اور عمل شدہ قیمت کا فرق</td>
+<td>درخواست 1.10000، فل 1.10003 = 3 pts سلپیج</td>
+</tr>
+</tbody>
+</table>
+<p><strong>API استعمال کے لیے اہم:</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a><span class="c1"># قیمتیں</span>
+<a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a><span class="n">q</span>   <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>   <span class="c1"># {"bid": ..., "ask": ..., "time": ...}</span>
+<a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a><span class="n">mid</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">mid_price</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+<a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a>
+<a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a><span class="c1"># اکاؤنٹ کی حالت</span>
+<a id="__codelineno-23-6" name="__codelineno-23-6" href="#__codelineno-23-6"></a><span class="n">summary</span> <span class="o">=</span> <span class="k">await</span> <span class="n">service</span><span class="o">.</span><span class="n">account_summary</span><span class="p">()</span>
+<a id="__codelineno-23-7" name="__codelineno-23-7" href="#__codelineno-23-7"></a><span class="n">balance</span> <span class="o">=</span> <span class="n">summary</span><span class="o">.</span><span class="n">account_balance</span>
+<a id="__codelineno-23-8" name="__codelineno-23-8" href="#__codelineno-23-8"></a><span class="n">equity</span>  <span class="o">=</span> <span class="n">summary</span><span class="o">.</span><span class="n">account_equity</span>
+<a id="__codelineno-23-9" name="__codelineno-23-9" href="#__codelineno-23-9"></a>
+<a id="__codelineno-23-10" name="__codelineno-23-10" href="#__codelineno-23-10"></a><span class="c1"># کھلے آرڈرز</span>
+<a id="__codelineno-23-11" name="__codelineno-23-11" href="#__codelineno-23-11"></a><span class="n">buy_ticket</span>  <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-23-12" name="__codelineno-23-12" href="#__codelineno-23-12"></a><span class="n">sell_ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">sell_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-23-13" name="__codelineno-23-13" href="#__codelineno-23-13"></a>
+<a id="__codelineno-23-14" name="__codelineno-23-14" href="#__codelineno-23-14"></a><span class="c1"># آرڈر بند کریں</span>
+<a id="__codelineno-23-15" name="__codelineno-23-15" href="#__codelineno-23-15"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="n">buy_ticket</span><span class="p">)</span>
+<a id="__codelineno-23-16" name="__codelineno-23-16" href="#__codelineno-23-16"></a>
+<a id="__codelineno-23-17" name="__codelineno-23-17" href="#__codelineno-23-17"></a><span class="c1"># SL/TP میں ترمیم (مطلق قیمتیں)</span>
+<a id="__codelineno-23-18" name="__codelineno-23-18" href="#__codelineno-23-18"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">modify_sl_tp_by_price</span><span class="p">(</span><span class="n">buy_ticket</span><span class="p">,</span> <span class="n">sl_price</span><span class="o">=</span><span class="mf">1.09950</span><span class="p">,</span> <span class="n">tp_price</span><span class="o">=</span><span class="mf">1.10050</span><span class="p">)</span>
+</code></pre></div>
+<hr />
+<h3 id="_14">رسک کی رقم<a class="headerlink" href="#_14" title="Permanent link">¶</a></h3>
+<p>وہ اکاؤنٹ رقم جسے آپ Stop Loss لگنے پر رسک میں ڈالنے کو تیار ہیں۔</p>
+<p><strong>استعمال:</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="c1"># 50-pip SL کے ساتھ 2% رسک کے لیے لاٹ سائز</span>
+<a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a><span class="n">lots</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">calc_lot_by_risk</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">risk_percent</span><span class="o">=</span><span class="mf">2.0</span><span class="p">,</span> <span class="n">stop_pips</span><span class="o">=</span><span class="mi">50</span><span class="p">)</span>
+<a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a>
+<a id="__codelineno-24-4" name="__codelineno-24-4" href="#__codelineno-24-4"></a><span class="c1"># رسک پر مبنی لاٹ کے ساتھ کھولیں</span>
+<a id="__codelineno-24-5" name="__codelineno-24-5" href="#__codelineno-24-5"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="n">lots</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">50</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">100</span><span class="p">)</span>
+</code></pre></div>
+<hr />
+<h3 id="_15">گرڈ ٹریڈنگ<a class="headerlink" href="#_15" title="Permanent link">¶</a></h3>
+<p>موجودہ قیمت کے گرد برابر وقفوں پر متعدد پینڈنگ آرڈرز رکھنے کی حکمتِ عملی۔</p>
+<p><strong>یہ کیسے کام کرتی ہے:</strong></p>
+<ol>
+<li>موجودہ قیمت سے نیچے Buy Limit آرڈرز رکھیں (مثلاً ہر 20 pips)</li>
+<li>موجودہ قیمت سے اوپر Sell Limit آرڈرز رکھیں (مثلاً ہر 20 pips)</li>
+<li>جیسے قیمت اوپر نیچے ہو، آرڈرز ٹرگر ہوتے ہیں اور TP پر بند ہوتے ہیں</li>
+<li>رینجنگ مارکیٹوں میں بہترین کام کرتی ہے</li>
+</ol>
+<p><strong>عمل درآمد:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="n">grid_step_pips</span> <span class="o">=</span> <span class="mi">20</span>
+<a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a><span class="n">levels</span> <span class="o">=</span> <span class="mi">5</span>
+<a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a>
+<a id="__codelineno-25-4" name="__codelineno-25-4" href="#__codelineno-25-4"></a><span class="n">q</span>   <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+<a id="__codelineno-25-5" name="__codelineno-25-5" href="#__codelineno-25-5"></a><span class="n">ask</span><span class="p">,</span> <span class="n">bid</span> <span class="o">=</span> <span class="n">q</span><span class="p">[</span><span class="s2">"ask"</span><span class="p">],</span> <span class="n">q</span><span class="p">[</span><span class="s2">"bid"</span><span class="p">]</span>
+<a id="__codelineno-25-6" name="__codelineno-25-6" href="#__codelineno-25-6"></a>
+<a id="__codelineno-25-7" name="__codelineno-25-7" href="#__codelineno-25-7"></a><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">levels</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+<a id="__codelineno-25-8" name="__codelineno-25-8" href="#__codelineno-25-8"></a>    <span class="n">offset</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">pips_to_price</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">i</span> <span class="o">*</span> <span class="n">grid_step_pips</span><span class="p">)</span>
+<a id="__codelineno-25-9" name="__codelineno-25-9" href="#__codelineno-25-9"></a>
+<a id="__codelineno-25-10" name="__codelineno-25-10" href="#__codelineno-25-10"></a>    <span class="c1"># Ask سے نیچے Buy Limit</span>
+<a id="__codelineno-25-11" name="__codelineno-25-11" href="#__codelineno-25-11"></a>    <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_limit</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="n">ask</span> <span class="o">-</span> <span class="n">offset</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+<a id="__codelineno-25-12" name="__codelineno-25-12" href="#__codelineno-25-12"></a>
+<a id="__codelineno-25-13" name="__codelineno-25-13" href="#__codelineno-25-13"></a>    <span class="c1"># Bid سے اوپر Sell Limit</span>
+<a id="__codelineno-25-14" name="__codelineno-25-14" href="#__codelineno-25-14"></a>    <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">sell_limit</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="n">bid</span> <span class="o">+</span> <span class="n">offset</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">15</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+</code></pre></div></p>
+<blockquote>
+<p>پروجیکٹ ایک تیار <code>grid_dca</code> آرکیسٹریٹر فراہم کرتا ہے — Strategies دستاویزات دیکھیں۔</p>
+</blockquote>
+<p><strong>انتباہ:</strong> زیادہ اتار چڑھاؤ بہت سے آرڈرز ٹرگر کر سکتا ہے، جس سے ایکسپوژر بڑھتا ہے۔</p>
+<hr />
+<h3 id="_16">اسکیلپنگ<a class="headerlink" href="#_16" title="Permanent link">¶</a></h3>
+<p>چھوٹے منافع (5–25 pips) اور تنگ اسٹاپس (10–20 pips) والی تیز حکمتِ عملی۔</p>
+<p><strong>عمل درآمد:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="c1"># 10-pip SL، 15-pip TP کے ساتھ اسکیلپ</span>
+<a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a><span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">sl_pips</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">tp_pips</span><span class="o">=</span><span class="mi">15</span><span class="p">)</span>
+</code></pre></div></p>
+<hr />
+<h3 id="oco">نیوز ٹریڈنگ (OCO اسٹریڈل)<a class="headerlink" href="#oco" title="Permanent link">¶</a></h3>
+<p>کسی بڑے نیوز ایونٹ سے پہلے قیمت کے دونوں اطراف اسٹاپ آرڈرز رکھنا۔</p>
+<p><strong>عمل درآمد:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="n">q</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">last_quote</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+<a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a><span class="n">offset</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">pips_to_price</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="mi">30</span><span class="p">)</span>   <span class="c1"># 30 pips</span>
+<a id="__codelineno-27-3" name="__codelineno-27-3" href="#__codelineno-27-3"></a>
+<a id="__codelineno-27-4" name="__codelineno-27-4" href="#__codelineno-27-4"></a><span class="n">buy_ticket</span>  <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_stop</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="n">q</span><span class="p">[</span><span class="s2">"ask"</span><span class="p">]</span> <span class="o">+</span> <span class="n">offset</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-27-5" name="__codelineno-27-5" href="#__codelineno-27-5"></a><span class="n">sell_ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">sell_stop</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">price</span><span class="o">=</span><span class="n">q</span><span class="p">[</span><span class="s2">"bid"</span><span class="p">]</span> <span class="o">-</span> <span class="n">offset</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-27-6" name="__codelineno-27-6" href="#__codelineno-27-6"></a>
+<a id="__codelineno-27-7" name="__codelineno-27-7" href="#__codelineno-27-7"></a><span class="c1"># ... ایک سمت ٹرگر ہونے کے بعد، باقی پینڈنگ آرڈر ہٹائیں ...</span>
+<a id="__codelineno-27-8" name="__codelineno-27-8" href="#__codelineno-27-8"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">cancel_pendings</span><span class="p">(</span><span class="n">symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+</code></pre></div></p>
+<blockquote>
+<p>پروجیکٹ ایک تیار <code>oco_straddle</code> آرکیسٹریٹر فراہم کرتا ہے — Strategies دستاویزات دیکھیں۔</p>
+</blockquote>
+<p><strong>انتباہ:</strong> خبروں کے دوران سلپیج دونوں آرڈرز ٹرگر کر سکتا ہے۔</p>
+<hr />
+<h3 id="_17">والیوم حدود<a class="headerlink" href="#_17" title="Permanent link">¶</a></h3>
+<p>آرڈر سائز پر بروکر کی پابندیاں (کم از کم / زیادہ سے زیادہ / اسٹیپ)۔</p>
+<p><strong>PyMT4 میں:</strong> <code>normalize_lot</code> کسی بھی قدر کو بروکر کی اجازت یافتہ حد اور اسٹیپ میں لے آتا ہے:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="n">lots</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">normalize_lot</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="mf">0.0234</span><span class="p">)</span>   <span class="c1"># -&gt; 0.02 (اسٹیپ 0.01)</span>
+</code></pre></div>
+<p>خام min/max/step MT4Account سطح پر <code>symbol_params_many</code> سے آتے ہیں اگر آپ کو
+انہیں واضح طور پر درکار ہو۔</p>
+<hr />
+<h2 id="_18">🔑 کنفیگریشن اصطلاحات<a class="headerlink" href="#_18" title="Permanent link">¶</a></h2>
+<h3 id="_19">سیٹنگز فائل<a class="headerlink" href="#_19" title="Permanent link">¶</a></h3>
+<p>مثالیں کنکشن سیٹنگز <code>examples/0_common/settings.json</code> سے پڑھتی ہیں:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a><span class="p">{</span>
+<a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a><span class="w">  </span><span class="nt">"user"</span><span class="p">:</span><span class="w"> </span><span class="mi">12345678</span><span class="p">,</span>
+<a id="__codelineno-29-3" name="__codelineno-29-3" href="#__codelineno-29-3"></a><span class="w">  </span><span class="nt">"password"</span><span class="p">:</span><span class="w"> </span><span class="s2">"YOUR_MT4_PASSWORD"</span><span class="p">,</span>
+<a id="__codelineno-29-4" name="__codelineno-29-4" href="#__codelineno-29-4"></a><span class="w">  </span><span class="nt">"grpc_server"</span><span class="p">:</span><span class="w"> </span><span class="s2">"mt4.mrpc.pro:443"</span><span class="p">,</span>
+<a id="__codelineno-29-5" name="__codelineno-29-5" href="#__codelineno-29-5"></a><span class="w">  </span><span class="nt">"mt_cluster"</span><span class="p">:</span><span class="w"> </span><span class="s2">"EGlobal-Demo"</span><span class="p">,</span>
+<a id="__codelineno-29-6" name="__codelineno-29-6" href="#__codelineno-29-6"></a><span class="w">  </span><span class="nt">"test_symbol"</span><span class="p">:</span><span class="w"> </span><span class="s2">"EURUSD"</span><span class="p">,</span>
+<a id="__codelineno-29-7" name="__codelineno-29-7" href="#__codelineno-29-7"></a><span class="w">  </span><span class="nt">"test_volume"</span><span class="p">:</span><span class="w"> </span><span class="mf">0.01</span><span class="p">,</span>
+<a id="__codelineno-29-8" name="__codelineno-29-8" href="#__codelineno-29-8"></a><span class="w">  </span><span class="nt">"api_key"</span><span class="p">:</span><span class="w"> </span><span class="s2">"TRIAL"</span>
+<a id="__codelineno-29-9" name="__codelineno-29-9" href="#__codelineno-29-9"></a><span class="p">}</span>
+</code></pre></div>
+<p><code>examples/0_common/demo_helpers.py</code> یہ فائل لوڈ کرتا ہے اور دو ماحولیاتی
+متغیرات کا بھی احترام کرتا ہے جو سیٹ ہونے پر فائل کو اوور رائیڈ کرتے ہیں:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a><span class="nv">MRPC_API_KEY</span><span class="o">=</span>mrpc_live_...<span class="w">        </span><span class="c1"># api_key کو اوور رائیڈ کرتا ہے</span>
+<a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a><span class="nv">MRPC_GRPC_SERVER</span><span class="o">=</span>mt4.mrpc.pro:443<span class="w"> </span><span class="c1"># grpc_server کو اوور رائیڈ کرتا ہے</span>
+</code></pre></div>
+<p><strong>Python میں لوڈ کریں:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">demo_helpers</span><span class="w"> </span><span class="kn">import</span> <span class="n">load_settings</span><span class="p">,</span> <span class="n">create_and_connect_mt4</span>
+<a id="__codelineno-31-2" name="__codelineno-31-2" href="#__codelineno-31-2"></a>
+<a id="__codelineno-31-3" name="__codelineno-31-3" href="#__codelineno-31-3"></a><span class="n">config</span>  <span class="o">=</span> <span class="n">load_settings</span><span class="p">()</span>
+<a id="__codelineno-31-4" name="__codelineno-31-4" href="#__codelineno-31-4"></a><span class="n">account</span> <span class="o">=</span> <span class="k">await</span> <span class="n">create_and_connect_mt4</span><span class="p">(</span><span class="n">config</span><span class="p">)</span>
+</code></pre></div></p>
+<blockquote>
+<p><strong>حقیقی اسناد کبھی commit نہ کریں۔</strong> commit شدہ <code>settings.json</code> پلیس ہولڈرز کے ساتھ آتا ہے؛
+<code>.terminal_id</code> git-ignored ہے۔</p>
+</blockquote>
+<hr />
+<h2 id="_20">کراس کمپوننٹ اصطلاحات<a class="headerlink" href="#_20" title="Permanent link">¶</a></h2>
+<h3 id="_21">بیچ آپریشنز<a class="headerlink" href="#_21" title="Permanent link">¶</a></h3>
+<p>ایک ساتھ متعدد آرڈرز پر ایک عمل انجام دینا۔</p>
+<p><strong>طریقے (MT4Sugar):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a><span class="c1"># تمام کھلے آرڈرز بند کریں (اختیاری طور پر فلٹر شدہ)</span>
+<a id="__codelineno-32-2" name="__codelineno-32-2" href="#__codelineno-32-2"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">close_all</span><span class="p">()</span>                    <span class="c1"># سب کچھ</span>
+<a id="__codelineno-32-3" name="__codelineno-32-3" href="#__codelineno-32-3"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">close_all</span><span class="p">(</span><span class="n">symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">)</span>     <span class="c1"># سمبل کے مطابق</span>
+<a id="__codelineno-32-4" name="__codelineno-32-4" href="#__codelineno-32-4"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">close_all</span><span class="p">(</span><span class="n">only_profit</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>    <span class="c1"># صرف منافع بخش</span>
+<a id="__codelineno-32-5" name="__codelineno-32-5" href="#__codelineno-32-5"></a>
+<a id="__codelineno-32-6" name="__codelineno-32-6" href="#__codelineno-32-6"></a><span class="c1"># پینڈنگ آرڈرز منسوخ کریں</span>
+<a id="__codelineno-32-7" name="__codelineno-32-7" href="#__codelineno-32-7"></a><span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">cancel_pendings</span><span class="p">(</span><span class="n">symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>استعمال کا موقع:</strong> ہنگامی اخراج، سیشن کے اختتام پر صفائی، حکمتِ عملی ری سیٹ۔</p>
+<hr />
+<h3 id="_22">📝 ہسٹری کوئریز<a class="headerlink" href="#_22" title="Permanent link">¶</a></h3>
+<p>تجزیے کے لیے ماضی کے آرڈرز حاصل کرنا۔</p>
+<p><strong>لو لیول (MT4Account):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">datetime</span><span class="w"> </span><span class="kn">import</span> <span class="n">datetime</span><span class="p">,</span> <span class="n">timedelta</span><span class="p">,</span> <span class="n">timezone</span>
+<a id="__codelineno-33-2" name="__codelineno-33-2" href="#__codelineno-33-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4</span><span class="w"> </span><span class="kn">import</span> <span class="n">mt4_term_api_account_helper_pb2</span> <span class="k">as</span> <span class="n">account_helper_pb2</span>
+<a id="__codelineno-33-3" name="__codelineno-33-3" href="#__codelineno-33-3"></a>
+<a id="__codelineno-33-4" name="__codelineno-33-4" href="#__codelineno-33-4"></a><span class="n">to_time</span> <span class="o">=</span> <span class="n">datetime</span><span class="o">.</span><span class="n">now</span><span class="p">(</span><span class="n">timezone</span><span class="o">.</span><span class="n">utc</span><span class="p">)</span>
+<a id="__codelineno-33-5" name="__codelineno-33-5" href="#__codelineno-33-5"></a><span class="n">from_time</span> <span class="o">=</span> <span class="n">to_time</span> <span class="o">-</span> <span class="n">timedelta</span><span class="p">(</span><span class="n">days</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>
+<a id="__codelineno-33-6" name="__codelineno-33-6" href="#__codelineno-33-6"></a>
+<a id="__codelineno-33-7" name="__codelineno-33-7" href="#__codelineno-33-7"></a><span class="n">history</span> <span class="o">=</span> <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">orders_history</span><span class="p">(</span>
+<a id="__codelineno-33-8" name="__codelineno-33-8" href="#__codelineno-33-8"></a>    <span class="n">sort_mode</span><span class="o">=</span><span class="n">account_helper_pb2</span><span class="o">.</span><span class="n">EnumOrderHistorySortType</span><span class="o">.</span><span class="n">HISTORY_SORT_BY_CLOSE_TIME_DESC</span><span class="p">,</span>
+<a id="__codelineno-33-9" name="__codelineno-33-9" href="#__codelineno-33-9"></a>    <span class="n">from_time</span><span class="o">=</span><span class="n">from_time</span><span class="p">,</span>
+<a id="__codelineno-33-10" name="__codelineno-33-10" href="#__codelineno-33-10"></a>    <span class="n">to_time</span><span class="o">=</span><span class="n">to_time</span><span class="p">,</span>
+<a id="__codelineno-33-11" name="__codelineno-33-11" href="#__codelineno-33-11"></a>    <span class="n">page_number</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
+<a id="__codelineno-33-12" name="__codelineno-33-12" href="#__codelineno-33-12"></a>    <span class="n">items_per_page</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span>
+<a id="__codelineno-33-13" name="__codelineno-33-13" href="#__codelineno-33-13"></a><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>ہائی لیول (MT4Sugar):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a><span class="n">closed</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">find_orders</span><span class="p">(</span><span class="n">state</span><span class="o">=</span><span class="s2">"closed"</span><span class="p">,</span> <span class="n">symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>استعمال کا موقع:</strong> کارکردگی کا تجزیہ، ٹریڈ لاگز، حکمتِ عملی کی توثیق۔</p>
+<hr />
+<h3 id="_23">تعلیمی پروجیکٹ<a class="headerlink" href="#_23" title="Permanent link">¶</a></h3>
+<p>PyMT4 مثالیں اور ہیلپرز تعلیمی مواد اور API مظاہرے ہیں، پروڈکشن ٹریڈنگ سسٹم نہیں۔</p>
+<p><strong>مضمرات:</strong></p>
+<ul>
+<li>کوڈ اور پیٹرنز کا مطالعہ کریں ✅</li>
+<li>اپنی ضروریات کے مطابق ترمیم کریں ✅</li>
+<li>ڈیمو اکاؤنٹس پر آزمائیں ✅</li>
+<li>اپنی حکمتِ عملیوں کے سانچوں کے طور پر استعمال کریں ✅</li>
+<li>حقیقی رقم کے ساتھ جوں کا توں استعمال نہ کریں ❌</li>
+<li>پروڈکشن درجے کے رسک مینجمنٹ کی توقع نہ کریں ❌</li>
+</ul>
+<p><strong>یاد رکھیں:</strong> یہ تعلیمی مثالیں ہیں، میدان میں آزمائے گئے پروڈکشن سسٹم نہیں۔</p>
+<hr />
+<h2 id="python_1">Python سے مخصوص پیٹرنز<a class="headerlink" href="#python_1" title="Permanent link">¶</a></h2>
+<h3 id="_24">استثنا ہینڈلنگ<a class="headerlink" href="#_24" title="Permanent link">¶</a></h3>
+<p>API خرابیوں کے لیے Python کا ایرر ہینڈلنگ طریقہ کار۔</p>
+<p><strong>کنکشن / API استثناات:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4.mt4_account</span><span class="w"> </span><span class="kn">import</span> <span class="n">ConnectExceptionMT4</span><span class="p">,</span> <span class="n">ApiExceptionMT4</span>
+<a id="__codelineno-35-2" name="__codelineno-35-2" href="#__codelineno-35-2"></a>
+<a id="__codelineno-35-3" name="__codelineno-35-3" href="#__codelineno-35-3"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-35-4" name="__codelineno-35-4" href="#__codelineno-35-4"></a>    <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">connect_by_server_name</span><span class="p">(</span>
+<a id="__codelineno-35-5" name="__codelineno-35-5" href="#__codelineno-35-5"></a>        <span class="n">server_name</span><span class="o">=</span><span class="s2">"EGlobal-Demo"</span><span class="p">,</span>
+<a id="__codelineno-35-6" name="__codelineno-35-6" href="#__codelineno-35-6"></a>        <span class="n">base_chart_symbol</span><span class="o">=</span><span class="s2">"EURUSD"</span><span class="p">,</span>
+<a id="__codelineno-35-7" name="__codelineno-35-7" href="#__codelineno-35-7"></a>    <span class="p">)</span>
+<a id="__codelineno-35-8" name="__codelineno-35-8" href="#__codelineno-35-8"></a><span class="k">except</span> <span class="n">ConnectExceptionMT4</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-35-9" name="__codelineno-35-9" href="#__codelineno-35-9"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"کنکشن ناکام: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-35-10" name="__codelineno-35-10" href="#__codelineno-35-10"></a><span class="k">except</span> <span class="n">ApiExceptionMT4</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-35-11" name="__codelineno-35-11" href="#__codelineno-35-11"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"API خرابی: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div></p>
+<p><strong>ٹریڈنگ آپریشن خرابیاں (Sugar تہہ):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">app.Helper.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">MT4Error</span><span class="p">,</span> <span class="n">OrderRejected</span>
+<a id="__codelineno-36-2" name="__codelineno-36-2" href="#__codelineno-36-2"></a>
+<a id="__codelineno-36-3" name="__codelineno-36-3" href="#__codelineno-36-3"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-36-4" name="__codelineno-36-4" href="#__codelineno-36-4"></a>    <span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-36-5" name="__codelineno-36-5" href="#__codelineno-36-5"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"آرڈر کھل گیا: ticket </span><span class="si">{</span><span class="n">ticket</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-36-6" name="__codelineno-36-6" href="#__codelineno-36-6"></a><span class="k">except</span> <span class="n">OrderRejected</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-36-7" name="__codelineno-36-7" href="#__codelineno-36-7"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"آرڈر مسترد: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-36-8" name="__codelineno-36-8" href="#__codelineno-36-8"></a><span class="k">except</span> <span class="n">MT4Error</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-36-9" name="__codelineno-36-9" href="#__codelineno-36-9"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"SDK خرابی: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div></p>
+<hr />
+<h3 id="_25">ٹائپ ہنٹس<a class="headerlink" href="#_25" title="Permanent link">¶</a></h3>
+<p>بہتر IDE سپورٹ کے لیے Python کی اختیاری جامد ٹائپنگ۔</p>
+<p><strong>تمام PyMT4 کوڈ ٹائپ ہنٹس استعمال کرتا ہے:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Optional</span>
+<a id="__codelineno-37-2" name="__codelineno-37-2" href="#__codelineno-37-2"></a>
+<a id="__codelineno-37-3" name="__codelineno-37-3" href="#__codelineno-37-3"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">buy_market</span><span class="p">(</span>
+<a id="__codelineno-37-4" name="__codelineno-37-4" href="#__codelineno-37-4"></a>    <span class="bp">self</span><span class="p">,</span>
+<a id="__codelineno-37-5" name="__codelineno-37-5" href="#__codelineno-37-5"></a>    <span class="n">symbol</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-37-6" name="__codelineno-37-6" href="#__codelineno-37-6"></a>    <span class="o">*</span><span class="p">,</span>
+<a id="__codelineno-37-7" name="__codelineno-37-7" href="#__codelineno-37-7"></a>    <span class="n">lots</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-37-8" name="__codelineno-37-8" href="#__codelineno-37-8"></a>    <span class="n">sl_pips</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-37-9" name="__codelineno-37-9" href="#__codelineno-37-9"></a>    <span class="n">tp_pips</span><span class="p">:</span> <span class="nb">float</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-37-10" name="__codelineno-37-10" href="#__codelineno-37-10"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+<a id="__codelineno-37-11" name="__codelineno-37-11" href="#__codelineno-37-11"></a><span class="w">    </span><span class="sd">"""BUY مارکیٹ آرڈر کھولیں۔ ticket نمبر واپس کرتا ہے۔"""</span>
+<a id="__codelineno-37-12" name="__codelineno-37-12" href="#__codelineno-37-12"></a>    <span class="o">...</span>
+</code></pre></div></p>
+<p><strong>فوائد:</strong></p>
+<ul>
+<li>IDE آٹو کمپلیٹ</li>
+<li>جامد ٹائپ چیکنگ (mypy)</li>
+<li>رن ٹائم سے پہلے خرابیاں پکڑنا</li>
+</ul>
+<hr />
+<h3 id="enums">🧱 Enums<a class="headerlink" href="#enums" title="Permanent link">¶</a></h3>
+<p>protobuf اقدار کے لیے نامزد مستقلات۔</p>
+<p><strong>PyMT4 enums تیار شدہ <code>mt4_term_api_*_pb2</code> ماڈیولز پر رہتے ہیں:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4</span><span class="w"> </span><span class="kn">import</span> <span class="n">mt4_term_api_trading_helper_pb2</span> <span class="k">as</span> <span class="n">trading_helper_pb2</span>
+<a id="__codelineno-38-2" name="__codelineno-38-2" href="#__codelineno-38-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4</span><span class="w"> </span><span class="kn">import</span> <span class="n">mt4_term_api_account_helper_pb2</span> <span class="k">as</span> <span class="n">account_helper_pb2</span>
+<a id="__codelineno-38-3" name="__codelineno-38-3" href="#__codelineno-38-3"></a>
+<a id="__codelineno-38-4" name="__codelineno-38-4" href="#__codelineno-38-4"></a><span class="c1"># آرڈر آپریشن (order_send استعمال کرتا ہے)</span>
+<a id="__codelineno-38-5" name="__codelineno-38-5" href="#__codelineno-38-5"></a><span class="n">op</span> <span class="o">=</span> <span class="n">trading_helper_pb2</span><span class="o">.</span><span class="n">OrderSendOperationType</span><span class="o">.</span><span class="n">OC_OP_BUY</span>
+<a id="__codelineno-38-6" name="__codelineno-38-6" href="#__codelineno-38-6"></a>
+<a id="__codelineno-38-7" name="__codelineno-38-7" href="#__codelineno-38-7"></a><span class="c1"># ہسٹری ترتیب موڈ</span>
+<a id="__codelineno-38-8" name="__codelineno-38-8" href="#__codelineno-38-8"></a><span class="n">sort</span> <span class="o">=</span> <span class="n">account_helper_pb2</span><span class="o">.</span><span class="n">EnumOrderHistorySortType</span><span class="o">.</span><span class="n">HISTORY_SORT_BY_CLOSE_TIME_DESC</span>
+</code></pre></div></p>
+<blockquote>
+<p>Sugar سطح پر آپ شاذ و نادر ہی enums کو براہِ راست چھوتے ہیں — آپ <code>"buy"</code> / <code>"sell"</code>،
+pip فاصلے اور قیمتیں دیتے ہیں، اور SDK انہیں درست enum اقدار پر میپ کرتا ہے۔</p>
+</blockquote>
+<p><strong>دستاویزات:</strong> <a href="../ENUMS_USAGE_REFERENCE/">Enums استعمال کا حوالہ</a></p>
+<hr />
+<h2 id="_26">یہ بھی دیکھیں<a class="headerlink" href="#_26" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong><a href="../../MT4Account/MT4Account.Master.Overview/">MT4Account API حوالہ</a></strong> - لو لیول API حوالہ</li>
+<li><strong><a href="../../MT4Service/MT4Service.Overview/">MT4Service جائزہ</a></strong> - ٹائپ شدہ facade API</li>
+<li><strong><a href="../../MT4Sugar/MT4Sugar.Master.Overview/">MT4Sugar حوالہ</a></strong> - ہائی لیول Sugar API</li>
+<li><strong><a href="../GRPC_STREAM_MANAGEMENT/">gRPC اسٹریم مینجمنٹ</a></strong> - اسٹریمنگ سبسکرپشنز کی رہنمائی</li>
+<li><strong><a href="../RETURN_CODES_REFERENCE/">واپسی کے کوڈز کا حوالہ</a></strong> - واپسی کے کوڈز کا حوالہ</li>
+<li><strong><a href="../USERCODE_SANDBOX_GUIDE/">یوزر کوڈ سینڈ باکس گائیڈ</a></strong> - حسبِ ضرورت کوڈ کیسے لکھیں</li>
+<li><strong><a href="../Your_First_Project/">آپ کا پہلا پروجیکٹ</a></strong> - سیٹ اپ اور فوری آغاز گائیڈ</li>
+<li><strong><a href="../ENUMS_USAGE_REFERENCE/">Enums استعمال کا حوالہ</a></strong> - تمام دستیاب enums</li>
+<li><strong><a href="../PROTOBUF_INSPECTOR_GUIDE/">Protobuf Inspector گائیڈ</a></strong> - protobuf اقسام دریافت کریں</li>
+</ul>
+<hr />
+<p>"محفوظ ٹریڈ کریں، صاف کوڈ لکھیں، اور آپ کے async فنکشنز ہمیشہ شائستگی سے await کریں۔"</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  واپس اوپر جائیں
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="ذیلی تحریر" >
+        
+          
+          <a href="../PROJECT_MAP/" class="md-footer__link md-footer__link--prev" aria-label="پچھلا: پروجیکٹ کا نقشہ">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                پچھلا
+              </span>
+              <div class="md-ellipsis">
+                پروجیکٹ کا نقشہ
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../MT4_For_Beginners/" class="md-footer__link md-footer__link--next" aria-label="اگلا: ابتدائیوں کے لیے MT4">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                اگلا
+              </span>
+              <div class="md-ellipsis">
+                ابتدائیوں کے لیے MT4
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2024–2025 MetaRPC. MT4 is a trademark of MetaQuotes Software Corp. This documentation is community-maintained and not affiliated with MetaQuotes.
+
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://github.com/MetaRPC/PyMT4" target="_blank" rel="noopener" title="PyMT4 on GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tracking", "navigation.expand", "navigation.top", "navigation.footer", "content.code.copy", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u06a9\u0644\u0650\u067e \u0628\u0648\u0631\u0688 \u0645\u06cc\u06ba \u0646\u0642\u0644 \u06a9\u0631 \u062f\u06cc\u0627 \u06af\u06cc\u0627", "clipboard.copy": "\u06a9\u0644\u0650\u067e \u0628\u0648\u0631\u0688 \u0645\u06cc\u06ba \u0646\u0642\u0644 \u06a9\u0631\u06cc\u06ba", "search.result.more.one": "\u0627\u0650\u0633 \u0635\u0641\u062d\u06d2 \u067e\u0631 \u0645\u0632\u06cc\u062f \u06f1", "search.result.more.other": "\u0627\u0650\u0633 \u0635\u0641\u062d\u06d2 \u067e\u0631 \u0645\u0632\u06cc\u062f #", "search.result.none": "\u06a9\u0648\u0626\u06cc \u0645\u0644\u062a\u06cc \u062c\u0644\u062a\u06cc \u062f\u0633\u062a\u0627\u0648\u06cc\u0632\u0627\u062a \u0646\u06c1\u06cc\u06ba", "search.result.one": "\u06f1 \u0645\u0644\u062a\u06cc \u062c\u0644\u062a\u06cc \u062f\u0633\u062a\u0627\u0648\u06cc\u0632", "search.result.other": "# \u0645\u0644\u062a\u06cc \u062c\u0644\u062a\u06cc \u062f\u0633\u062a\u0627\u0648\u06cc\u0632\u0627\u062a", "search.result.placeholder": "\u062a\u0644\u0627\u0634 \u0634\u0631\u0648\u0639 \u06a9\u0631\u0646\u06d2 \u06a9\u06d2 \u0644\u0626\u06d2 \u0679\u0627\u0626\u067e \u06a9\u0631\u06cc\u06ba", "search.result.term.missing": "\u06af\u0645\u0634\u062f\u06c1", "select.version": "\u0648\u0631\u0698\u0646 \u06a9\u0627 \u0627\u0646\u062a\u062e\u0627\u0628 \u06a9\u0631\u06cc\u06ba"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../javascripts/ux.js"></script>
+      
+    
+  </body>
+</html>

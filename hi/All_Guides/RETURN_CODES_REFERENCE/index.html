@@ -1,0 +1,2389 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Complete Python SDK for MetaTrader 4 trading automation via gRPC">
+      
+      
+      
+        <link rel="canonical" href="https://metarpc.github.io/PyMT4/hi/All_Guides/RETURN_CODES_REFERENCE/">
+      
+      
+        <link rel="prev" href="../GRPC_STREAM_MANAGEMENT/">
+      
+      
+        <link rel="next" href="../ENUMS_USAGE_REFERENCE/">
+      
+      
+        
+          <link rel="alternate" href="../../../All_Guides/RETURN_CODES_REFERENCE/" hreflang="en">
+        
+          <link rel="alternate" href="../../../zh-Hans/All_Guides/RETURN_CODES_REFERENCE/" hreflang="zh-Hans">
+        
+          <link rel="alternate" href="../../../zh-Hant/All_Guides/RETURN_CODES_REFERENCE/" hreflang="zh-Hant">
+        
+          <link rel="alternate" href="../../../ja/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ja">
+        
+          <link rel="alternate" href="../../../ko/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ko">
+        
+          <link rel="alternate" href="../../../vi/All_Guides/RETURN_CODES_REFERENCE/" hreflang="vi">
+        
+          <link rel="alternate" href="../../../th/All_Guides/RETURN_CODES_REFERENCE/" hreflang="th">
+        
+          <link rel="alternate" href="../../../id/All_Guides/RETURN_CODES_REFERENCE/" hreflang="id">
+        
+          <link rel="alternate" href="./" hreflang="hi">
+        
+          <link rel="alternate" href="../../../ar/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ar">
+        
+          <link rel="alternate" href="../../../ms/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ms">
+        
+          <link rel="alternate" href="../../../tl/All_Guides/RETURN_CODES_REFERENCE/" hreflang="tl">
+        
+          <link rel="alternate" href="../../../tr/All_Guides/RETURN_CODES_REFERENCE/" hreflang="tr">
+        
+          <link rel="alternate" href="../../../fa/All_Guides/RETURN_CODES_REFERENCE/" hreflang="fa">
+        
+          <link rel="alternate" href="../../../ur/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ur">
+        
+          <link rel="alternate" href="../../../bn/All_Guides/RETURN_CODES_REFERENCE/" hreflang="bn">
+        
+          <link rel="alternate" href="../../../ta/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ta">
+        
+          <link rel="alternate" href="../../../my/All_Guides/RETURN_CODES_REFERENCE/" hreflang="my">
+        
+          <link rel="alternate" href="../../../km/All_Guides/RETURN_CODES_REFERENCE/" hreflang="km">
+        
+          <link rel="alternate" href="../../../lo/All_Guides/RETURN_CODES_REFERENCE/" hreflang="lo">
+        
+          <link rel="alternate" href="../../../he/All_Guides/RETURN_CODES_REFERENCE/" hreflang="he">
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>रिटर्न कोड - PyMT4 SDK Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../styles/custom.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#mt4-python" class="md-skip">
+          विषय पर बढ़ें
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="शीर्षक">
+    <a href="../../" title="PyMT4 SDK Documentation" class="md-header__button md-logo" aria-label="PyMT4 SDK Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.14 7.5A2.86 2.86 0 0 1 22 10.36v3.78A2.86 2.86 0 0 1 19.14 17H12c0 .39.32.96.71.96H17v1.68a2.86 2.86 0 0 1-2.86 2.86H9.86A2.86 2.86 0 0 1 7 19.64v-3.75a2.85 2.85 0 0 1 2.86-2.85h5.25a2.85 2.85 0 0 0 2.85-2.86V7.5zm-4.28 11.79c-.4 0-.72.3-.72.89s.32.71.72.71a.71.71 0 0 0 .71-.71c0-.59-.32-.89-.71-.89m-10-1.79A2.86 2.86 0 0 1 2 14.64v-3.78A2.86 2.86 0 0 1 4.86 8H12c0-.39-.32-.96-.71-.96H7V5.36A2.86 2.86 0 0 1 9.86 2.5h4.28A2.86 2.86 0 0 1 17 5.36v3.75a2.85 2.85 0 0 1-2.86 2.85H8.89a2.85 2.85 0 0 0-2.85 2.86v2.68zM9.14 5.71c.4 0 .72-.3.72-.89s-.32-.71-.72-.71c-.39 0-.71.12-.71.71s.32.89.71.89"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PyMT4 SDK Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              रिटर्न कोड
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      
+
+<div class="md-header__option">
+  <div class="md-select md-select--lang">
+    <button class="md-header__button md-lang-button" aria-label="भाषा चुनें">
+      
+      <span class="md-lang-globe md-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg></span>
+      <span class="md-lang-current">IN</span>
+      <span class="md-lang-caret">▾</span>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          
+          <li class="md-select__item">
+            <a href="../../../All_Guides/RETURN_CODES_REFERENCE/" hreflang="en"
+               class="md-select__link lang-link">
+              <span class="lang-badge">EN</span>
+              <span class="lang-name">English</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../zh-Hans/All_Guides/RETURN_CODES_REFERENCE/" hreflang="zh-Hans"
+               class="md-select__link lang-link">
+              <span class="lang-badge">CN</span>
+              <span class="lang-name">简体中文</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../zh-Hant/All_Guides/RETURN_CODES_REFERENCE/" hreflang="zh-Hant"
+               class="md-select__link lang-link">
+              <span class="lang-badge">TW</span>
+              <span class="lang-name">繁體中文</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ja/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ja"
+               class="md-select__link lang-link">
+              <span class="lang-badge">JP</span>
+              <span class="lang-name">日本語</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ko/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ko"
+               class="md-select__link lang-link">
+              <span class="lang-badge">KR</span>
+              <span class="lang-name">한국어</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../vi/All_Guides/RETURN_CODES_REFERENCE/" hreflang="vi"
+               class="md-select__link lang-link">
+              <span class="lang-badge">VN</span>
+              <span class="lang-name">Tiếng Việt</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../th/All_Guides/RETURN_CODES_REFERENCE/" hreflang="th"
+               class="md-select__link lang-link">
+              <span class="lang-badge">TH</span>
+              <span class="lang-name">ไทย</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../id/All_Guides/RETURN_CODES_REFERENCE/" hreflang="id"
+               class="md-select__link lang-link">
+              <span class="lang-badge">ID</span>
+              <span class="lang-name">Bahasa Indonesia</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="./" hreflang="hi"
+               class="md-select__link lang-link lang-link--active">
+              <span class="lang-badge">IN</span>
+              <span class="lang-name">हिन्दी</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ar/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ar"
+               class="md-select__link lang-link">
+              <span class="lang-badge">AR</span>
+              <span class="lang-name">العربية</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ms/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ms"
+               class="md-select__link lang-link">
+              <span class="lang-badge">MY</span>
+              <span class="lang-name">Bahasa Melayu</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../tl/All_Guides/RETURN_CODES_REFERENCE/" hreflang="tl"
+               class="md-select__link lang-link">
+              <span class="lang-badge">PH</span>
+              <span class="lang-name">Filipino</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../tr/All_Guides/RETURN_CODES_REFERENCE/" hreflang="tr"
+               class="md-select__link lang-link">
+              <span class="lang-badge">TR</span>
+              <span class="lang-name">Türkçe</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../fa/All_Guides/RETURN_CODES_REFERENCE/" hreflang="fa"
+               class="md-select__link lang-link">
+              <span class="lang-badge">IR</span>
+              <span class="lang-name">فارسی</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ur/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ur"
+               class="md-select__link lang-link">
+              <span class="lang-badge">PK</span>
+              <span class="lang-name">اردو</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../bn/All_Guides/RETURN_CODES_REFERENCE/" hreflang="bn"
+               class="md-select__link lang-link">
+              <span class="lang-badge">BD</span>
+              <span class="lang-name">বাংলা</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../ta/All_Guides/RETURN_CODES_REFERENCE/" hreflang="ta"
+               class="md-select__link lang-link">
+              <span class="lang-badge">TA</span>
+              <span class="lang-name">தமிழ்</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../my/All_Guides/RETURN_CODES_REFERENCE/" hreflang="my"
+               class="md-select__link lang-link">
+              <span class="lang-badge">MM</span>
+              <span class="lang-name">မြန်မာ</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../km/All_Guides/RETURN_CODES_REFERENCE/" hreflang="km"
+               class="md-select__link lang-link">
+              <span class="lang-badge">KH</span>
+              <span class="lang-name">ខ្មែរ</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../lo/All_Guides/RETURN_CODES_REFERENCE/" hreflang="lo"
+               class="md-select__link lang-link">
+              <span class="lang-badge">LA</span>
+              <span class="lang-name">ລາວ</span>
+            </a>
+          </li>
+        
+          
+          <li class="md-select__item">
+            <a href="../../../he/All_Guides/RETURN_CODES_REFERENCE/" hreflang="he"
+               class="md-select__link lang-link">
+              <span class="lang-badge">IL</span>
+              <span class="lang-name">עברית</span>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="खोज" placeholder="खोज" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="खोजें">
+        
+        <button type="reset" class="md-search__icon md-icon" title="हटा दें" aria-label="हटा दें" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            खोज शुरू करें
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/MetaRPC/PyMT4" title="रिपॉजिटरी पर जाएं" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    MetaRPC/PyMT4
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="नैविगेशन" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../" title="PyMT4 SDK Documentation" class="md-nav__button md-logo" aria-label="PyMT4 SDK Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.14 7.5A2.86 2.86 0 0 1 22 10.36v3.78A2.86 2.86 0 0 1 19.14 17H12c0 .39.32.96.71.96H17v1.68a2.86 2.86 0 0 1-2.86 2.86H9.86A2.86 2.86 0 0 1 7 19.64v-3.75a2.85 2.85 0 0 1 2.86-2.85h5.25a2.85 2.85 0 0 0 2.85-2.86V7.5zm-4.28 11.79c-.4 0-.72.3-.72.89s.32.71.72.71a.71.71 0 0 0 .71-.71c0-.59-.32-.89-.71-.89m-10-1.79A2.86 2.86 0 0 1 2 14.64v-3.78A2.86 2.86 0 0 1 4.86 8H12c0-.39-.32-.96-.71-.96H7V5.36A2.86 2.86 0 0 1 9.86 2.5h4.28A2.86 2.86 0 0 1 17 5.36v3.75a2.85 2.85 0 0 1-2.86 2.85H8.89a2.85 2.85 0 0 0-2.85 2.86v2.68zM9.14 5.71c.4 0 .72-.3.72-.89s-.32-.71-.72-.71c-.39 0-.71.12-.71.71s.32.89.71.89"/></svg>
+
+    </a>
+    PyMT4 SDK Documentation
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/MetaRPC/PyMT4" title="रिपॉजिटरी पर जाएं" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    MetaRPC/PyMT4
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    होम
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    गाइड
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    गाइड
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GETTING_STARTED/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    शुरुआत करें
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Your_First_Project/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    आपका पहला प्रोजेक्ट
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PROJECT_MAP/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    प्रोजेक्ट मैप
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GLOSSARY/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    शब्दावली
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MT4_For_Beginners/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    शुरुआती लोगों के लिए MT4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../GRPC_STREAM_MANAGEMENT/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    gRPC स्ट्रीमिंग
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    रिटर्न कोड
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    रिटर्न कोड
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="विषय - सूची">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      विषय - सूची
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#mt4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🛡️ MT4 त्रुटियाँ कैसे रिपोर्ट करता है
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🛡️ MT4 त्रुटियाँ कैसे रिपोर्ट करता है">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        त्वरित उदाहरण
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        कोड कहाँ से आते हैं?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        त्रुटियाँ API में कैसे दिखती हैं
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="त्रुटियाँ API में कैसे दिखती हैं">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#-mt4account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        लो-लेवल — MT4Account
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#-mt4service-mt4sugar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        हाई-लेवल — MT4Service / MT4Sugar
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mql4-mqlerrorcode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MQL4 त्रुटि कोड (MqlErrorCode)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MQL4 त्रुटि कोड (MqlErrorCode)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ट्रेड सर्वर और सामान्य कोड
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        त्रुटियों की जाँच
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="त्रुटियों की जाँच">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#-mt4account_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        लो-लेवल (MT4Account)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#-mt4sugar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        हाई-लेवल (MT4Sugar)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        अस्थायी त्रुटियों का पुनः प्रयास
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        सर्वोत्तम अभ्यास
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="सर्वोत्तम अभ्यास">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ करें
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ❌ न करें
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        त्वरित संदर्भ तालिका
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        यह भी देखें
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ENUMS_USAGE_REFERENCE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ENUM संदर्भ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PROTOBUF_INSPECTOR_GUIDE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protobuf इंस्पेक्टर
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../USERCODE_SANDBOX_GUIDE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UserCode सैंडबॉक्स
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../SYNC_VS_ASYNC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    सिंक बनाम एसिंक
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API संदर्भ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    API संदर्भ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MT4Account/MT4Account.Master.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MT4Account API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MT4Service/MT4Service.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MT4Service API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MT4Sugar/MT4Sugar.Master.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MT4Sugar API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    रणनीतियाँ
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    रणनीतियाँ
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Strategies.Master.Overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    मुख्य अवलोकन
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/MarketOneShot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Market One-Shot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/BracketTrailing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bracket + Trailing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/GridDCA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grid DCA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/OcoStraddle/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OCO Straddle
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Orchestrators_EN/PendingBracket/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pending Bracket
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Strategies/Presets/Presets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="विषय - सूची">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      विषय - सूची
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#mt4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🛡️ MT4 त्रुटियाँ कैसे रिपोर्ट करता है
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🛡️ MT4 त्रुटियाँ कैसे रिपोर्ट करता है">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        त्वरित उदाहरण
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        कोड कहाँ से आते हैं?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#api" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        त्रुटियाँ API में कैसे दिखती हैं
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="त्रुटियाँ API में कैसे दिखती हैं">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#-mt4account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        लो-लेवल — MT4Account
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#-mt4service-mt4sugar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        हाई-लेवल — MT4Service / MT4Sugar
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mql4-mqlerrorcode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MQL4 त्रुटि कोड (MqlErrorCode)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MQL4 त्रुटि कोड (MqlErrorCode)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ट्रेड सर्वर और सामान्य कोड
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        त्रुटियों की जाँच
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="त्रुटियों की जाँच">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#-mt4account_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        लो-लेवल (MT4Account)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#-mt4sugar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        हाई-लेवल (MT4Sugar)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        अस्थायी त्रुटियों का पुनः प्रयास
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        सर्वोत्तम अभ्यास
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="सर्वोत्तम अभ्यास">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ करें
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ❌ न करें
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        त्वरित संदर्भ तालिका
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        यह भी देखें
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="mt4-python">MT4 त्रुटि / रिटर्न कोड संदर्भ - Python<a class="headerlink" href="#mt4-python" title="Permanent link">¶</a></h1>
+<h2 id="mt4">🛡️ MT4 त्रुटियाँ कैसे रिपोर्ट करता है<a class="headerlink" href="#mt4" title="Permanent link">¶</a></h2>
+<p>MT5 के विपरीत (जो हर ट्रेड परिणाम पर संख्यात्मक <code>returned_code</code> / <code>TRADE_RETCODE_*</code> लौटाता है),
+<strong>MT4 विफलताओं को Python अपवाद के रूप में रिपोर्ट करता है</strong>। ट्रेडिंग कॉल या तो:</p>
+<ul>
+<li><strong>सफल होती है</strong> — और अपना डेटा लौटाती है (जैसे <code>order_send</code> एक टिकट लौटाता है), या</li>
+<li><strong>विफल होती है</strong> — और संरचित त्रुटि वाला अपवाद उठाती है।</li>
+</ul>
+<blockquote>
+<p>PyMT4 में <strong>कोई</strong> <code>returned_code</code> फ़ील्ड <strong>नहीं</strong> है और <strong>कोई</strong> <code>TRADE_RETCODE_*</code> स्थिरांक <strong>नहीं</strong> हैं।
+क्लासिक MQL4 त्रुटि कोड <code>MqlErrorCode</code> enum में रहते हैं (नीचे देखें)।</p>
+</blockquote>
+<h3 id="_1">त्वरित उदाहरण<a class="headerlink" href="#_1" title="Permanent link">¶</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4.mt4_account</span><span class="w"> </span><span class="kn">import</span> <span class="n">ApiExceptionMT4</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"EURUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"✓ ऑर्डर खुला: #</span><span class="si">{</span><span class="n">ticket</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="k">except</span> <span class="n">ApiExceptionMT4</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="c1"># e.error संरचित protobuf Error है</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"✗ ट्रेड विफल: </span><span class="si">{</span><span class="n">e</span><span class="o">.</span><span class="n">error</span><span class="o">.</span><span class="n">mql_error_description</span><span class="si">}</span><span class="s2"> "</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>          <span class="sa">f</span><span class="s2">"(कोड </span><span class="si">{</span><span class="n">e</span><span class="o">.</span><span class="n">error</span><span class="o">.</span><span class="n">mql_error_int_code</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+</code></pre></div>
+<p><strong>मुख्य बिंदु:</strong> कोई अपवाद नहीं = ट्रेड पूरा हो गया; अपवाद बताता है कि वह <em>क्यों</em>
+नहीं हुआ।</p>
+<hr />
+<h2 id="_2">कोड कहाँ से आते हैं?<a class="headerlink" href="#_2" title="Permanent link">¶</a></h2>
+<p>त्रुटि कोड मानक <strong>MQL4 त्रुटि कोड</strong> हैं, जो protobuf enum
+<code>MqlErrorCode</code> में <code>package/MetaRpcMT4/mrpc_mt4_error_pb2.py</code> के अंदर परिभाषित हैं। इन्हें
+ट्रेडिंग सर्वर लौटाता है और ये उन कोड से मेल खाते हैं जो MQL4 EA के अंदर <code>GetLastError()</code> लौटाता है।</p>
+<hr />
+<h2 id="api">त्रुटियाँ API में कैसे दिखती हैं<a class="headerlink" href="#api" title="Permanent link">¶</a></h2>
+<h3 id="-mt4account">लो-लेवल — <code>MT4Account</code><a class="headerlink" href="#-mt4account" title="Permanent link">¶</a></h3>
+<p><code>MT4Account</code> दो अपवाद प्रकार उठाता है (<code>MetaRpcMT4.mt4_account</code> में परिभाषित):</p>
+<table>
+<thead>
+<tr>
+<th>अपवाद</th>
+<th>कब</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ConnectExceptionMT4</code></td>
+<td><code>connect_by_server_name</code> / <code>connect_by_host_port</code> से पहले कोई मेथड कॉल किया गया</td>
+</tr>
+<tr>
+<td><code>ApiExceptionMT4</code></td>
+<td>सर्वर ने अनुरोध के लिए त्रुटि लौटाई</td>
+</tr>
+</tbody>
+</table>
+<p><code>ApiExceptionMT4.error</code> एक protobuf <code>Error</code> संदेश है, जिसमें ये फ़ील्ड हैं:</p>
+<table>
+<thead>
+<tr>
+<th>फ़ील्ड</th>
+<th>प्रकार</th>
+<th>अर्थ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>type</code></td>
+<td><code>ErrorType</code></td>
+<td>उच्च-स्तरीय श्रेणी: <code>MRPC</code>, <code>MRPC_VALIDATION</code>, <code>MRPC_TIMEOUT</code>, <code>TERMINAL_API_TIMEOUT</code>, …</td>
+</tr>
+<tr>
+<td><code>error_code</code></td>
+<td><code>string</code></td>
+<td>गेटवे त्रुटि कोड (जैसे <code>GETTING_CONNECTION_EX_DATA_FROM_INCOMING_REQUEST_ERROR</code>)</td>
+</tr>
+<tr>
+<td><code>error_message</code></td>
+<td><code>string</code></td>
+<td>पढ़ने योग्य गेटवे संदेश</td>
+</tr>
+<tr>
+<td><code>mql_error_code</code></td>
+<td><code>MqlErrorCode</code></td>
+<td>प्रतीकात्मक MQL4 त्रुटि (जैसे <code>ERR_NOT_ENOUGH_MONEY</code>)</td>
+</tr>
+<tr>
+<td><code>mql_error_int_code</code></td>
+<td><code>int</code></td>
+<td>संख्यात्मक MQL4 त्रुटि (जैसे <code>134</code>)</td>
+</tr>
+<tr>
+<td><code>mql_error_description</code></td>
+<td><code>string</code></td>
+<td>MQL4 त्रुटि का विवरण</td>
+</tr>
+<tr>
+<td><code>stack_trace</code></td>
+<td><code>string</code></td>
+<td>सर्वर-साइड स्टैक ट्रेस (निदान)</td>
+</tr>
+<tr>
+<td><code>command_type_name</code></td>
+<td><code>string</code></td>
+<td>किस RPC ने त्रुटि उत्पन्न की</td>
+</tr>
+</tbody>
+</table>
+<h3 id="-mt4service-mt4sugar">हाई-लेवल — <code>MT4Service</code> / <code>MT4Sugar</code><a class="headerlink" href="#-mt4service-mt4sugar" title="Permanent link">¶</a></h3>
+<p>Sugar लेयर बैकएंड त्रुटियों को
+<code>app/Helper/errors.py</code> के डोमेन अपवादों में बदलती है:</p>
+<table>
+<thead>
+<tr>
+<th>अपवाद</th>
+<th>किसके लिए उठाया जाता है (संदर्भ के अनुसार)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>OrderRejected</code></td>
+<td><code>order_send</code> / <code>place_order</code> विफलताएँ</td>
+</tr>
+<tr>
+<td><code>ModifyRejected</code></td>
+<td><code>order_modify</code> / <code>order_close_delete</code> / <code>order_close_by</code> विफलताएँ</td>
+</tr>
+<tr>
+<td><code>ConnectivityError</code></td>
+<td>पुनः कनेक्ट / सेशन / हैंडशेक समस्याएँ</td>
+</tr>
+<tr>
+<td><code>RateLimitExceeded</code></td>
+<td>क्लाइंट-साइड रेट-लिमिट सुरक्षा ट्रिगर हुई</td>
+</tr>
+<tr>
+<td><code>MT4Error</code></td>
+<td>आधार वर्ग / अन्य कुछ भी</td>
+</tr>
+</tbody>
+</table>
+<p>हर <code>MT4Error</code> में वैकल्पिक <code>.code</code> और <code>.details</code> विशेषताएँ होती हैं, और उसका संदेश
+मूल लो-लेवल त्रुटि को लपेटता है।</p>
+<hr />
+<h2 id="mql4-mqlerrorcode">MQL4 त्रुटि कोड (<code>MqlErrorCode</code>)<a class="headerlink" href="#mql4-mqlerrorcode" title="Permanent link">¶</a></h2>
+<h3 id="_3">ट्रेड सर्वर और सामान्य कोड<a class="headerlink" href="#_3" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>कोड</th>
+<th>स्थिरांक</th>
+<th>अर्थ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>0</strong></td>
+<td><code>ERR_NO_ERROR</code></td>
+<td>कोई त्रुटि नहीं (सफलता)</td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td><code>ERR_NO_RESULT</code></td>
+<td>कोई त्रुटि नहीं, लेकिन परिणाम अज्ञात</td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td><code>ERR_COMMON_ERROR</code></td>
+<td>सामान्य त्रुटि</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td><code>ERR_INVALID_TRADE_PARAMETERS</code></td>
+<td>अमान्य ट्रेड पैरामीटर</td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td><code>ERR_SERVER_BUSY</code></td>
+<td>ट्रेड सर्वर व्यस्त है</td>
+</tr>
+<tr>
+<td><strong>5</strong></td>
+<td><code>ERR_OLD_VERSION</code></td>
+<td>पुराना टर्मिनल संस्करण</td>
+</tr>
+<tr>
+<td><strong>6</strong></td>
+<td><code>ERR_NO_CONNECTION</code></td>
+<td>ट्रेड सर्वर से कनेक्शन नहीं</td>
+</tr>
+<tr>
+<td><strong>7</strong></td>
+<td><code>ERR_NOT_ENOUGH_RIGHTS</code></td>
+<td>पर्याप्त अधिकार नहीं</td>
+</tr>
+<tr>
+<td><strong>8</strong></td>
+<td><code>ERR_TOO_FREQUENT_REQUESTS</code></td>
+<td>बहुत बार-बार अनुरोध</td>
+</tr>
+<tr>
+<td><strong>9</strong></td>
+<td><code>ERR_MALFUNCTIONAL_TRADE</code></td>
+<td>खराब ट्रेड ऑपरेशन</td>
+</tr>
+<tr>
+<td><strong>64</strong></td>
+<td><code>ERR_ACCOUNT_DISABLED</code></td>
+<td>खाता अक्षम</td>
+</tr>
+<tr>
+<td><strong>65</strong></td>
+<td><code>ERR_INVALID_ACCOUNT</code></td>
+<td>अमान्य खाता</td>
+</tr>
+<tr>
+<td><strong>128</strong></td>
+<td><code>ERR_TRADE_TIMEOUT</code></td>
+<td>ट्रेड टाइमआउट</td>
+</tr>
+<tr>
+<td><strong>129</strong></td>
+<td><code>ERR_INVALID_PRICE</code></td>
+<td>अमान्य भाव</td>
+</tr>
+<tr>
+<td><strong>130</strong></td>
+<td><code>ERR_INVALID_STOPS</code></td>
+<td>अमान्य स्टॉप (SL/TP भाव के बहुत पास)</td>
+</tr>
+<tr>
+<td><strong>131</strong></td>
+<td><code>ERR_INVALID_TRADE_VOLUME</code></td>
+<td>अमान्य ट्रेड वॉल्यूम</td>
+</tr>
+<tr>
+<td><strong>132</strong></td>
+<td><code>ERR_MARKET_CLOSED</code></td>
+<td>बाज़ार बंद है</td>
+</tr>
+<tr>
+<td><strong>133</strong></td>
+<td><code>ERR_TRADE_DISABLED</code></td>
+<td>ट्रेडिंग अक्षम है</td>
+</tr>
+<tr>
+<td><strong>134</strong></td>
+<td><code>ERR_NOT_ENOUGH_MONEY</code></td>
+<td>पर्याप्त धन नहीं</td>
+</tr>
+<tr>
+<td><strong>135</strong></td>
+<td><code>ERR_PRICE_CHANGED</code></td>
+<td>भाव बदल गया</td>
+</tr>
+<tr>
+<td><strong>136</strong></td>
+<td><code>ERR_OFF_QUOTES</code></td>
+<td>कोट उपलब्ध नहीं (कोई भाव नहीं)</td>
+</tr>
+<tr>
+<td><strong>137</strong></td>
+<td><code>ERR_BROKER_BUSY</code></td>
+<td>ब्रोकर व्यस्त है</td>
+</tr>
+<tr>
+<td><strong>138</strong></td>
+<td><code>ERR_REQUOTE</code></td>
+<td>रीकोट</td>
+</tr>
+<tr>
+<td><strong>139</strong></td>
+<td><code>ERR_ORDER_LOCKED</code></td>
+<td>ऑर्डर लॉक है</td>
+</tr>
+<tr>
+<td><strong>140</strong></td>
+<td><code>ERR_LONG_POSITIONS_ONLY_ALLOWED</code></td>
+<td>केवल लॉन्ग पोज़िशन की अनुमति</td>
+</tr>
+<tr>
+<td><strong>141</strong></td>
+<td><code>ERR_TOO_MANY_REQUESTS</code></td>
+<td>बहुत अधिक अनुरोध</td>
+</tr>
+<tr>
+<td><strong>145</strong></td>
+<td><code>ERR_TRADE_MODIFY_DENIED</code></td>
+<td>संशोधन अस्वीकृत (ऑर्डर बाज़ार के बहुत पास)</td>
+</tr>
+<tr>
+<td><strong>146</strong></td>
+<td><code>ERR_TRADE_CONTEXT_BUSY</code></td>
+<td>ट्रेड संदर्भ व्यस्त है</td>
+</tr>
+<tr>
+<td><strong>147</strong></td>
+<td><code>ERR_TRADE_EXPIRATION_DENIED</code></td>
+<td>ब्रोकर ने समाप्ति सेटिंग अस्वीकार की</td>
+</tr>
+<tr>
+<td><strong>148</strong></td>
+<td><code>ERR_TRADE_TOO_MANY_ORDERS</code></td>
+<td>बहुत अधिक खुले ऑर्डर / पेंडिंग ऑर्डर</td>
+</tr>
+<tr>
+<td><strong>149</strong></td>
+<td><code>ERR_TRADE_HEDGE_PROHIBITED</code></td>
+<td>हेजिंग निषिद्ध</td>
+</tr>
+<tr>
+<td><strong>150</strong></td>
+<td><code>ERR_TRADE_PROHIBITED_BY_FIFO</code></td>
+<td>FIFO नियम से निषिद्ध</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>कोड <strong>4000+</strong> (<code>ERR_NO_MQLERROR</code>, <code>ERR_ZERO_DIVIDE</code>, …) MQL4 <em>रनटाइम</em> त्रुटियाँ हैं
+और API ट्रेडिंग में कम ही दिखती हैं। पूरे enum में 112 प्रविष्टियाँ हैं — पूरी सूची के लिए
+<code>mrpc_mt4_error_pb2</code> में <code>MqlErrorCode</code> देखें।</p>
+</blockquote>
+<hr />
+<h2 id="_4">त्रुटियों की जाँच<a class="headerlink" href="#_4" title="Permanent link">¶</a></h2>
+<h3 id="-mt4account_1">लो-लेवल (<code>MT4Account</code>)<a class="headerlink" href="#-mt4account_1" title="Permanent link">¶</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4.mt4_account</span><span class="w"> </span><span class="kn">import</span> <span class="n">ApiExceptionMT4</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4</span><span class="w"> </span><span class="kn">import</span> <span class="n">mrpc_mt4_error_pb2</span> <span class="k">as</span> <span class="n">err_pb2</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="n">result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">account</span><span class="o">.</span><span class="n">order_send</span><span class="p">(</span><span class="n">request</span><span class="p">)</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"✓ ऑर्डर #</span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">ticket</span><span class="si">}</span><span class="s2"> @ </span><span class="si">{</span><span class="n">result</span><span class="o">.</span><span class="n">price</span><span class="si">:</span><span class="s2">.5f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="k">except</span> <span class="n">ApiExceptionMT4</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="n">code</span> <span class="o">=</span> <span class="n">e</span><span class="o">.</span><span class="n">error</span><span class="o">.</span><span class="n">mql_error_int_code</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>    <span class="k">if</span> <span class="n">code</span> <span class="o">==</span> <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_NOT_ENOUGH_MONEY</span><span class="p">:</span>   <span class="c1"># 134</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>        <span class="nb">print</span><span class="p">(</span><span class="s2">"पर्याप्त धन नहीं — वॉल्यूम घटाएँ या मार्जिन जोड़ें"</span><span class="p">)</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>    <span class="k">elif</span> <span class="n">code</span> <span class="o">==</span> <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_MARKET_CLOSED</span><span class="p">:</span>    <span class="c1"># 132</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>        <span class="nb">print</span><span class="p">(</span><span class="s2">"बाज़ार बंद है — ट्रेडिंग घंटों में प्रयास करें"</span><span class="p">)</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>    <span class="k">else</span><span class="p">:</span>
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"ट्रेड विफल: </span><span class="si">{</span><span class="n">e</span><span class="o">.</span><span class="n">error</span><span class="o">.</span><span class="n">mql_error_description</span><span class="si">}</span><span class="s2"> (कोड </span><span class="si">{</span><span class="n">code</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+</code></pre></div>
+<h3 id="-mt4sugar">हाई-लेवल (<code>MT4Sugar</code>)<a class="headerlink" href="#-mt4sugar" title="Permanent link">¶</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">app.Helper.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">OrderRejected</span><span class="p">,</span> <span class="n">MT4Error</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>    <span class="n">ticket</span> <span class="o">=</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="s2">"GBPUSD"</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"✓ ऑर्डर #</span><span class="si">{</span><span class="n">ticket</span><span class="si">}</span><span class="s2"> खुला"</span><span class="p">)</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="k">except</span> <span class="n">OrderRejected</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"ऑर्डर अस्वीकृत: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>      <span class="c1"># संदेश सर्वर त्रुटि को लपेटता है</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"विवरण: </span><span class="si">{</span><span class="n">e</span><span class="o">.</span><span class="n">details</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>     <span class="c1"># पेलोड (सिंबल, लॉट, …)</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="k">except</span> <span class="n">MT4Error</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"SDK त्रुटि: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<hr />
+<h2 id="_5">अस्थायी त्रुटियों का पुनः प्रयास<a class="headerlink" href="#_5" title="Permanent link">¶</a></h2>
+<p>कुछ कोड <strong>अस्थायी</strong> हैं और पुनः प्रयास के लिए सुरक्षित हैं (आदर्श रूप से छोटे बैकऑफ़ के साथ):</p>
+<p><code>ERR_SERVER_BUSY</code> (4), <code>ERR_NO_CONNECTION</code> (6), <code>ERR_TOO_FREQUENT_REQUESTS</code> (8),
+<code>ERR_TRADE_TIMEOUT</code> (128), <code>ERR_PRICE_CHANGED</code> (135), <code>ERR_OFF_QUOTES</code> (136),
+<code>ERR_BROKER_BUSY</code> (137), <code>ERR_REQUOTE</code> (138), <code>ERR_TRADE_CONTEXT_BUSY</code> (146),
+<code>ERR_TOO_MANY_REQUESTS</code> (141).</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4.mt4_account</span><span class="w"> </span><span class="kn">import</span> <span class="n">ApiExceptionMT4</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">MetaRpcMT4</span><span class="w"> </span><span class="kn">import</span> <span class="n">mrpc_mt4_error_pb2</span> <span class="k">as</span> <span class="n">err_pb2</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="n">RETRYABLE</span> <span class="o">=</span> <span class="p">{</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_SERVER_BUSY</span><span class="p">,</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_NO_CONNECTION</span><span class="p">,</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_TOO_FREQUENT_REQUESTS</span><span class="p">,</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_TRADE_TIMEOUT</span><span class="p">,</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_PRICE_CHANGED</span><span class="p">,</span>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_OFF_QUOTES</span><span class="p">,</span>
+<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_BROKER_BUSY</span><span class="p">,</span>
+<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_REQUOTE</span><span class="p">,</span>
+<a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a>    <span class="n">err_pb2</span><span class="o">.</span><span class="n">MqlErrorCode</span><span class="o">.</span><span class="n">ERR_TRADE_CONTEXT_BUSY</span><span class="p">,</span>
+<a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a><span class="p">}</span>
+<a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a>
+<a id="__codelineno-3-17" name="__codelineno-3-17" href="#__codelineno-3-17"></a><span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">buy_with_retry</span><span class="p">(</span><span class="n">sugar</span><span class="p">,</span> <span class="n">symbol</span><span class="p">,</span> <span class="n">lots</span><span class="p">,</span> <span class="n">max_retries</span><span class="o">=</span><span class="mi">3</span><span class="p">):</span>
+<a id="__codelineno-3-18" name="__codelineno-3-18" href="#__codelineno-3-18"></a>    <span class="k">for</span> <span class="n">attempt</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">max_retries</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+<a id="__codelineno-3-19" name="__codelineno-3-19" href="#__codelineno-3-19"></a>        <span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-3-20" name="__codelineno-3-20" href="#__codelineno-3-20"></a>            <span class="k">return</span> <span class="k">await</span> <span class="n">sugar</span><span class="o">.</span><span class="n">buy_market</span><span class="p">(</span><span class="n">symbol</span><span class="p">,</span> <span class="n">lots</span><span class="o">=</span><span class="n">lots</span><span class="p">)</span>
+<a id="__codelineno-3-21" name="__codelineno-3-21" href="#__codelineno-3-21"></a>        <span class="k">except</span> <span class="n">ApiExceptionMT4</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+<a id="__codelineno-3-22" name="__codelineno-3-22" href="#__codelineno-3-22"></a>            <span class="k">if</span> <span class="n">e</span><span class="o">.</span><span class="n">error</span><span class="o">.</span><span class="n">mql_error_int_code</span> <span class="ow">in</span> <span class="n">RETRYABLE</span> <span class="ow">and</span> <span class="n">attempt</span> <span class="o">&lt;</span> <span class="n">max_retries</span><span class="p">:</span>
+<a id="__codelineno-3-23" name="__codelineno-3-23" href="#__codelineno-3-23"></a>                <span class="k">await</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="n">attempt</span><span class="p">)</span>   <span class="c1"># 1s, 2s, …</span>
+<a id="__codelineno-3-24" name="__codelineno-3-24" href="#__codelineno-3-24"></a>                <span class="k">continue</span>
+<a id="__codelineno-3-25" name="__codelineno-3-25" href="#__codelineno-3-25"></a>            <span class="k">raise</span>
+<a id="__codelineno-3-26" name="__codelineno-3-26" href="#__codelineno-3-26"></a>    <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"failed after </span><span class="si">{</span><span class="n">max_retries</span><span class="si">}</span><span class="s2"> attempts"</span><span class="p">)</span>
+</code></pre></div>
+<p><strong>स्थायी</strong> त्रुटियाँ (पुनः प्रयास न करें): <code>ERR_NOT_ENOUGH_MONEY</code> (134),
+<code>ERR_INVALID_STOPS</code> (130), <code>ERR_INVALID_TRADE_VOLUME</code> (131),
+<code>ERR_MARKET_CLOSED</code> (132), <code>ERR_TRADE_DISABLED</code> (133)। अनुरोध या शर्तें ठीक करें।</p>
+<hr />
+<h2 id="_6">सर्वोत्तम अभ्यास<a class="headerlink" href="#_6" title="Permanent link">¶</a></h2>
+<h3 id="_7">✅ करें<a class="headerlink" href="#_7" title="Permanent link">¶</a></h3>
+<ol>
+<li><strong>ट्रेडिंग कॉल को <code>try/except</code> में लपेटें</strong> — MT4 विफलताएँ इसी तरह रिपोर्ट करता है।</li>
+<li><strong>सटीक कारण पर शाखा के लिए <code>e.error.mql_error_int_code</code> जाँचें।</strong></li>
+<li><strong>जादुई संख्याओं के बजाय <code>MqlErrorCode</code> enum इस्तेमाल करें</strong> (<code>ERR_NOT_ENOUGH_MONEY</code>, <code>134</code> नहीं)।</li>
+<li><strong>केवल अस्थायी कोड का छोटे बैकऑफ़ के साथ पुनः प्रयास करें।</strong></li>
+</ol>
+<h3 id="_8">❌ न करें<a class="headerlink" href="#_8" title="Permanent link">¶</a></h3>
+<ol>
+<li><strong><code>returned_code</code> को पोल न करें</strong> — MT4 में यह नहीं है; लौटाया गया टिकट पहले से सफलता दर्शाता है।</li>
+<li><strong>स्थायी त्रुटियों का पुनः प्रयास न करें</strong> (अपर्याप्त धन, अमान्य स्टॉप, बाज़ार बंद)।</li>
+<li><strong>अपवाद चुपचाप न निगलें</strong> — <code>e.error.mql_error_description</code> लॉग करें।</li>
+</ol>
+<hr />
+<h2 id="_9">त्वरित संदर्भ तालिका<a class="headerlink" href="#_9" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>श्रेणी</th>
+<th>कोड</th>
+<th>कार्रवाई</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>सफलता</strong></td>
+<td>0 (<code>ERR_NO_ERROR</code>) + लौटाया गया टिकट</td>
+<td>जारी रखें</td>
+</tr>
+<tr>
+<td><strong>अस्थायी</strong></td>
+<td>4, 6, 8, 128, 135, 136, 137, 138, 141, 146</td>
+<td>देरी के साथ पुनः प्रयास</td>
+</tr>
+<tr>
+<td><strong>अमान्य अनुरोध</strong></td>
+<td>3, 129, 130, 131</td>
+<td>पैरामीटर ठीक करें</td>
+</tr>
+<tr>
+<td><strong>प्रतिबंध</strong></td>
+<td>132, 133, 140, 149, 150</td>
+<td>ट्रेडिंग शर्तें जाँचें</td>
+</tr>
+<tr>
+<td><strong>सीमाएँ</strong></td>
+<td>134, 148</td>
+<td>वॉल्यूम घटाएँ / ऑर्डर बंद करें</td>
+</tr>
+<tr>
+<td><strong>खाता / अधिकार</strong></td>
+<td>7, 64, 65</td>
+<td>खाता और अनुमतियाँ जाँचें</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_10">यह भी देखें<a class="headerlink" href="#_10" title="Permanent link">¶</a></h2>
+<ul>
+<li><a href="../ENUMS_USAGE_REFERENCE/">ENUM उपयोग संदर्भ</a> - सभी protobuf enum</li>
+<li><a href="../../MT4Account/MT4Account.Master.Overview/">MT4Account API संदर्भ</a> - लो-लेवल API</li>
+<li><a href="../USERCODE_SANDBOX_GUIDE/">उपयोगकर्ता कोड सैंडबॉक्स गाइड</a> - व्यवहार में त्रुटि-हैंडलिंग पैटर्न</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  शीर्षभाग पर लौटें
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="फुटर" >
+        
+          
+          <a href="../GRPC_STREAM_MANAGEMENT/" class="md-footer__link md-footer__link--prev" aria-label="पिछला: gRPC स्ट्रीमिंग">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                पिछला
+              </span>
+              <div class="md-ellipsis">
+                gRPC स्ट्रीमिंग
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../ENUMS_USAGE_REFERENCE/" class="md-footer__link md-footer__link--next" aria-label="आगामी: ENUM संदर्भ">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                आगामी
+              </span>
+              <div class="md-ellipsis">
+                ENUM संदर्भ
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2024–2025 MetaRPC. MT4 is a trademark of MetaQuotes Software Corp. This documentation is community-maintained and not affiliated with MetaQuotes.
+
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://github.com/MetaRPC/PyMT4" target="_blank" rel="noopener" title="PyMT4 on GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tracking", "navigation.expand", "navigation.top", "navigation.footer", "content.code.copy", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0915\u094d\u0932\u093f\u092a\u092c\u094b\u0930\u094d\u0921 \u092a\u0930 \u0915\u0949\u092a\u0940 \u0915\u0930 \u0926\u093f\u092f\u093e \u0917\u092f\u093e", "clipboard.copy": "\u0915\u094d\u0932\u093f\u092a\u092c\u094b\u0930\u094d\u0921 \u092a\u0930 \u0915\u0949\u092a\u0940 \u0915\u0930\u0947\u0902", "search.result.more.one": "1 \u0914\u0930 \u0907\u0938 \u092a\u0943\u0937\u094d\u0920 \u092a\u0930", "search.result.more.other": "# \u0914\u0930 \u0907\u0938 \u092a\u0943\u0937\u094d\u0920 \u092a\u0930", "search.result.none": "\u0915\u094b\u0908 \u092e\u093f\u0932\u093e\u0928 \u0921\u0949\u0915\u094d\u092f\u0942\u092e\u0947\u0902\u091f \u0928\u0939\u0940\u0902", "search.result.one": "1 \u092e\u093f\u0932\u093e\u0928 \u0921\u0949\u0915\u094d\u092f\u0942\u092e\u0947\u0902\u091f", "search.result.other": "# \u092e\u093f\u0932\u093e\u0928 \u0921\u093e\u0915\u094d\u092f\u0942\u092e\u0947\u0902\u091f\u094d\u0938", "search.result.placeholder": "\u0916\u094b\u091c \u0936\u0941\u0930\u0942 \u0915\u0930\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u091f\u093e\u0907\u092a \u0915\u0930\u0947\u0902", "search.result.term.missing": "\u095a\u093e\u092f\u092c", "select.version": "\u0935\u0930\u094d\u0936\u0928 \u091a\u0941\u0928\u0947\u0902"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../javascripts/ux.js"></script>
+      
+    
+  </body>
+</html>
