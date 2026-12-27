@@ -22,6 +22,9 @@ hide:
 
 [ອ່ານສະຫຼຸບບັນຊີ MT4 ດ້ວຍ Python](https://mrpc.pro/sdks/python?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=pymt4_en&platform=mt4#request) ຜ່ານ REST. ຕົວຢ່າງແຍກນີ້ຕ້ອງການເທີມິນອນດີໂມທີ່ເຊື່ອມຕໍ່ແລ້ວ. ເກັບຄີ API ໄວ້ໃນເຊີບເວີຂອງທ່ານ.
 
+<p><a href="https://mrpc.pro/tutorials/console/mt4-workflow?lang=en&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_en">Your first MT4 console workflow — English video (4:51)</a></p>
+<p><a href="https://mrpc.pro/tutorials/console/mt4-websocket?lang=en&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_en">Live MT4 quotes with WebSockets — English video (3:55)</a></p>
+
 <details>
 <summary>ຕົວຢ່າງອ່ານຢ່າງດຽວ 16 ພາສາ</summary>
 <p>

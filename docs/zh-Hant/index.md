@@ -22,6 +22,9 @@ PyMT4 SDK 文件
 
 [用 Python 讀取 MT4 帳戶摘要](https://mrpc.pro/sdks/python?lang=zh&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=pymt4_zh&platform=mt4#request) 透過 REST。這個單獨範例需要一個已連線的模擬終端。請把 API 金鑰留在你自己的伺服器上。
 
+<p><a href="https://mrpc.pro/tutorials/console/mt4-workflow?lang=zh&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_zh">首次使用 MT4 控制台 (5:45)</a></p>
+<p><a href="https://mrpc.pro/tutorials/console/mt4-websocket?lang=zh&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_zh">通过 WebSocket 接收 MT4 报价 (4:31)</a></p>
+
 <details>
 <summary>16 種語言的唯讀範例</summary>
 <p>

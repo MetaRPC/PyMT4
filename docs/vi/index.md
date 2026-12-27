@@ -22,6 +22,9 @@ Tài liệu PyMT4 SDK
 
 [Đọc tóm tắt tài khoản MT4 bằng Python](https://mrpc.pro/sdks/python?lang=vi&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=pymt4_vi&platform=mt4#request) qua REST. Ví dụ riêng này cần một terminal dùng thử đã kết nối. Giữ khóa API trên máy chủ của bạn.
 
+<p><a href="https://mrpc.pro/tutorials/console/mt4-workflow?lang=vi&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_vi">Quy trình đầu tiên trên bảng điều khiển MT4 (4:51)</a></p>
+<p><a href="https://mrpc.pro/tutorials/console/mt4-websocket?lang=vi&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_vi">Giá MT4 trực tiếp qua WebSocket (4:15)</a></p>
+
 <details>
 <summary>Ví dụ chỉ đọc bằng 16 ngôn ngữ</summary>
 <p>

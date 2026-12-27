@@ -22,6 +22,9 @@ hide:
 
 [اقرأ ملخص حساب MT4 بلغة Python](https://mrpc.pro/sdks/python?lang=ar&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=pymt4_ar&platform=mt4#request) عبر REST. يحتاج هذا المثال المنفصل إلى طرفية تجريبية متصلة. أبقِ مفتاح API على خادمك.
 
+<p><a href="https://mrpc.pro/tutorials/console/mt4-workflow?lang=ar&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_ar">خطواتك الأولى في وحدة تحكم MT4 (5:42)</a></p>
+<p><a href="https://mrpc.pro/tutorials/console/mt4-websocket?lang=ar&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_ar">أسعار MT4 المباشرة عبر WebSocket (4:26)</a></p>
+
 <details>
 <summary>مثال للقراءة فقط بـ 16 لغة</summary>
 <p>

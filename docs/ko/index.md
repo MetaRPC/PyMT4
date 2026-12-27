@@ -22,6 +22,9 @@ PyMT4 SDK 문서
 
 [Python으로 MT4 계정 요약 읽기](https://mrpc.pro/sdks/python?lang=ko&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=pymt4_ko&platform=mt4#request)에는 REST를 사용합니다. 이 별도 예제에는 연결된 데모 터미널이 필요합니다. API 키는 자신의 서버에 두세요.
 
+<p><a href="https://mrpc.pro/tutorials/console/mt4-workflow?lang=ko&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_ko">MT4 콘솔의 첫 번째 작업 흐름 (5:42)</a></p>
+<p><a href="https://mrpc.pro/tutorials/console/mt4-websocket?lang=ko&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_ko">WebSocket으로 MT4 시세 받기 (4:25)</a></p>
+
 <details>
 <summary>16개 언어의 읽기 전용 예제</summary>
 <p>

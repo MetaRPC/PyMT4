@@ -22,6 +22,9 @@ PyMT4 SDK ஆவணங்கள்
 
 [Python-இல் MT4 கணக்கு சுருக்கத்தைப் படிக்கவும்](https://mrpc.pro/sdks/python?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=pymt4_en&platform=mt4#request) REST வழியாக. இந்த தனி எடுத்துக்காட்டுக்கு இணைக்கப்பட்ட டெமோ டெர்மினல் வேண்டும். API விசையை உங்கள் சேவையகத்திலேயே வைத்திருங்கள்.
 
+<p><a href="https://mrpc.pro/tutorials/console/mt4-workflow?lang=en&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_en">Your first MT4 console workflow — English video (4:51)</a></p>
+<p><a href="https://mrpc.pro/tutorials/console/mt4-websocket?lang=en&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_en">Live MT4 quotes with WebSockets — English video (3:55)</a></p>
+
 <details>
 <summary>16 மொழிகளில் படிக்க-மட்டும் எடுத்துக்காட்டு</summary>
 <p>

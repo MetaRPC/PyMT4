@@ -22,6 +22,9 @@ hide:
 
 [خواندن خلاصه حساب MT4 با Python](https://mrpc.pro/sdks/python?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=pymt4_en&platform=mt4#request) از راه REST. این نمونه جدا به یک ترمینال دموی متصل نیاز دارد. کلید API را روی سرور خودتان نگه دارید.
 
+<p><a href="https://mrpc.pro/tutorials/console/mt4-workflow?lang=en&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_en">Your first MT4 console workflow — English video (4:51)</a></p>
+<p><a href="https://mrpc.pro/tutorials/console/mt4-websocket?lang=en&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_en">Live MT4 quotes with WebSockets — English video (3:55)</a></p>
+
 <details>
 <summary>نمونه فقط‌خواندنی به ۱۶ زبان</summary>
 <p>

@@ -22,6 +22,9 @@ PyMT4 SDK दस्तावेज़
 
 [Python में MT4 खाता सार पढ़ें](https://mrpc.pro/sdks/python?lang=hi&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=pymt4_hi&platform=mt4#request) REST के ज़रिए। इस अलग उदाहरण के लिए जुड़ा हुआ डेमो टर्मिनल चाहिए। API कुंजी अपने सर्वर पर रखें।
 
+<p><a href="https://mrpc.pro/tutorials/console/mt4-workflow?lang=hi&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_hi">MT4 कंसोल में आपका पहला वर्कफ़्लो (5:32)</a></p>
+<p><a href="https://mrpc.pro/tutorials/console/mt4-websocket?lang=hi&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_hi">WebSocket से MT4 के लाइव भाव (4:11)</a></p>
+
 <details>
 <summary>16 भाषाओं में केवल-पढ़ने योग्य उदाहरण</summary>
 <p>

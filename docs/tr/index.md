@@ -22,6 +22,9 @@ PyMT4 SDK Belgeleri
 
 [Python ile bir MT4 hesap özeti okuyun](https://mrpc.pro/sdks/python?lang=tr&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=pymt4_tr&platform=mt4#request) REST üzerinden. Bu ayrı örnek, bağlı bir deneme terminali gerektirir. API anahtarını kendi sunucunuzda tutun.
 
+<p><a href="https://mrpc.pro/tutorials/console/mt4-workflow?lang=tr&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_tr">MT4 konsolunda ilk iş akışınız (5:27)</a></p>
+<p><a href="https://mrpc.pro/tutorials/console/mt4-websocket?lang=tr&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_tr">WebSocket ile canlı MT4 fiyatları (4:13)</a></p>
+
 <details>
 <summary>16 dilde salt okunur örnek</summary>
 <p>

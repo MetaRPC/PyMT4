@@ -22,6 +22,9 @@ PyMT4 SDK စာရွက်စာတမ်း
 
 [Python ဖြင့် MT4 အကောင့်အကျဉ်းကို ဖတ်ရန်](https://mrpc.pro/sdks/python?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=pymt4_en&platform=mt4#request) REST မှတဆင့်။ ဤသီးခြားနမူနာအတွက် ချိတ်ဆက်ပြီးသား စမ်းသပ် terminal လိုသည်။ API သော့ကို သင့်ဆာဗာပေါ်တွင် ထားပါ။
 
+<p><a href="https://mrpc.pro/tutorials/console/mt4-workflow?lang=en&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_en">Your first MT4 console workflow — English video (4:51)</a></p>
+<p><a href="https://mrpc.pro/tutorials/console/mt4-websocket?lang=en&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_en">Live MT4 quotes with WebSockets — English video (3:55)</a></p>
+
 <details>
 <summary>ဘာသာစကား ၁၆ ခုဖြင့် ဖတ်ရန်သီးသန့် နမူနာ</summary>
 <p>

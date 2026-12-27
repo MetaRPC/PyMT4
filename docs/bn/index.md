@@ -22,6 +22,9 @@ PyMT4 SDK ডকুমেন্টেশন
 
 [Python-এ MT4 অ্যাকাউন্ট সারাংশ পড়ুন](https://mrpc.pro/sdks/python?lang=bn&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=pymt4_bn&platform=mt4#request) REST দিয়ে। এই আলাদা উদাহরণের জন্য সংযুক্ত একটি ডেমো টার্মিনাল লাগে। API কী নিজের সার্ভারে রাখুন।
 
+<p><a href="https://mrpc.pro/tutorials/console/mt4-workflow?lang=bn&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_bn">MT4 কনসোলে আপনার প্রথম কাজের ধাপ (5:32)</a></p>
+<p><a href="https://mrpc.pro/tutorials/console/mt4-websocket?lang=bn&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_bn">WebSocket দিয়ে MT4-এর লাইভ দাম (4:38)</a></p>
+
 <details>
 <summary>১৬টি ভাষায় শুধু-পড়ার উদাহরণ</summary>
 <p>

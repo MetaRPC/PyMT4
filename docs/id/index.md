@@ -22,6 +22,9 @@ Dokumentasi PyMT4 SDK
 
 [Baca ringkasan akun MT4 dengan Python](https://mrpc.pro/sdks/python?lang=id&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=pymt4_id&platform=mt4#request) lewat REST. Contoh terpisah ini membutuhkan terminal percobaan yang sudah terhubung. Simpan kunci API di server Anda.
 
+<p><a href="https://mrpc.pro/tutorials/console/mt4-workflow?lang=id&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_id">Alur kerja pertama Anda di konsol MT4 (5:24)</a></p>
+<p><a href="https://mrpc.pro/tutorials/console/mt4-websocket?lang=id&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_id">Kuotasi MT4 melalui WebSocket (4:18)</a></p>
+
 <details>
 <summary>Contoh hanya-baca dalam 16 bahasa</summary>
 <p>

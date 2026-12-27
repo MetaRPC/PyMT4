@@ -22,6 +22,9 @@ hide:
 
 [อ่านสรุปบัญชี MT4 ด้วย Python](https://mrpc.pro/sdks/python?lang=th&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=pymt4_th&platform=mt4#request) ผ่าน REST ตัวอย่างแยกนี้ต้องมีเทอร์มินัลเดโมที่เชื่อมต่อแล้ว เก็บคีย์ API ไว้บนเซิร์ฟเวอร์ของคุณ
 
+<p><a href="https://mrpc.pro/tutorials/console/mt4-workflow?lang=th&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_th">เริ่มใช้งานคอนโซล MT4 ครั้งแรก (5:03)</a></p>
+<p><a href="https://mrpc.pro/tutorials/console/mt4-websocket?lang=th&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_th">ราคา MT4 แบบสดผ่าน WebSocket (4:14)</a></p>
+
 <details>
 <summary>ตัวอย่างแบบอ่านอย่างเดียว 16 ภาษา</summary>
 <p>

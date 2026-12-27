@@ -22,6 +22,9 @@ PyMT4 SDK ドキュメント
 
 [Python で MT4 の口座概要を読む](https://mrpc.pro/sdks/python?lang=ja&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_code&utm_content=pymt4_ja&platform=mt4#request)には REST を使います。この別例には接続済みのデモ端末が必要です。API キーは自分のサーバーに置いてください。
 
+<p><a href="https://mrpc.pro/tutorials/console/mt4-workflow?lang=ja&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_ja">MT4 コンソールを使ってみましょう (5:57)</a></p>
+<p><a href="https://mrpc.pro/tutorials/console/mt4-websocket?lang=ja&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=mt4_docs_walkthrough&amp;utm_content=pymt4_ja">WebSocket で MT4 の価格を受信 (4:44)</a></p>
+
 <details>
 <summary>16 言語の読み取り専用の例</summary>
 <p>
